@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Draft template; replace authors and version metadata with approved publication details before renaming to CITATION.cff."
-title: "Field Name Interference in English and Kiswahili Question Answering"
+title: "Evaluation and Mechanistic Interpretability of Evidence Scope in English and Kiswahili Question Answering"
 type: software
 version: 0.1.0-rc1
 authors:

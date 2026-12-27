@@ -1,10 +1,10 @@
-# Field Name Interference in English and Kiswahili Question Answering
+# EMIES-QA: Evaluation and Mechanistic Interpretability of Evidence Scope in English and Kiswahili Question Answering
 
 **Research reproduction package | ACME Paper III | v0.1 research release**
 
 Does naming an unrelated field change which explicitly recorded fact a model will answer? We test controlled synthetic record-question pairs across ten English/Kiswahili-capable checkpoints, and trace complete-answer score changes using reciprocal activation patching and a modified signed attention rollout. No real patient records or clinical safety claims are involved.
 
-[Open in Colab](https://colab.research.google.com/github/carringtone-byte/ACME-Paper-III/blob/main/notebooks/ACME_Paper_III_Standalone_Colab.ipynb) | [Notebook](notebooks/ACME_Paper_III_Standalone_Colab.ipynb) | [Data dictionary](data/README.md) | [All results](results/README.md) | [Reproduction guide](docs/REPRODUCING.md)
+[Open in Colab](https://colab.research.google.com/github/carringtone-byte/EMIES-QA/blob/main/notebooks/ACME_Paper_III_Standalone_Colab.ipynb) | [Notebook](notebooks/ACME_Paper_III_Standalone_Colab.ipynb) | [Data dictionary](data/README.md) | [All results](results/README.md) | [Reproduction guide](docs/REPRODUCING.md)
 
 > **Language review update (27 December 2026):** Two Haki marketing staff members completed human validation of the Kiswahili prompts. This is internal human validation, not a claim of independent external bilingual adjudication. Individual review forms and agreement statistics are not included. The original frozen data/output records are unchanged; historical protocol and manuscript notes reflect their status at execution.
 
