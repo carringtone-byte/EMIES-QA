@@ -1,0 +1,18 @@
+Embedded 904 frozen prompt bodies and 904 verbatim Qwen2.5-0.5B completions; all ten model summaries independently rescored.
+START REDUCED SMOKE 16:18:00 2.6.0+cpu
+Native/full/identity controls checked: 0.0
+Direction 0 of 2; estimating signed path credit
+  midpoint nodes 1 / 1
+  exact replay: signed
+  exact replay: local
+  exact replay: norm
+  exact replay: wider_local
+Direction 1 of 2; estimating signed path credit
+  midpoint nodes 1 / 1
+  exact replay: signed
+  exact replay: local
+  exact replay: norm
+  exact replay: wider_local
+{'status': 'measured', 'pair': 'en:2:01:0:0:ledger', 'prompt_tokens': 234, 'cut': 12, 'gold': '39', 'candidate_values': ['39', '0', '52', '65', '90'], 'eos_token_ids': [151643, 151645], 'native': [-1.6723052041968156, -2.180278700088949], 'identity': [-1.6723052041968156, -2.180278700088949], 'full_teacher_forced_swap': [-2.180278700088949, -1.6723052041968156], 'full_prompt_swap': [-2.2319087940450677, -1.6326101491374791], 'control_error': 0.0, 'cost': {'capture': 10, 'score': 70, 'gradient': 20}, 'nodes': 1, 'device': 'cpu', 'dtype': 'torch.float32', 'validation_scope': {'reduced_smoke': True, 'nodes': 1, 'shortlist': 1, 'wider_local_shortlist': 2, 'k': 1, 'native_revision': 'Qwen/Qwen2.5-0.5B-Instruct 7ae557604adf67be50417f59c2c2f167def9a775', 'native_sha256': 'fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe', 'torch': '2.6.0+cpu', 'elapsed_s': 390.387386481, 'note': 'Full notebook eight-node three-position run interrupted by cloud shutdown; not a full selector comparison.'}}
+direction 0 closure -0.25851832024696275 methods {'signed': {'positions': [196], 'score': -1.7928259754354838, 'abs_error': 0.43908281860958387, 'logical_exact_mask_budget': 1}, 'local': {'positions': [206], 'score': -1.81970725990125, 'abs_error': 0.41220153414381766, 'logical_exact_mask_budget': 1}, 'norm': {'positions': [196], 'score': -1.7928259754354838, 'abs_error': 0.43908281860958387, 'logical_exact_mask_budget': 1}, 'wider_local': {'positions': [206], 'score': -1.81970725990125, 'abs_error': 0.41220153414381766, 'logical_exact_mask_budget': 2}}
+direction 1 closure 0.25636675502539785 methods {'signed': {'positions': [196], 'score': -2.114553138117783, 'abs_error': 0.48194298898030374, 'logical_exact_mask_budget': 1}, 'local': {'positions': [197], 'score': -1.9302547546274758, 'abs_error': 0.2976446054899966, 'logical_exact_mask_budget': 1}, 'norm': {'positions': [196], 'score': -2.114553138117783, 'abs_error': 0.48194298898030374, 'logical_exact_mask_budget': 1}, 'wider_local': {'positions': [197], 'score': -1.9302547546274758, 'abs_error': 0.2976446054899966, 'logical_exact_mask_budget': 2}}

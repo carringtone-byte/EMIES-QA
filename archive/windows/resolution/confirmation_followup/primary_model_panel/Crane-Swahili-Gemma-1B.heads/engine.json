@@ -1,0 +1,25 @@
+{
+  "checkpoint": "696ddc8bf07c611fb3bf62f9147f1df18397fc0b141fc4f1064f8d38c5a81ccf",
+  "flags": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18821",
+    "-c",
+    "1536",
+    "-t",
+    "4",
+    "--device",
+    "Vulkan1",
+    "-ngl",
+    "99",
+    "--parallel",
+    "1",
+    "--jinja",
+    "--embeddings",
+    "--pooling",
+    "last",
+    "--embd-normalize",
+    "-1"
+  ]
+}

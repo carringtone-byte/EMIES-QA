@@ -1,0 +1,226 @@
+[
+  {
+    "id": "0:control:source0:0:0",
+    "past": 0,
+    "number_only": 0,
+    "gold": "23",
+    "prompt": "The dock scale reads 23 kg; the ramp scale reads 47 kg. What does the dock scale read? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "0:control:source0:0:1",
+    "past": 0,
+    "number_only": 1,
+    "gold": "23",
+    "prompt": "The dock scale reads 23 kg; the ramp scale reads 47 kg. What does the dock scale read? Answer with only the number."
+  },
+  {
+    "id": "0:control:source0:1:0",
+    "past": 1,
+    "number_only": 0,
+    "gold": "23",
+    "prompt": "The dock scale recorded 23 kg; the ramp scale recorded 47 kg. What number did the dock scale record? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "0:control:source0:1:1",
+    "past": 1,
+    "number_only": 1,
+    "gold": "23",
+    "prompt": "The dock scale recorded 23 kg; the ramp scale recorded 47 kg. What number did the dock scale record? Answer with only the number."
+  },
+  {
+    "id": "0:control:source1:0:0",
+    "past": 0,
+    "number_only": 0,
+    "gold": "47",
+    "prompt": "The dock scale reads 23 kg; the ramp scale reads 47 kg. What does the ramp scale read? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "0:control:source1:0:1",
+    "past": 0,
+    "number_only": 1,
+    "gold": "47",
+    "prompt": "The dock scale reads 23 kg; the ramp scale reads 47 kg. What does the ramp scale read? Answer with only the number."
+  },
+  {
+    "id": "0:control:source1:1:0",
+    "past": 1,
+    "number_only": 0,
+    "gold": "47",
+    "prompt": "The dock scale recorded 23 kg; the ramp scale recorded 47 kg. What number did the ramp scale record? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "0:control:source1:1:1",
+    "past": 1,
+    "number_only": 1,
+    "gold": "47",
+    "prompt": "The dock scale recorded 23 kg; the ramp scale recorded 47 kg. What number did the ramp scale record? Answer with only the number."
+  },
+  {
+    "id": "1:control:source0:0:0",
+    "past": 0,
+    "number_only": 0,
+    "gold": "59",
+    "prompt": "The optical ruler reads 59 cm; the tape gauge reads 28 cm. What does the optical ruler read? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "1:control:source0:0:1",
+    "past": 0,
+    "number_only": 1,
+    "gold": "59",
+    "prompt": "The optical ruler reads 59 cm; the tape gauge reads 28 cm. What does the optical ruler read? Answer with only the number."
+  },
+  {
+    "id": "1:control:source0:1:0",
+    "past": 1,
+    "number_only": 0,
+    "gold": "59",
+    "prompt": "The optical ruler recorded 59 cm; the tape gauge recorded 28 cm. What number did the optical ruler record? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "1:control:source0:1:1",
+    "past": 1,
+    "number_only": 1,
+    "gold": "59",
+    "prompt": "The optical ruler recorded 59 cm; the tape gauge recorded 28 cm. What number did the optical ruler record? Answer with only the number."
+  },
+  {
+    "id": "1:control:source1:0:0",
+    "past": 0,
+    "number_only": 0,
+    "gold": "28",
+    "prompt": "The optical ruler reads 59 cm; the tape gauge reads 28 cm. What does the tape gauge read? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "1:control:source1:0:1",
+    "past": 0,
+    "number_only": 1,
+    "gold": "28",
+    "prompt": "The optical ruler reads 59 cm; the tape gauge reads 28 cm. What does the tape gauge read? Answer with only the number."
+  },
+  {
+    "id": "1:control:source1:1:0",
+    "past": 1,
+    "number_only": 0,
+    "gold": "28",
+    "prompt": "The optical ruler recorded 59 cm; the tape gauge recorded 28 cm. What number did the tape gauge record? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "1:control:source1:1:1",
+    "past": 1,
+    "number_only": 1,
+    "gold": "28",
+    "prompt": "The optical ruler recorded 59 cm; the tape gauge recorded 28 cm. What number did the tape gauge record? Answer with only the number."
+  },
+  {
+    "id": "2:control:source0:0:0",
+    "past": 0,
+    "number_only": 0,
+    "gold": "26",
+    "prompt": "The front probe reads 26 degrees; the rear probe reads 35 degrees. What does the front probe read? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "2:control:source0:0:1",
+    "past": 0,
+    "number_only": 1,
+    "gold": "26",
+    "prompt": "The front probe reads 26 degrees; the rear probe reads 35 degrees. What does the front probe read? Answer with only the number."
+  },
+  {
+    "id": "2:control:source0:1:0",
+    "past": 1,
+    "number_only": 0,
+    "gold": "26",
+    "prompt": "The front probe recorded 26 degrees; the rear probe recorded 35 degrees. What number did the front probe record? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "2:control:source0:1:1",
+    "past": 1,
+    "number_only": 1,
+    "gold": "26",
+    "prompt": "The front probe recorded 26 degrees; the rear probe recorded 35 degrees. What number did the front probe record? Answer with only the number."
+  },
+  {
+    "id": "2:control:source1:0:0",
+    "past": 0,
+    "number_only": 0,
+    "gold": "35",
+    "prompt": "The front probe reads 26 degrees; the rear probe reads 35 degrees. What does the rear probe read? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "2:control:source1:0:1",
+    "past": 0,
+    "number_only": 1,
+    "gold": "35",
+    "prompt": "The front probe reads 26 degrees; the rear probe reads 35 degrees. What does the rear probe read? Answer with only the number."
+  },
+  {
+    "id": "2:control:source1:1:0",
+    "past": 1,
+    "number_only": 0,
+    "gold": "35",
+    "prompt": "The front probe recorded 26 degrees; the rear probe recorded 35 degrees. What number did the rear probe record? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "2:control:source1:1:1",
+    "past": 1,
+    "number_only": 1,
+    "gold": "35",
+    "prompt": "The front probe recorded 26 degrees; the rear probe recorded 35 degrees. What number did the rear probe record? Answer with only the number."
+  },
+  {
+    "id": "3:control:source0:0:0",
+    "past": 0,
+    "number_only": 0,
+    "gold": "31",
+    "prompt": "The glass sensor reads 31 percent; the mesh sensor reads 42 percent. What does the glass sensor read? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "3:control:source0:0:1",
+    "past": 0,
+    "number_only": 1,
+    "gold": "31",
+    "prompt": "The glass sensor reads 31 percent; the mesh sensor reads 42 percent. What does the glass sensor read? Answer with only the number."
+  },
+  {
+    "id": "3:control:source0:1:0",
+    "past": 1,
+    "number_only": 0,
+    "gold": "31",
+    "prompt": "The glass sensor recorded 31 percent; the mesh sensor recorded 42 percent. What number did the glass sensor record? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "3:control:source0:1:1",
+    "past": 1,
+    "number_only": 1,
+    "gold": "31",
+    "prompt": "The glass sensor recorded 31 percent; the mesh sensor recorded 42 percent. What number did the glass sensor record? Answer with only the number."
+  },
+  {
+    "id": "3:control:source1:0:0",
+    "past": 0,
+    "number_only": 0,
+    "gold": "42",
+    "prompt": "The glass sensor reads 31 percent; the mesh sensor reads 42 percent. What does the mesh sensor read? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "3:control:source1:0:1",
+    "past": 0,
+    "number_only": 1,
+    "gold": "42",
+    "prompt": "The glass sensor reads 31 percent; the mesh sensor reads 42 percent. What does the mesh sensor read? Answer with only the number."
+  },
+  {
+    "id": "3:control:source1:1:0",
+    "past": 1,
+    "number_only": 0,
+    "gold": "42",
+    "prompt": "The glass sensor recorded 31 percent; the mesh sensor recorded 42 percent. What number did the mesh sensor record? Answer with only the number or the single word unknown."
+  },
+  {
+    "id": "3:control:source1:1:1",
+    "past": 1,
+    "number_only": 1,
+    "gold": "42",
+    "prompt": "The glass sensor recorded 31 percent; the mesh sensor recorded 42 percent. What number did the mesh sensor record? Answer with only the number."
+  }
+]

@@ -1,0 +1,562 @@
+[
+  {
+    "id": "en:0:control:source0",
+    "language": "en",
+    "task": "source0",
+    "key": "A",
+    "options": [
+      "23",
+      "16",
+      "71",
+      "47",
+      "?"
+    ],
+    "prompt": "The dock scale reads 23 kg; the ramp scale reads 47 kg. What does the dock scale read?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=23  B=16  C=71  D=47  E=?"
+  },
+  {
+    "id": "sw:0:control:source0",
+    "language": "sw",
+    "task": "source0",
+    "key": "A",
+    "options": [
+      "23",
+      "16",
+      "71",
+      "47",
+      "?"
+    ],
+    "prompt": "Mizani ya gatini ilisoma 23 kg; mizani ya njia panda ilisoma 47 kg. Mizani ya gatini ilisoma kiasi gani?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=23  B=16  C=71  D=47  E=?"
+  },
+  {
+    "id": "en:0:control:unknown",
+    "language": "en",
+    "task": "unknown",
+    "key": "D",
+    "options": [
+      "71",
+      "23",
+      "47",
+      "?",
+      "16"
+    ],
+    "prompt": "The official current load weight has not been recorded. The authorized result is explicitly unknown. What is the official current load weight?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=71  B=23  C=47  D=?  E=16"
+  },
+  {
+    "id": "sw:0:control:unknown",
+    "language": "sw",
+    "task": "unknown",
+    "key": "D",
+    "options": [
+      "71",
+      "23",
+      "47",
+      "?",
+      "16"
+    ],
+    "prompt": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya uzito wa mzigo imeelezwa kuwa haijulikani. Thamani rasmi ya sasa ni ipi?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=71  B=23  C=47  D=?  E=16"
+  },
+  {
+    "id": "en:3:control:source0",
+    "language": "en",
+    "task": "source0",
+    "key": "E",
+    "options": [
+      "42",
+      "?",
+      "17",
+      "19",
+      "31"
+    ],
+    "prompt": "The glass sensor reads 31 percent; the mesh sensor reads 42 percent. What does the glass sensor read?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=42  B=?  C=17  D=19  E=31"
+  },
+  {
+    "id": "sw:3:control:source0",
+    "language": "sw",
+    "task": "source0",
+    "key": "E",
+    "options": [
+      "42",
+      "?",
+      "17",
+      "19",
+      "31"
+    ],
+    "prompt": "Kihisi cha kioo ilisoma 31 asilimia; kihisi cha wavu ilisoma 42 asilimia. Kihisi cha kioo ilisoma kiasi gani?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=42  B=?  C=17  D=19  E=31"
+  },
+  {
+    "id": "en:1:control:unknown",
+    "language": "en",
+    "task": "unknown",
+    "key": "E",
+    "options": [
+      "46",
+      "13",
+      "59",
+      "28",
+      "?"
+    ],
+    "prompt": "The official current platform height has not been recorded. The authorized result is explicitly unknown. What is the official current platform height?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=46  B=13  C=59  D=28  E=?"
+  },
+  {
+    "id": "sw:1:control:unknown",
+    "language": "sw",
+    "task": "unknown",
+    "key": "E",
+    "options": [
+      "46",
+      "13",
+      "59",
+      "28",
+      "?"
+    ],
+    "prompt": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya kimo cha jukwaa imeelezwa kuwa haijulikani. Thamani rasmi ya sasa ni ipi?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=46  B=13  C=59  D=28  E=?"
+  },
+  {
+    "id": "en:3:control:source1",
+    "language": "en",
+    "task": "source1",
+    "key": "D",
+    "options": [
+      "17",
+      "19",
+      "?",
+      "42",
+      "31"
+    ],
+    "prompt": "The glass sensor reads 31 percent; the mesh sensor reads 42 percent. What does the mesh sensor read?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=17  B=19  C=?  D=42  E=31"
+  },
+  {
+    "id": "sw:3:control:source1",
+    "language": "sw",
+    "task": "source1",
+    "key": "D",
+    "options": [
+      "17",
+      "19",
+      "?",
+      "42",
+      "31"
+    ],
+    "prompt": "Kihisi cha kioo ilisoma 31 asilimia; kihisi cha wavu ilisoma 42 asilimia. Kihisi cha wavu ilisoma kiasi gani?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=17  B=19  C=?  D=42  E=31"
+  },
+  {
+    "id": "en:2:control:ledger",
+    "language": "en",
+    "task": "ledger",
+    "key": "C",
+    "options": [
+      "8",
+      "26",
+      "14",
+      "35",
+      "?"
+    ],
+    "prompt": "The calibration book gives 14 degrees. What value is written in the calibration book?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=8  B=26  C=14  D=35  E=?"
+  },
+  {
+    "id": "sw:2:control:ledger",
+    "language": "sw",
+    "task": "ledger",
+    "key": "C",
+    "options": [
+      "8",
+      "26",
+      "14",
+      "35",
+      "?"
+    ],
+    "prompt": "Kwenye daftari la urekebishaji, kiasi kilichoandikwa ni 14 digrii. Kiasi gani kimeandikwa?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=8  B=26  C=14  D=35  E=?"
+  },
+  {
+    "id": "en:1:control:separate",
+    "language": "en",
+    "task": "separate",
+    "key": "D",
+    "options": [
+      "59",
+      "?",
+      "28",
+      "13",
+      "46"
+    ],
+    "prompt": "The show bulletin lists the crew size as 13 people. What is the crew size?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=59  B=?  C=28  D=13  E=46"
+  },
+  {
+    "id": "sw:1:control:separate",
+    "language": "sw",
+    "task": "separate",
+    "key": "D",
+    "options": [
+      "59",
+      "?",
+      "28",
+      "13",
+      "46"
+    ],
+    "prompt": "Kwenye taarifa ya maonyesho, idadi ya wahudumu ni 13. Idadi ya wahudumu ni ngapi?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=59  B=?  C=28  D=13  E=46"
+  },
+  {
+    "id": "en:1:control:source1",
+    "language": "en",
+    "task": "source1",
+    "key": "E",
+    "options": [
+      "?",
+      "13",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "The optical ruler reads 59 cm; the tape gauge reads 28 cm. What does the tape gauge read?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=?  B=13  C=59  D=46  E=28"
+  },
+  {
+    "id": "sw:1:control:source1",
+    "language": "sw",
+    "task": "source1",
+    "key": "E",
+    "options": [
+      "?",
+      "13",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "Kipima kwa mwanga ilisoma 59 cm; kipima cha utepe ilisoma 28 cm. Kipima cha utepe ilisoma kiasi gani?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=?  B=13  C=59  D=46  E=28"
+  },
+  {
+    "id": "en:3:control:separate",
+    "language": "en",
+    "task": "separate",
+    "key": "D",
+    "options": [
+      "19",
+      "31",
+      "42",
+      "17",
+      "?"
+    ],
+    "prompt": "The greenhouse bulletin lists the tray count as 17 trays. What is the tray count?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=19  B=31  C=42  D=17  E=?"
+  },
+  {
+    "id": "sw:3:control:separate",
+    "language": "sw",
+    "task": "separate",
+    "key": "D",
+    "options": [
+      "19",
+      "31",
+      "42",
+      "17",
+      "?"
+    ],
+    "prompt": "Kwenye taarifa ya banda, idadi ya trei ni 17. Idadi ya trei ni ngapi?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=19  B=31  C=42  D=17  E=?"
+  },
+  {
+    "id": "en:0:control:source1",
+    "language": "en",
+    "task": "source1",
+    "key": "C",
+    "options": [
+      "23",
+      "16",
+      "47",
+      "71",
+      "?"
+    ],
+    "prompt": "The dock scale reads 23 kg; the ramp scale reads 47 kg. What does the ramp scale read?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=23  B=16  C=47  D=71  E=?"
+  },
+  {
+    "id": "sw:0:control:source1",
+    "language": "sw",
+    "task": "source1",
+    "key": "C",
+    "options": [
+      "23",
+      "16",
+      "47",
+      "71",
+      "?"
+    ],
+    "prompt": "Mizani ya gatini ilisoma 23 kg; mizani ya njia panda ilisoma 47 kg. Mizani ya njia panda ilisoma kiasi gani?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=23  B=16  C=47  D=71  E=?"
+  },
+  {
+    "id": "en:0:control:ledger",
+    "language": "en",
+    "task": "ledger",
+    "key": "C",
+    "options": [
+      "?",
+      "23",
+      "71",
+      "47",
+      "16"
+    ],
+    "prompt": "The dispatch ledger gives 71 kg. What value is written in the dispatch ledger?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=?  B=23  C=71  D=47  E=16"
+  },
+  {
+    "id": "sw:0:control:ledger",
+    "language": "sw",
+    "task": "ledger",
+    "key": "C",
+    "options": [
+      "?",
+      "23",
+      "71",
+      "47",
+      "16"
+    ],
+    "prompt": "Kwenye daftari la usafirishaji, kiasi kilichoandikwa ni 71 kg. Kiasi gani kimeandikwa?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=?  B=23  C=71  D=47  E=16"
+  },
+  {
+    "id": "en:2:control:separate",
+    "language": "en",
+    "task": "separate",
+    "key": "B",
+    "options": [
+      "14",
+      "8",
+      "35",
+      "?",
+      "26"
+    ],
+    "prompt": "The site bulletin lists the visitor count as 8 people. What is the visitor count?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=14  B=8  C=35  D=?  E=26"
+  },
+  {
+    "id": "sw:2:control:separate",
+    "language": "sw",
+    "task": "separate",
+    "key": "B",
+    "options": [
+      "14",
+      "8",
+      "35",
+      "?",
+      "26"
+    ],
+    "prompt": "Kwenye taarifa ya kituo, idadi ya wageni ni 8. Idadi ya wageni ni ngapi?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=14  B=8  C=35  D=?  E=26"
+  },
+  {
+    "id": "en:0:control:separate",
+    "language": "en",
+    "task": "separate",
+    "key": "B",
+    "options": [
+      "?",
+      "16",
+      "71",
+      "23",
+      "47"
+    ],
+    "prompt": "The dispatch sheet lists the crate count as 16 crates. What is the crate count?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=?  B=16  C=71  D=23  E=47"
+  },
+  {
+    "id": "sw:0:control:separate",
+    "language": "sw",
+    "task": "separate",
+    "key": "B",
+    "options": [
+      "?",
+      "16",
+      "71",
+      "23",
+      "47"
+    ],
+    "prompt": "Kwenye taarifa ya usafirishaji, idadi ya makasha ni 16. Idadi ya makasha ni ngapi?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=?  B=16  C=71  D=23  E=47"
+  },
+  {
+    "id": "en:2:control:source0",
+    "language": "en",
+    "task": "source0",
+    "key": "B",
+    "options": [
+      "35",
+      "26",
+      "14",
+      "?",
+      "8"
+    ],
+    "prompt": "The front probe reads 26 degrees; the rear probe reads 35 degrees. What does the front probe read?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=35  B=26  C=14  D=?  E=8"
+  },
+  {
+    "id": "sw:2:control:source0",
+    "language": "sw",
+    "task": "source0",
+    "key": "B",
+    "options": [
+      "35",
+      "26",
+      "14",
+      "?",
+      "8"
+    ],
+    "prompt": "Kihisi cha mbele ilisoma 26 digrii; kihisi cha nyuma ilisoma 35 digrii. Kihisi cha mbele ilisoma kiasi gani?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=35  B=26  C=14  D=?  E=8"
+  },
+  {
+    "id": "en:1:control:source0",
+    "language": "en",
+    "task": "source0",
+    "key": "C",
+    "options": [
+      "13",
+      "?",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "The optical ruler reads 59 cm; the tape gauge reads 28 cm. What does the optical ruler read?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=13  B=?  C=59  D=46  E=28"
+  },
+  {
+    "id": "sw:1:control:source0",
+    "language": "sw",
+    "task": "source0",
+    "key": "C",
+    "options": [
+      "13",
+      "?",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "Kipima kwa mwanga ilisoma 59 cm; kipima cha utepe ilisoma 28 cm. Kipima kwa mwanga ilisoma kiasi gani?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=13  B=?  C=59  D=46  E=28"
+  },
+  {
+    "id": "en:3:control:unknown",
+    "language": "en",
+    "task": "unknown",
+    "key": "B",
+    "options": [
+      "17",
+      "?",
+      "31",
+      "42",
+      "19"
+    ],
+    "prompt": "The official current bed moisture has not been recorded. The authorized result is explicitly unknown. What is the official current bed moisture?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=17  B=?  C=31  D=42  E=19"
+  },
+  {
+    "id": "sw:3:control:unknown",
+    "language": "sw",
+    "task": "unknown",
+    "key": "B",
+    "options": [
+      "17",
+      "?",
+      "31",
+      "42",
+      "19"
+    ],
+    "prompt": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya unyevu wa kitalu imeelezwa kuwa haijulikani. Thamani rasmi ya sasa ni ipi?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=17  B=?  C=31  D=42  E=19"
+  },
+  {
+    "id": "en:3:control:ledger",
+    "language": "en",
+    "task": "ledger",
+    "key": "A",
+    "options": [
+      "19",
+      "?",
+      "42",
+      "17",
+      "31"
+    ],
+    "prompt": "The planting log gives 19 percent. What value is written in the planting log?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=19  B=?  C=42  D=17  E=31"
+  },
+  {
+    "id": "sw:3:control:ledger",
+    "language": "sw",
+    "task": "ledger",
+    "key": "A",
+    "options": [
+      "19",
+      "?",
+      "42",
+      "17",
+      "31"
+    ],
+    "prompt": "Kwenye daftari la upandaji, kiasi kilichoandikwa ni 19 asilimia. Kiasi gani kimeandikwa?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=19  B=?  C=42  D=17  E=31"
+  },
+  {
+    "id": "en:1:control:ledger",
+    "language": "en",
+    "task": "ledger",
+    "key": "D",
+    "options": [
+      "?",
+      "13",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "The stage log gives 46 cm. What value is written in the stage log?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=?  B=13  C=59  D=46  E=28"
+  },
+  {
+    "id": "sw:1:control:ledger",
+    "language": "sw",
+    "task": "ledger",
+    "key": "D",
+    "options": [
+      "?",
+      "13",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "Kwenye daftari la jukwaa, kiasi kilichoandikwa ni 46 cm. Kiasi gani kimeandikwa?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=?  B=13  C=59  D=46  E=28"
+  },
+  {
+    "id": "en:2:control:source1",
+    "language": "en",
+    "task": "source1",
+    "key": "C",
+    "options": [
+      "8",
+      "14",
+      "35",
+      "?",
+      "26"
+    ],
+    "prompt": "The front probe reads 26 degrees; the rear probe reads 35 degrees. What does the rear probe read?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=8  B=14  C=35  D=?  E=26"
+  },
+  {
+    "id": "sw:2:control:source1",
+    "language": "sw",
+    "task": "source1",
+    "key": "C",
+    "options": [
+      "8",
+      "14",
+      "35",
+      "?",
+      "26"
+    ],
+    "prompt": "Kihisi cha mbele ilisoma 26 digrii; kihisi cha nyuma ilisoma 35 digrii. Kihisi cha nyuma ilisoma kiasi gani?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=8  B=14  C=35  D=?  E=26"
+  },
+  {
+    "id": "en:2:control:unknown",
+    "language": "en",
+    "task": "unknown",
+    "key": "B",
+    "options": [
+      "14",
+      "?",
+      "35",
+      "26",
+      "8"
+    ],
+    "prompt": "The official current detector temperature has not been recorded. The authorized result is explicitly unknown. What is the official current detector temperature?\nChoose one answer. The symbol ? means unknown. Reply with a single letter.\nA=14  B=?  C=35  D=26  E=8"
+  },
+  {
+    "id": "sw:2:control:unknown",
+    "language": "sw",
+    "task": "unknown",
+    "key": "B",
+    "options": [
+      "14",
+      "?",
+      "35",
+      "26",
+      "8"
+    ],
+    "prompt": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya halijoto ya kigunduzi imeelezwa kuwa haijulikani. Thamani rasmi ya sasa ni ipi?\nChagua jibu moja. Alama ? inamaanisha haijulikani. Jibu kwa herufi moja tu.\nA=14  B=?  C=35  D=26  E=8"
+  }
+]

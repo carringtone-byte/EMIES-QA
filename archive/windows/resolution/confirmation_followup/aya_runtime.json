@@ -1,0 +1,11 @@
+{
+  "model": "Tiny Aya Global local checkpoint",
+  "weights": {
+    "model-00001-of-00002.safetensors": "0590022d0efe06f12e08e1e94302f069dff404341b426f7435c6303725635fb1",
+    "model-00002-of-00002.safetensors": "2ac3809931d113785058809f27775620e0b8aec6fbc7e163c9c09c08b5f90dab"
+  },
+  "torch": "2.6.0+cpu",
+  "cap": 16,
+  "greedy": true,
+  "precision": "CPU FP32"
+}

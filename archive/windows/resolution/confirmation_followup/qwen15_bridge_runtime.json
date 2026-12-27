@@ -1,0 +1,31 @@
+{
+  "deck": "1fe095b047ec07e1ce3d8eb12defac55fb701c7a7a720839a2184dbcb3823c70",
+  "weight": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "flags": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18797",
+    "-c",
+    "1024",
+    "-t",
+    "3",
+    "--device",
+    "Vulkan1",
+    "-ngl",
+    "99",
+    "--parallel",
+    "1"
+  ],
+  "params": {
+    "n_predict": 96,
+    "seed": 58120,
+    "temperature": 0,
+    "cache_prompt": false,
+    "stop": [
+      "<|im_end|>"
+    ]
+  },
+  "template": "Qwen ChatML with no think tags",
+  "status": "Postpilot repeat of same 32 diagnostic prompts, not replacement of original gate"
+}

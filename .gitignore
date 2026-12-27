@@ -1,0 +1,34 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+acme_demo/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.sqlite
+*.log
+# Frozen evidence required by ARCHIVE_SHA256SUMS.txt.
+!/archive/cloud/native_patch/RESUME.log
+*.stderr
+*.stdout
+*.tmp
+*.aux
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+.env
+.env.*
+
+# Local inference and release-check outputs
+models/
+runs/
+.venv/
+ci_*.json
+!/validation/native_quick_validation.log
+
+# Withheld manuscript material (do not publish accidentally)
+paper/
+*.pdf
+*.tex

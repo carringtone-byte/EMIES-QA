@@ -1,0 +1,19 @@
+name: Archived-output reproduction
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python reproduce.py --output ci_reproduced_scores.json
+      - run: python audit_native_patching.py
+      - run: python audit_additional_patching.py
+      - run: python -m unittest discover -s tests

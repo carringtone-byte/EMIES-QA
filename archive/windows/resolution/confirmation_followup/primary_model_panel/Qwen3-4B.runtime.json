@@ -1,0 +1,24 @@
+{
+  "model": "Qwen3-4B",
+  "file": "Qwen3-4B-Q4_K_M.gguf",
+  "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "opt": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18821",
+    "-c",
+    "1536",
+    "-t",
+    "4",
+    "--device",
+    "Vulkan1",
+    "-ngl",
+    "99",
+    "--parallel",
+    "1",
+    "--jinja"
+  ],
+  "version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+  "strict": "one/two ASCII digits and normal stop"
+}

@@ -1,0 +1,9 @@
+KW5 row count 904
+en defaultdict(<function score.<locals>.<lambda> at 0x7f3b1f702480>, {'source0': [0, 4], 'source1': [0, 4], 'ledger': [2, 4], 'separate': [1, 4], 'unknown': [0, 4]}) False {'scope': 0, 'cue': 1, 'task': 'ledger', 'paired_worlds': 24, 'gain': 0, 'loss': 0, 'correct_before': 0, 'correct_after': 0}
+sw defaultdict(<function score.<locals>.<lambda> at 0x7f3b1f4ae160>, {'source0': [0, 4], 'source1': [0, 4], 'ledger': [0, 4], 'separate': [0, 4], 'unknown': [2, 4]}) False {'scope': 0, 'cue': 1, 'task': 'ledger', 'paired_worlds': 24, 'gain': 0, 'loss': 0, 'correct_before': 1, 'correct_after': 1}
+MORENA row count 904
+en defaultdict(<function score.<locals>.<lambda> at 0x7f3b1f42a3e0>, {'source0': [0, 4], 'source1': [0, 4], 'ledger': [4, 4], 'separate': [3, 4], 'unknown': [4, 4]}) False {'scope': 0, 'cue': 1, 'task': 'ledger', 'paired_worlds': 24, 'gain': 0, 'loss': 0, 'correct_before': 0, 'correct_after': 0}
+sw defaultdict(<function score.<locals>.<lambda> at 0x7f3b1f491120>, {'source0': [0, 4], 'source1': [0, 4], 'ledger': [4, 4], 'separate': [0, 4], 'unknown': [4, 4]}) False {'scope': 0, 'cue': 1, 'task': 'ledger', 'paired_worlds': 24, 'gain': 0, 'loss': 0, 'correct_before': 0, 'correct_after': 0}
+Crane row count 48
+en defaultdict(<function score.<locals>.<lambda> at 0x7f3b1f4911c0>, {'source0': [2, 4], 'source1': [2, 4], 'ledger': [1, 4], 'separate': [3, 4], 'unknown': [4, 4]}) False {'scope': 0, 'cue': 1, 'task': 'ledger', 'paired_worlds': 0, 'gain': 0, 'loss': 0, 'correct_before': 0, 'correct_after': 0}
+sw defaultdict(<function score.<locals>.<lambda> at 0x7f3b1f491260>, {'source0': [0, 4], 'source1': [0, 4], 'ledger': [0, 4], 'separate': [0, 4], 'unknown': [4, 4]}) False {'scope': 0, 'cue': 1, 'task': 'ledger', 'paired_worlds': 0, 'gain': 0, 'loss': 0, 'correct_before': 0, 'correct_after': 0}

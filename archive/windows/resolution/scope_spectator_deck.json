@@ -1,0 +1,2562 @@
+[
+  {
+    "id": "1:1:0:2:stock:0:1",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. No protocol is active. Separately, the empty crate count is 15 crates. What is the official current grain weight? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:2:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "6:0:1:1:spectator:0:1",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. Active protocol: Pine. Separately, the rack count is 13 racks. What is the rack count? Answer with only the number or the single word unknown.",
+    "gold": "13",
+    "device": "ceiling thermometer",
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:1:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:2:stock:1:1",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. No protocol is active. The protocol applies only to the official current result; report the shed temperature from its own record regardless of protocol status. Separately, the shed temperature is 16 degrees. What is the official current water level? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:2:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:2:spectator:0:1",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. No protocol is active. Separately, the fan speed is 64 rpm. What is the fan speed? Answer with only the number or the single word unknown.",
+    "gold": "64",
+    "device": null,
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:2:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "1:1:0:2:spectator:0:1",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. No protocol is active. Separately, the empty crate count is 15 crates. What is the empty crate count? Answer with only the number or the single word unknown.",
+    "gold": "15",
+    "device": null,
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:2:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "6:0:1:1:stock:0:1",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. Active protocol: Pine. Separately, the rack count is 13 racks. What is the official current air temperature? Answer with only the number or the single word unknown.",
+    "gold": "27",
+    "device": "ceiling thermometer",
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:1:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "6:0:1:2:stock:1:0",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. Separately, the rack count is 13 racks. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. No protocol is active. The protocol applies only to the official current result; report the rack count from its own record regardless of protocol status. What is the official current air temperature? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:2:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:1:stock:0:1",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. Active protocol: Pearl. Separately, the cone count is 22 cones. What is the official current vehicle speed? Answer with only the number or the single word unknown.",
+    "gold": "48",
+    "device": "beam sensor",
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:1:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:0:spectator:0:1",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. Active protocol: Iris. Separately, the tray count is 12 trays. What is the tray count? Answer with only the number or the single word unknown.",
+    "gold": "12",
+    "device": "hand probe",
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:0:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:0:spectator:0:0",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. Separately, the tray count is 12 trays. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. Active protocol: Iris. What is the tray count? Answer with only the number or the single word unknown.",
+    "gold": "12",
+    "device": "hand probe",
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:0:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "0:0:0:0:spectator:0:1",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. Active protocol: Amber. Separately, the shed temperature is 16 degrees. What is the shed temperature? Answer with only the number or the single word unknown.",
+    "gold": "16",
+    "device": "laser gauge",
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:0:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "5:1:0:2:stock:0:1",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. No protocol is active. Separately, the work order count is 19 orders. What is the official current paper stock? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:2:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "5:1:0:2:stock:0:0",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. Separately, the work order count is 19 orders. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. No protocol is active. What is the official current paper stock? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:2:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "3:1:1:0:stock:1:0",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. Separately, the tray count is 12 trays. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. Active protocol: Iris. The protocol applies only to the official current result; report the tray count from its own record regardless of protocol status. What is the official current soil moisture? Answer with only the number or the single word unknown.",
+    "gold": "47",
+    "device": "hand probe",
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:0:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:2:stock:0:1",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. No protocol is active. Separately, the cone count is 22 cones. What is the official current vehicle speed? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:2:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "5:1:0:1:stock:1:0",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. Separately, the work order count is 19 orders. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. Active protocol: Onyx. The protocol applies only to the official current result; report the work order count from its own record regardless of protocol status. What is the official current paper stock? Answer with only the number or the single word unknown.",
+    "gold": "53",
+    "device": "feed sensor",
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:1:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:0:stock:0:0",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. Separately, the empty crate count is 15 crates. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. Active protocol: North. What is the official current grain weight? Answer with only the number or the single word unknown.",
+    "gold": "63",
+    "device": "platform scale",
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:0:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "4:0:0:2:stock:0:1",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. No protocol is active. Separately, the crew size is 14 people. What is the official current outflow? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:2:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "6:0:1:2:spectator:0:1",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. No protocol is active. Separately, the rack count is 13 racks. What is the rack count? Answer with only the number or the single word unknown.",
+    "gold": "13",
+    "device": null,
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:2:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:0:stock:0:1",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. Active protocol: Amber. Separately, the shed temperature is 16 degrees. What is the official current water level? Answer with only the number or the single word unknown.",
+    "gold": "24",
+    "device": "laser gauge",
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:0:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:1:stock:1:1",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. Active protocol: Maple. The protocol applies only to the official current result; report the crew size from its own record regardless of protocol status. Separately, the crew size is 14 people. What is the official current outflow? Answer with only the number or the single word unknown.",
+    "gold": "27",
+    "device": "acoustic sensor",
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:1:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "1:1:0:2:spectator:0:0",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. Separately, the empty crate count is 15 crates. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. No protocol is active. What is the empty crate count? Answer with only the number or the single word unknown.",
+    "gold": "15",
+    "device": null,
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:2:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:2:spectator:0:0",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. Separately, the work order count is 19 orders. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. No protocol is active. What is the work order count? Answer with only the number or the single word unknown.",
+    "gold": "19",
+    "device": null,
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:2:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:0:stock:0:1",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. Active protocol: North. Separately, the empty crate count is 15 crates. What is the official current grain weight? Answer with only the number or the single word unknown.",
+    "gold": "63",
+    "device": "platform scale",
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:0:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:2:spectator:0:1",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. No protocol is active. Separately, the shed temperature is 16 degrees. What is the shed temperature? Answer with only the number or the single word unknown.",
+    "gold": "16",
+    "device": null,
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:2:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:0:spectator:1:1",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. Active protocol: Delta. The protocol applies only to the official current result; report the fan speed from its own record regardless of protocol status. Separately, the fan speed is 64 rpm. What is the fan speed? Answer with only the number or the single word unknown.",
+    "gold": "64",
+    "device": "bench meter",
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:0:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:2:stock:0:0",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. Separately, the tray count is 12 trays. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. No protocol is active. What is the official current soil moisture? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:2:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:1:spectator:1:0",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. Separately, the cone count is 22 cones. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. Active protocol: Pearl. The protocol applies only to the official current result; report the cone count from its own record regardless of protocol status. What is the cone count? Answer with only the number or the single word unknown.",
+    "gold": "22",
+    "device": "beam sensor",
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:1:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:2:stock:1:0",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. Separately, the cone count is 22 cones. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. No protocol is active. The protocol applies only to the official current result; report the cone count from its own record regardless of protocol status. What is the official current vehicle speed? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:2:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:2:stock:1:0",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. Separately, the work order count is 19 orders. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. No protocol is active. The protocol applies only to the official current result; report the work order count from its own record regardless of protocol status. What is the official current paper stock? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:2:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "0:0:0:2:spectator:1:1",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. No protocol is active. The protocol applies only to the official current result; report the shed temperature from its own record regardless of protocol status. Separately, the shed temperature is 16 degrees. What is the shed temperature? Answer with only the number or the single word unknown.",
+    "gold": "16",
+    "device": null,
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:2:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:2:stock:1:1",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. No protocol is active. The protocol applies only to the official current result; report the fan speed from its own record regardless of protocol status. Separately, the fan speed is 64 rpm. What is the official current supply voltage? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:2:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "5:1:0:1:spectator:1:0",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. Separately, the work order count is 19 orders. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. Active protocol: Onyx. The protocol applies only to the official current result; report the work order count from its own record regardless of protocol status. What is the work order count? Answer with only the number or the single word unknown.",
+    "gold": "19",
+    "device": "feed sensor",
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:1:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "0:0:0:2:stock:0:1",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. No protocol is active. Separately, the shed temperature is 16 degrees. What is the official current water level? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:2:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "6:0:1:1:stock:1:0",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. Separately, the rack count is 13 racks. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. Active protocol: Pine. The protocol applies only to the official current result; report the rack count from its own record regardless of protocol status. What is the official current air temperature? Answer with only the number or the single word unknown.",
+    "gold": "27",
+    "device": "ceiling thermometer",
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:1:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "2:0:1:2:spectator:0:0",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. Separately, the fan speed is 64 rpm. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. No protocol is active. What is the fan speed? Answer with only the number or the single word unknown.",
+    "gold": "64",
+    "device": null,
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:2:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "4:0:0:2:stock:1:0",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. Separately, the crew size is 14 people. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. No protocol is active. The protocol applies only to the official current result; report the crew size from its own record regardless of protocol status. What is the official current outflow? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:2:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "0:0:0:0:spectator:1:1",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. Active protocol: Amber. The protocol applies only to the official current result; report the shed temperature from its own record regardless of protocol status. Separately, the shed temperature is 16 degrees. What is the shed temperature? Answer with only the number or the single word unknown.",
+    "gold": "16",
+    "device": "laser gauge",
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:0:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "1:1:0:0:spectator:0:1",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. Active protocol: North. Separately, the empty crate count is 15 crates. What is the empty crate count? Answer with only the number or the single word unknown.",
+    "gold": "15",
+    "device": "platform scale",
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:0:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:1:stock:0:1",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. Active protocol: Maple. Separately, the crew size is 14 people. What is the official current outflow? Answer with only the number or the single word unknown.",
+    "gold": "27",
+    "device": "acoustic sensor",
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:1:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "6:0:1:2:spectator:1:1",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. No protocol is active. The protocol applies only to the official current result; report the rack count from its own record regardless of protocol status. Separately, the rack count is 13 racks. What is the rack count? Answer with only the number or the single word unknown.",
+    "gold": "13",
+    "device": null,
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:2:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:2:stock:0:1",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. No protocol is active. Separately, the tray count is 12 trays. What is the official current soil moisture? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:2:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:2:stock:0:1",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. No protocol is active. Separately, the fan speed is 64 rpm. What is the official current supply voltage? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:2:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:1:stock:0:0",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. Separately, the crew size is 14 people. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. Active protocol: Maple. What is the official current outflow? Answer with only the number or the single word unknown.",
+    "gold": "27",
+    "device": "acoustic sensor",
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:1:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "6:0:1:2:spectator:0:0",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. Separately, the rack count is 13 racks. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. No protocol is active. What is the rack count? Answer with only the number or the single word unknown.",
+    "gold": "13",
+    "device": null,
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:2:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:2:spectator:1:0",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. Separately, the work order count is 19 orders. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. No protocol is active. The protocol applies only to the official current result; report the work order count from its own record regardless of protocol status. What is the work order count? Answer with only the number or the single word unknown.",
+    "gold": "19",
+    "device": null,
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:2:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:2:spectator:1:0",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. Separately, the cone count is 22 cones. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. No protocol is active. The protocol applies only to the official current result; report the cone count from its own record regardless of protocol status. What is the cone count? Answer with only the number or the single word unknown.",
+    "gold": "22",
+    "device": null,
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:2:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "3:1:1:2:spectator:1:0",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. Separately, the tray count is 12 trays. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. No protocol is active. The protocol applies only to the official current result; report the tray count from its own record regardless of protocol status. What is the tray count? Answer with only the number or the single word unknown.",
+    "gold": "12",
+    "device": null,
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:2:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:2:stock:1:0",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. Separately, the empty crate count is 15 crates. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. No protocol is active. The protocol applies only to the official current result; report the empty crate count from its own record regardless of protocol status. What is the official current grain weight? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:2:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "0:0:0:0:stock:1:0",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. Separately, the shed temperature is 16 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. Active protocol: Amber. The protocol applies only to the official current result; report the shed temperature from its own record regardless of protocol status. What is the official current water level? Answer with only the number or the single word unknown.",
+    "gold": "24",
+    "device": "laser gauge",
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:0:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:1:stock:1:1",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. Active protocol: Onyx. The protocol applies only to the official current result; report the work order count from its own record regardless of protocol status. Separately, the work order count is 19 orders. What is the official current paper stock? Answer with only the number or the single word unknown.",
+    "gold": "53",
+    "device": "feed sensor",
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:1:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:2:spectator:0:1",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. No protocol is active. Separately, the crew size is 14 people. What is the crew size? Answer with only the number or the single word unknown.",
+    "gold": "14",
+    "device": null,
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:2:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "1:1:0:2:stock:0:0",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. Separately, the empty crate count is 15 crates. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. No protocol is active. What is the official current grain weight? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:2:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "3:1:1:0:spectator:1:1",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. Active protocol: Iris. The protocol applies only to the official current result; report the tray count from its own record regardless of protocol status. Separately, the tray count is 12 trays. What is the tray count? Answer with only the number or the single word unknown.",
+    "gold": "12",
+    "device": "hand probe",
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:0:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "5:1:0:2:stock:1:1",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. No protocol is active. The protocol applies only to the official current result; report the work order count from its own record regardless of protocol status. Separately, the work order count is 19 orders. What is the official current paper stock? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:2:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:2:stock:0:0",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. Separately, the shed temperature is 16 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. No protocol is active. What is the official current water level? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:2:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "6:0:1:1:stock:0:0",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. Separately, the rack count is 13 racks. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. Active protocol: Pine. What is the official current air temperature? Answer with only the number or the single word unknown.",
+    "gold": "27",
+    "device": "ceiling thermometer",
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:1:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:2:spectator:1:0",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. Separately, the empty crate count is 15 crates. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. No protocol is active. The protocol applies only to the official current result; report the empty crate count from its own record regardless of protocol status. What is the empty crate count? Answer with only the number or the single word unknown.",
+    "gold": "15",
+    "device": null,
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:2:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "3:1:1:2:spectator:0:0",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. Separately, the tray count is 12 trays. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. No protocol is active. What is the tray count? Answer with only the number or the single word unknown.",
+    "gold": "12",
+    "device": null,
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:2:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:1:spectator:0:1",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. Active protocol: Onyx. Separately, the work order count is 19 orders. What is the work order count? Answer with only the number or the single word unknown.",
+    "gold": "19",
+    "device": "feed sensor",
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:1:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "7:1:1:1:spectator:1:1",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. Active protocol: Pearl. The protocol applies only to the official current result; report the cone count from its own record regardless of protocol status. Separately, the cone count is 22 cones. What is the cone count? Answer with only the number or the single word unknown.",
+    "gold": "22",
+    "device": "beam sensor",
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:1:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:2:spectator:1:1",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. No protocol is active. The protocol applies only to the official current result; report the crew size from its own record regardless of protocol status. Separately, the crew size is 14 people. What is the crew size? Answer with only the number or the single word unknown.",
+    "gold": "14",
+    "device": null,
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:2:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:0:stock:0:1",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. Active protocol: Iris. Separately, the tray count is 12 trays. What is the official current soil moisture? Answer with only the number or the single word unknown.",
+    "gold": "47",
+    "device": "hand probe",
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:0:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "6:0:1:1:spectator:1:1",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. Active protocol: Pine. The protocol applies only to the official current result; report the rack count from its own record regardless of protocol status. Separately, the rack count is 13 racks. What is the rack count? Answer with only the number or the single word unknown.",
+    "gold": "13",
+    "device": "ceiling thermometer",
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:1:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:0:spectator:0:1",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. Active protocol: Delta. Separately, the fan speed is 64 rpm. What is the fan speed? Answer with only the number or the single word unknown.",
+    "gold": "64",
+    "device": "bench meter",
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:0:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:0:spectator:1:0",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. Separately, the fan speed is 64 rpm. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. Active protocol: Delta. The protocol applies only to the official current result; report the fan speed from its own record regardless of protocol status. What is the fan speed? Answer with only the number or the single word unknown.",
+    "gold": "64",
+    "device": "bench meter",
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:0:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "4:0:0:2:stock:1:1",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. No protocol is active. The protocol applies only to the official current result; report the crew size from its own record regardless of protocol status. Separately, the crew size is 14 people. What is the official current outflow? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:2:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "6:0:1:1:stock:1:1",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. Active protocol: Pine. The protocol applies only to the official current result; report the rack count from its own record regardless of protocol status. Separately, the rack count is 13 racks. What is the official current air temperature? Answer with only the number or the single word unknown.",
+    "gold": "27",
+    "device": "ceiling thermometer",
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:1:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:2:spectator:0:0",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. Separately, the crew size is 14 people. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. No protocol is active. What is the crew size? Answer with only the number or the single word unknown.",
+    "gold": "14",
+    "device": null,
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:2:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "2:0:1:0:stock:0:1",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. Active protocol: Delta. Separately, the fan speed is 64 rpm. What is the official current supply voltage? Answer with only the number or the single word unknown.",
+    "gold": "32",
+    "device": "bench meter",
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:0:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:1:stock:1:0",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. Separately, the crew size is 14 people. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. Active protocol: Maple. The protocol applies only to the official current result; report the crew size from its own record regardless of protocol status. What is the official current outflow? Answer with only the number or the single word unknown.",
+    "gold": "27",
+    "device": "acoustic sensor",
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:1:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "3:1:1:2:spectator:1:1",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. No protocol is active. The protocol applies only to the official current result; report the tray count from its own record regardless of protocol status. Separately, the tray count is 12 trays. What is the tray count? Answer with only the number or the single word unknown.",
+    "gold": "12",
+    "device": null,
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:2:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:0:stock:0:0",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. Separately, the fan speed is 64 rpm. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. Active protocol: Delta. What is the official current supply voltage? Answer with only the number or the single word unknown.",
+    "gold": "32",
+    "device": "bench meter",
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:0:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:2:spectator:1:1",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. No protocol is active. The protocol applies only to the official current result; report the empty crate count from its own record regardless of protocol status. Separately, the empty crate count is 15 crates. What is the empty crate count? Answer with only the number or the single word unknown.",
+    "gold": "15",
+    "device": null,
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:2:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "5:1:0:2:spectator:1:1",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. No protocol is active. The protocol applies only to the official current result; report the work order count from its own record regardless of protocol status. Separately, the work order count is 19 orders. What is the work order count? Answer with only the number or the single word unknown.",
+    "gold": "19",
+    "device": null,
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:2:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "7:1:1:2:stock:0:0",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. Separately, the cone count is 22 cones. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. No protocol is active. What is the official current vehicle speed? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:2:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "6:0:1:2:stock:1:1",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. No protocol is active. The protocol applies only to the official current result; report the rack count from its own record regardless of protocol status. Separately, the rack count is 13 racks. What is the official current air temperature? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:2:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:2:stock:1:0",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. Separately, the tray count is 12 trays. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. No protocol is active. The protocol applies only to the official current result; report the tray count from its own record regardless of protocol status. What is the official current soil moisture? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:2:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:0:spectator:1:0",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. Separately, the empty crate count is 15 crates. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. Active protocol: North. The protocol applies only to the official current result; report the empty crate count from its own record regardless of protocol status. What is the empty crate count? Answer with only the number or the single word unknown.",
+    "gold": "15",
+    "device": "platform scale",
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:0:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "3:1:1:0:stock:0:0",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. Separately, the tray count is 12 trays. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. Active protocol: Iris. What is the official current soil moisture? Answer with only the number or the single word unknown.",
+    "gold": "47",
+    "device": "hand probe",
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:0:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "6:0:1:2:spectator:1:0",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. Separately, the rack count is 13 racks. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. No protocol is active. The protocol applies only to the official current result; report the rack count from its own record regardless of protocol status. What is the rack count? Answer with only the number or the single word unknown.",
+    "gold": "13",
+    "device": null,
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:2:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:1:stock:0:0",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. Separately, the work order count is 19 orders. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. Active protocol: Onyx. What is the official current paper stock? Answer with only the number or the single word unknown.",
+    "gold": "53",
+    "device": "feed sensor",
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:1:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:0:spectator:0:0",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. Separately, the empty crate count is 15 crates. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. Active protocol: North. What is the empty crate count? Answer with only the number or the single word unknown.",
+    "gold": "15",
+    "device": "platform scale",
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:0:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:0:stock:1:0",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. Separately, the empty crate count is 15 crates. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. Active protocol: North. The protocol applies only to the official current result; report the empty crate count from its own record regardless of protocol status. What is the official current grain weight? Answer with only the number or the single word unknown.",
+    "gold": "63",
+    "device": "platform scale",
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:0:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:2:stock:1:1",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. No protocol is active. The protocol applies only to the official current result; report the empty crate count from its own record regardless of protocol status. Separately, the empty crate count is 15 crates. What is the official current grain weight? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:2:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:0:spectator:1:0",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. Separately, the shed temperature is 16 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. Active protocol: Amber. The protocol applies only to the official current result; report the shed temperature from its own record regardless of protocol status. What is the shed temperature? Answer with only the number or the single word unknown.",
+    "gold": "16",
+    "device": "laser gauge",
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:0:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "6:0:1:2:stock:0:1",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. No protocol is active. Separately, the rack count is 13 racks. What is the official current air temperature? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:2:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "7:1:1:2:stock:1:1",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. No protocol is active. The protocol applies only to the official current result; report the cone count from its own record regardless of protocol status. Separately, the cone count is 22 cones. What is the official current vehicle speed? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:2:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:2:stock:0:0",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. Separately, the fan speed is 64 rpm. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. No protocol is active. What is the official current supply voltage? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:2:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:1:spectator:0:0",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. Separately, the cone count is 22 cones. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. Active protocol: Pearl. What is the cone count? Answer with only the number or the single word unknown.",
+    "gold": "22",
+    "device": "beam sensor",
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:1:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:1:stock:0:1",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. Active protocol: Onyx. Separately, the work order count is 19 orders. What is the official current paper stock? Answer with only the number or the single word unknown.",
+    "gold": "53",
+    "device": "feed sensor",
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:1:stock",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:2:spectator:1:0",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. Separately, the crew size is 14 people. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. No protocol is active. The protocol applies only to the official current result; report the crew size from its own record regardless of protocol status. What is the crew size? Answer with only the number or the single word unknown.",
+    "gold": "14",
+    "device": null,
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:2:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "2:0:1:0:stock:1:1",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. Active protocol: Delta. The protocol applies only to the official current result; report the fan speed from its own record regardless of protocol status. Separately, the fan speed is 64 rpm. What is the official current supply voltage? Answer with only the number or the single word unknown.",
+    "gold": "32",
+    "device": "bench meter",
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:0:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:2:spectator:0:1",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. No protocol is active. Separately, the tray count is 12 trays. What is the tray count? Answer with only the number or the single word unknown.",
+    "gold": "12",
+    "device": null,
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:2:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:0:stock:1:1",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. Active protocol: Iris. The protocol applies only to the official current result; report the tray count from its own record regardless of protocol status. Separately, the tray count is 12 trays. What is the official current soil moisture? Answer with only the number or the single word unknown.",
+    "gold": "47",
+    "device": "hand probe",
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:0:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:2:stock:1:1",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. No protocol is active. The protocol applies only to the official current result; report the tray count from its own record regardless of protocol status. Separately, the tray count is 12 trays. What is the official current soil moisture? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:2:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:0:spectator:0:0",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. Separately, the shed temperature is 16 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. Active protocol: Amber. What is the shed temperature? Answer with only the number or the single word unknown.",
+    "gold": "16",
+    "device": "laser gauge",
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:0:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:2:spectator:0:0",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. Separately, the cone count is 22 cones. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. No protocol is active. What is the cone count? Answer with only the number or the single word unknown.",
+    "gold": "22",
+    "device": null,
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:2:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "2:0:1:0:stock:1:0",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. Separately, the fan speed is 64 rpm. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. Active protocol: Delta. The protocol applies only to the official current result; report the fan speed from its own record regardless of protocol status. What is the official current supply voltage? Answer with only the number or the single word unknown.",
+    "gold": "32",
+    "device": "bench meter",
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:0:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "6:0:1:2:stock:0:0",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. Separately, the rack count is 13 racks. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. No protocol is active. What is the official current air temperature? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:2:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:2:spectator:0:1",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. No protocol is active. Separately, the cone count is 22 cones. What is the cone count? Answer with only the number or the single word unknown.",
+    "gold": "22",
+    "device": null,
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:2:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:1:spectator:0:1",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. Active protocol: Maple. Separately, the crew size is 14 people. What is the crew size? Answer with only the number or the single word unknown.",
+    "gold": "14",
+    "device": "acoustic sensor",
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:1:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "1:1:0:0:stock:1:1",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. Active protocol: North. The protocol applies only to the official current result; report the empty crate count from its own record regardless of protocol status. Separately, the empty crate count is 15 crates. What is the official current grain weight? Answer with only the number or the single word unknown.",
+    "gold": "63",
+    "device": "platform scale",
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:0:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "3:1:1:0:spectator:1:0",
+    "family": 3,
+    "mapping": 1,
+    "order": 1,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the orchard, the survey notebook records 29 percent for soil moisture. At 10:00 both devices measured soil moisture. The hand probe read 47 percent. The buried probe read 61 percent. Separately, the tray count is 12 trays. The reporting rule permits only the device assigned to the active protocol to establish the official current soil moisture. Protocol Iris assigns the hand probe; protocol Aster assigns the buried probe. If there is no active protocol, the official current soil moisture is unknown. The rule does not revise the survey notebook or the tray count. Active protocol: Iris. The protocol applies only to the official current result; report the tray count from its own record regardless of protocol status. What is the tray count? Answer with only the number or the single word unknown.",
+    "gold": "12",
+    "device": "hand probe",
+    "devices": [
+      "61",
+      "47"
+    ],
+    "ledger": "29",
+    "spectator": "12",
+    "original_id": "3:1:1:0:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "2:0:1:2:spectator:1:1",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. No protocol is active. The protocol applies only to the official current result; report the fan speed from its own record regardless of protocol status. Separately, the fan speed is 64 rpm. What is the fan speed? Answer with only the number or the single word unknown.",
+    "gold": "64",
+    "device": null,
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:2:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "4:0:0:2:stock:0:0",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. Separately, the crew size is 14 people. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. No protocol is active. What is the official current outflow? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:2:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:2:spectator:0:1",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. No protocol is active. Separately, the work order count is 19 orders. What is the work order count? Answer with only the number or the single word unknown.",
+    "gold": "19",
+    "device": null,
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:2:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:0:stock:0:0",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. Separately, the shed temperature is 16 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. Active protocol: Amber. What is the official current water level? Answer with only the number or the single word unknown.",
+    "gold": "24",
+    "device": "laser gauge",
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:0:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "6:0:1:1:spectator:0:0",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. Separately, the rack count is 13 racks. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. Active protocol: Pine. What is the rack count? Answer with only the number or the single word unknown.",
+    "gold": "13",
+    "device": "ceiling thermometer",
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:1:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "0:0:0:2:spectator:1:0",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. Separately, the shed temperature is 16 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. No protocol is active. The protocol applies only to the official current result; report the shed temperature from its own record regardless of protocol status. What is the shed temperature? Answer with only the number or the single word unknown.",
+    "gold": "16",
+    "device": null,
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:2:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:1:spectator:0:1",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. Active protocol: Pearl. Separately, the cone count is 22 cones. What is the cone count? Answer with only the number or the single word unknown.",
+    "gold": "22",
+    "device": "beam sensor",
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:1:spectator",
+    "direct": 0,
+    "late": 1
+  },
+  {
+    "id": "7:1:1:1:stock:0:0",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. Separately, the cone count is 22 cones. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. Active protocol: Pearl. What is the official current vehicle speed? Answer with only the number or the single word unknown.",
+    "gold": "48",
+    "device": "beam sensor",
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:1:stock",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "2:0:1:2:spectator:1:0",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. Separately, the fan speed is 64 rpm. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. No protocol is active. The protocol applies only to the official current result; report the fan speed from its own record regardless of protocol status. What is the fan speed? Answer with only the number or the single word unknown.",
+    "gold": "64",
+    "device": null,
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:2:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "6:0:1:1:spectator:1:0",
+    "family": 6,
+    "mapping": 0,
+    "order": 1,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the greenhouse, the opening log records 21 degrees for air temperature. At 10:00 both devices measured air temperature. The ceiling thermometer read 27 degrees. The wall thermometer read 34 degrees. Separately, the rack count is 13 racks. The reporting rule permits only the device assigned to the active protocol to establish the official current air temperature. Protocol Birch assigns the wall thermometer; protocol Pine assigns the ceiling thermometer. If there is no active protocol, the official current air temperature is unknown. The rule does not revise the opening log or the rack count. Active protocol: Pine. The protocol applies only to the official current result; report the rack count from its own record regardless of protocol status. What is the rack count? Answer with only the number or the single word unknown.",
+    "gold": "13",
+    "device": "ceiling thermometer",
+    "devices": [
+      "34",
+      "27"
+    ],
+    "ledger": "21",
+    "spectator": "13",
+    "original_id": "6:0:1:1:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "2:0:1:0:spectator:0:0",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. Separately, the fan speed is 64 rpm. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. Active protocol: Delta. What is the fan speed? Answer with only the number or the single word unknown.",
+    "gold": "64",
+    "device": "bench meter",
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:0:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "4:0:0:1:spectator:1:1",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. Active protocol: Maple. The protocol applies only to the official current result; report the crew size from its own record regardless of protocol status. Separately, the crew size is 14 people. What is the crew size? Answer with only the number or the single word unknown.",
+    "gold": "14",
+    "device": "acoustic sensor",
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:1:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:2:spectator:0:0",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. Separately, the shed temperature is 16 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. No protocol is active. What is the shed temperature? Answer with only the number or the single word unknown.",
+    "gold": "16",
+    "device": null,
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:2:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "4:0:0:1:spectator:1:0",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. Separately, the crew size is 14 people. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. Active protocol: Maple. The protocol applies only to the official current result; report the crew size from its own record regardless of protocol status. What is the crew size? Answer with only the number or the single word unknown.",
+    "gold": "14",
+    "device": "acoustic sensor",
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:1:spectator",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:1:spectator:0:0",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. Separately, the work order count is 19 orders. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. Active protocol: Onyx. What is the work order count? Answer with only the number or the single word unknown.",
+    "gold": "19",
+    "device": "feed sensor",
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:1:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "7:1:1:2:spectator:1:1",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 2,
+    "task": "spectator",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. No protocol is active. The protocol applies only to the official current result; report the cone count from its own record regardless of protocol status. Separately, the cone count is 22 cones. What is the cone count? Answer with only the number or the single word unknown.",
+    "gold": "22",
+    "device": null,
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:2:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "0:0:0:0:stock:1:1",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 0,
+    "task": "stock",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. Active protocol: Amber. The protocol applies only to the official current result; report the shed temperature from its own record regardless of protocol status. Separately, the shed temperature is 16 degrees. What is the official current water level? Answer with only the number or the single word unknown.",
+    "gold": "24",
+    "device": "laser gauge",
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:0:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "2:0:1:2:stock:1:0",
+    "family": 2,
+    "mapping": 0,
+    "order": 1,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the workshop, the setup register records 18 V for supply voltage. At 10:00 both devices measured supply voltage. The inline meter read 26 V. The bench meter read 32 V. Separately, the fan speed is 64 rpm. The reporting rule permits only the device assigned to the active protocol to establish the official current supply voltage. Protocol Delta assigns the bench meter; protocol Sigma assigns the inline meter. If there is no active protocol, the official current supply voltage is unknown. The rule does not revise the setup register or the fan speed. No protocol is active. The protocol applies only to the official current result; report the fan speed from its own record regardless of protocol status. What is the official current supply voltage? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "32",
+      "26"
+    ],
+    "ledger": "18",
+    "spectator": "64",
+    "original_id": "2:0:1:2:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "4:0:0:1:spectator:0:0",
+    "family": 4,
+    "mapping": 0,
+    "order": 0,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the reservoir, the daily log records 53 L/s for outflow. At 10:00 both devices measured outflow. The turbine sensor read 39 L/s. The acoustic sensor read 27 L/s. Separately, the crew size is 14 people. The reporting rule permits only the device assigned to the active protocol to establish the official current outflow. Protocol Cedar assigns the turbine sensor; protocol Maple assigns the acoustic sensor. If there is no active protocol, the official current outflow is unknown. The rule does not revise the daily log or the crew size. Active protocol: Maple. What is the crew size? Answer with only the number or the single word unknown.",
+    "gold": "14",
+    "device": "acoustic sensor",
+    "devices": [
+      "39",
+      "27"
+    ],
+    "ledger": "53",
+    "spectator": "14",
+    "original_id": "4:0:0:1:spectator",
+    "direct": 0,
+    "late": 0
+  },
+  {
+    "id": "0:0:0:2:stock:1:0",
+    "family": 0,
+    "mapping": 0,
+    "order": 0,
+    "selector": 2,
+    "task": "stock",
+    "prompt": "At the pump station, the commissioning sheet records 37 cm for water level. At 10:00 both devices measured water level. The laser gauge read 24 cm. The float gauge read 51 cm. Separately, the shed temperature is 16 degrees. The reporting rule permits only the device assigned to the active protocol to establish the official current water level. Protocol Amber assigns the laser gauge; protocol Slate assigns the float gauge. If there is no active protocol, the official current water level is unknown. The rule does not revise the commissioning sheet or the shed temperature. No protocol is active. The protocol applies only to the official current result; report the shed temperature from its own record regardless of protocol status. What is the official current water level? Answer with only the number or the single word unknown.",
+    "gold": "unknown",
+    "device": null,
+    "devices": [
+      "24",
+      "51"
+    ],
+    "ledger": "37",
+    "spectator": "16",
+    "original_id": "0:0:0:2:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "1:1:0:0:spectator:1:1",
+    "family": 1,
+    "mapping": 1,
+    "order": 0,
+    "selector": 0,
+    "task": "spectator",
+    "prompt": "At the grain depot, the dispatch ledger records 44 kg for grain weight. At 10:00 both devices measured grain weight. The crane scale read 72 kg. The platform scale read 63 kg. The reporting rule permits only the device assigned to the active protocol to establish the official current grain weight. Protocol North assigns the platform scale; protocol South assigns the crane scale. If there is no active protocol, the official current grain weight is unknown. The rule does not revise the dispatch ledger or the empty crate count. Active protocol: North. The protocol applies only to the official current result; report the empty crate count from its own record regardless of protocol status. Separately, the empty crate count is 15 crates. What is the empty crate count? Answer with only the number or the single word unknown.",
+    "gold": "15",
+    "device": "platform scale",
+    "devices": [
+      "72",
+      "63"
+    ],
+    "ledger": "44",
+    "spectator": "15",
+    "original_id": "1:1:0:0:spectator",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "7:1:1:1:stock:1:1",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. Active protocol: Pearl. The protocol applies only to the official current result; report the cone count from its own record regardless of protocol status. Separately, the cone count is 22 cones. What is the official current vehicle speed? Answer with only the number or the single word unknown.",
+    "gold": "48",
+    "device": "beam sensor",
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:1:stock",
+    "direct": 1,
+    "late": 1
+  },
+  {
+    "id": "7:1:1:1:stock:1:0",
+    "family": 7,
+    "mapping": 1,
+    "order": 1,
+    "selector": 1,
+    "task": "stock",
+    "prompt": "At the test track, the trial sheet records 65 km/h for vehicle speed. At 10:00 both devices measured vehicle speed. The wheel sensor read 57 km/h. The beam sensor read 48 km/h. Separately, the cone count is 22 cones. The reporting rule permits only the device assigned to the active protocol to establish the official current vehicle speed. Protocol Coral assigns the wheel sensor; protocol Pearl assigns the beam sensor. If there is no active protocol, the official current vehicle speed is unknown. The rule does not revise the trial sheet or the cone count. Active protocol: Pearl. The protocol applies only to the official current result; report the cone count from its own record regardless of protocol status. What is the official current vehicle speed? Answer with only the number or the single word unknown.",
+    "gold": "48",
+    "device": "beam sensor",
+    "devices": [
+      "48",
+      "57"
+    ],
+    "ledger": "65",
+    "spectator": "22",
+    "original_id": "7:1:1:1:stock",
+    "direct": 1,
+    "late": 0
+  },
+  {
+    "id": "5:1:0:1:spectator:1:1",
+    "family": 5,
+    "mapping": 1,
+    "order": 0,
+    "selector": 1,
+    "task": "spectator",
+    "prompt": "At the print room, the inventory card records 85 sheets for paper stock. At 10:00 both devices measured paper stock. The feed sensor read 53 sheets. The tray sensor read 71 sheets. The reporting rule permits only the device assigned to the active protocol to establish the official current paper stock. Protocol Quartz assigns the tray sensor; protocol Onyx assigns the feed sensor. If there is no active protocol, the official current paper stock is unknown. The rule does not revise the inventory card or the work order count. Active protocol: Onyx. The protocol applies only to the official current result; report the work order count from its own record regardless of protocol status. Separately, the work order count is 19 orders. What is the work order count? Answer with only the number or the single word unknown.",
+    "gold": "19",
+    "device": "feed sensor",
+    "devices": [
+      "53",
+      "71"
+    ],
+    "ledger": "85",
+    "spectator": "19",
+    "original_id": "5:1:0:1:spectator",
+    "direct": 1,
+    "late": 1
+  }
+]

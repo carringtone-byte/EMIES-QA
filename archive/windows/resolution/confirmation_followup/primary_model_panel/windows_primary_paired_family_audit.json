@@ -1,0 +1,7490 @@
+{
+  "AfriqueQwen3_5-4B-Instruct-v2": {
+    "en": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 1,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 5.556,
+          "2": 5.556,
+          "3": 5.556
+        },
+        "gains": 1,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:official",
+            0,
+            1
+          ],
+          [
+            "en:0:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:ledger",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:separate",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    },
+    "sw": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -5.556,
+          "1": -5.556,
+          "2": 0.0,
+          "3": -5.556
+        },
+        "gains": 0,
+        "losses": 1,
+        "worlds": [
+          [
+            "sw:0:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:official",
+            1,
+            0
+          ],
+          [
+            "sw:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 2,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 1,
+            "losses": 1,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 11.111,
+          "2": 11.111,
+          "3": 11.111
+        },
+        "gains": 3,
+        "losses": 1,
+        "worlds": [
+          [
+            "sw:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:ledger",
+            0,
+            1
+          ],
+          [
+            "sw:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:0:12:0:0:ledger",
+            0,
+            1
+          ],
+          [
+            "sw:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:12:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:01:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:12:0:0:ledger",
+            0,
+            1
+          ],
+          [
+            "sw:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:12:0:0:separate",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    }
+  },
+  "Crane-Swahili-Gemma-1B": {
+    "en": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -5.556,
+          "1": -5.556,
+          "2": 0.0,
+          "3": -5.556
+        },
+        "gains": 0,
+        "losses": 1,
+        "worlds": [
+          [
+            "en:0:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "en:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:separate",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    },
+    "sw": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:separate",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    }
+  },
+  "Qwen2_5-0_5B": {
+    "en": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": -5.556,
+          "2": -5.556,
+          "3": -5.556
+        },
+        "gains": 0,
+        "losses": 1,
+        "worlds": [
+          [
+            "en:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:official",
+            1,
+            0
+          ],
+          [
+            "en:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:official",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -11.111,
+          "1": -11.111,
+          "2": 0.0,
+          "3": -11.111
+        },
+        "gains": 0,
+        "losses": 2,
+        "worlds": [
+          [
+            "en:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:2:10:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:separate",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    },
+    "sw": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -5.556,
+          "1": -5.556,
+          "2": 0.0,
+          "3": -5.556
+        },
+        "gains": 0,
+        "losses": 1,
+        "worlds": [
+          [
+            "sw:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:official",
+            1,
+            0
+          ],
+          [
+            "sw:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:official",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 1,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 5.556,
+          "1": 0.0,
+          "2": 5.556,
+          "3": 5.556
+        },
+        "gains": 1,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:separate",
+            0,
+            1
+          ],
+          [
+            "sw:2:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:separate",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    }
+  },
+  "Qwen2_5-1_5B": {
+    "en": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -11.111,
+          "1": -5.556,
+          "2": -5.556,
+          "3": -11.111
+        },
+        "gains": 0,
+        "losses": 2,
+        "worlds": [
+          [
+            "en:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:official",
+            1,
+            0
+          ],
+          [
+            "en:1:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:official",
+            1,
+            0
+          ],
+          [
+            "en:2:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:official",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -5.556,
+          "1": -5.556,
+          "2": -5.556,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 1,
+        "worlds": [
+          [
+            "en:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:separate",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    },
+    "sw": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:separate",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    }
+  },
+  "Qwen3-1_7B": {
+    "en": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -11.111,
+          "1": -11.111,
+          "2": -11.111,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 2,
+        "worlds": [
+          [
+            "en:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:3:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": -5.556,
+          "2": -5.556,
+          "3": -5.556
+        },
+        "gains": 0,
+        "losses": 1,
+        "worlds": [
+          [
+            "en:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "en:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:separate",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    },
+    "sw": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 1,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 5.556,
+          "1": 0.0,
+          "2": -5.556,
+          "3": 0.0
+        },
+        "gains": 1,
+        "losses": 1,
+        "worlds": [
+          [
+            "sw:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:official",
+            1,
+            0
+          ],
+          [
+            "sw:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:official",
+            0,
+            1
+          ],
+          [
+            "sw:2:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:official",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -5.556,
+          "1": -11.111,
+          "2": -5.556,
+          "3": -11.111
+        },
+        "gains": 0,
+        "losses": 2,
+        "worlds": [
+          [
+            "sw:0:00:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:0:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:0:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:0:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:0:12:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:12:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:3:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:12:0:0:ledger",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 3,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -27.778,
+          "1": -16.667,
+          "2": -27.778,
+          "3": -27.778
+        },
+        "gains": 0,
+        "losses": 6,
+        "worlds": [
+          [
+            "sw:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:1:12:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:2:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:10:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:02:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:12:0:0:separate",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    }
+  },
+  "Qwen3-4B": {
+    "en": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 3,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -27.778,
+          "1": -16.667,
+          "2": -27.778,
+          "3": -11.111
+        },
+        "gains": 0,
+        "losses": 5,
+        "worlds": [
+          [
+            "en:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:3:02:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:ledger",
+            1,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:separate",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    },
+    "sw": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -5.556,
+          "1": -5.556,
+          "2": -5.556,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 1,
+        "worlds": [
+          [
+            "sw:0:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:3:11:0:0:official",
+            1,
+            0
+          ],
+          [
+            "sw:3:12:0:0:official",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 5,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 5,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 6,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -66.667,
+          "1": -66.667,
+          "2": -61.111,
+          "3": -88.889
+        },
+        "gains": 0,
+        "losses": 17,
+        "worlds": [
+          [
+            "sw:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:0:02:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:0:10:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:0:11:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:0:12:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:1:02:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:1:10:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:1:11:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:1:12:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:2:00:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:2:01:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:2:02:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:2:10:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:2:11:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:2:12:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 3,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -16.667,
+          "1": -16.667,
+          "2": -16.667,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 3,
+        "worlds": [
+          [
+            "sw:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:00:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:02:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:11:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:3:12:0:0:separate",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    }
+  },
+  "SmolLM2-135M": {
+    "en": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -11.111,
+          "1": -22.222,
+          "2": -11.111,
+          "3": -22.222
+        },
+        "gains": 0,
+        "losses": 4,
+        "worlds": [
+          [
+            "en:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:02:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "en:0:10:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "en:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "en:2:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "en:2:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:separate",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    },
+    "sw": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:official",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:ledger",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": 0.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "gains": 0,
+        "losses": 0,
+        "worlds": [
+          [
+            "sw:0:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:separate",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    }
+  },
+  "Tiny-Aya-Global": {
+    "en": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 1,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 5.556,
+          "1": 5.556,
+          "2": 0.0,
+          "3": 5.556
+        },
+        "gains": 1,
+        "losses": 0,
+        "worlds": [
+          [
+            "en:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:1:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:2:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:2:12:0:0:official",
+            0,
+            1
+          ],
+          [
+            "en:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:official",
+            0,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -11.111,
+          "1": 0.0,
+          "2": -11.111,
+          "3": -11.111
+        },
+        "gains": 0,
+        "losses": 2,
+        "worlds": [
+          [
+            "en:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:0:12:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "en:1:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "en:3:12:0:0:ledger",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": 0.0,
+          "1": -11.111,
+          "2": -11.111,
+          "3": -11.111
+        },
+        "gains": 0,
+        "losses": 2,
+        "worlds": [
+          [
+            "en:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:01:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "en:0:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:0:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:0:12:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "en:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:1:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "en:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "en:3:12:0:0:separate",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    },
+    "sw": {
+      "official": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -11.111,
+          "1": 0.0,
+          "2": -11.111,
+          "3": -11.111
+        },
+        "gains": 0,
+        "losses": 2,
+        "worlds": [
+          [
+            "sw:0:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:01:0:0:official",
+            1,
+            0
+          ],
+          [
+            "sw:1:02:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:1:11:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:1:12:0:0:official",
+            1,
+            0
+          ],
+          [
+            "sw:2:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:01:0:0:official",
+            1,
+            1
+          ],
+          [
+            "sw:2:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:2:12:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:10:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:official",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:official",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "ledger": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -5.556,
+          "1": 0.0,
+          "2": -5.556,
+          "3": -5.556
+        },
+        "gains": 0,
+        "losses": 1,
+        "worlds": [
+          [
+            "sw:0:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:0:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:0:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:0:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:1:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:1:12:0:0:ledger",
+            1,
+            0
+          ],
+          [
+            "sw:2:00:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:01:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:10:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:11:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:2:12:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:00:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:01:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:02:0:0:ledger",
+            1,
+            1
+          ],
+          [
+            "sw:3:10:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:11:0:0:ledger",
+            0,
+            0
+          ],
+          [
+            "sw:3:12:0:0:ledger",
+            1,
+            1
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      },
+      "separate": {
+        "by_family": {
+          "0": {
+            "gains": 0,
+            "losses": 3,
+            "n": 6
+          },
+          "1": {
+            "gains": 0,
+            "losses": 1,
+            "n": 6
+          },
+          "2": {
+            "gains": 0,
+            "losses": 0,
+            "n": 6
+          },
+          "3": {
+            "gains": 0,
+            "losses": 2,
+            "n": 6
+          }
+        },
+        "leave_one_family_out_pp": {
+          "0": -16.667,
+          "1": -27.778,
+          "2": -33.333,
+          "3": -22.222
+        },
+        "gains": 0,
+        "losses": 6,
+        "worlds": [
+          [
+            "sw:0:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:0:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:02:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:0:10:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:0:11:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:0:12:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:1:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:01:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:02:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:1:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:1:11:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:1:12:0:0:separate",
+            0,
+            0
+          ],
+          [
+            "sw:2:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:02:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:2:12:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:00:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:01:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:02:0:0:separate",
+            1,
+            0
+          ],
+          [
+            "sw:3:10:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:11:0:0:separate",
+            1,
+            1
+          ],
+          [
+            "sw:3:12:0:0:separate",
+            1,
+            0
+          ]
+        ],
+        "note": "Fixed-deck count; drop-one-family sensitivity is not a population confidence interval."
+      }
+    }
+  }
+}

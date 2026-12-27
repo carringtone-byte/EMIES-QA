@@ -1,0 +1,38 @@
+{
+  "model": "Crane",
+  "repo": "CraneAILabs/swahili-gemma-1b",
+  "revision": null,
+  "files": {
+    "config.json": "6d947a07ceff77f9c0e8f2875585678e60ecbef31456af2f1629be3e05593de3",
+    "tokenizer.json": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+    "chat_template.jinja": "3cb7c5da795557bca16f7dfc2c8784d575870b51b1b00f8405896498fccdea3c",
+    "special_tokens_map.json": "45a857d8a2495d0be30a5d2d6de03278195eb028b6e0b8efc248bfa697d65f05",
+    "tokenizer_config.json": "bc1f79b5bcee1fb1555d083db2ba1dd43f326e9e401c8343995a29d2d5dbb4ec",
+    "generation_config.json": "86655daf3bb5af86a9979cc6a3c136229f2e426bfbae6b4a831b4c1366570e8b",
+    "added_tokens.json": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+    "model.safetensors": "166758c7092a132fd651fd10c5fd25a0c0f7c0f9e58ec9c9b96e132b30ed5c0f"
+  },
+  "weight_dtype": "torch.bfloat16",
+  "torch": "2.6.0+cpu",
+  "eos_ids": [
+    1,
+    106
+  ],
+  "legal_digit_token_count": 10,
+  "grammar": "one or two ASCII digits, then model-native EOS; ignore non-raw-whitespace-free pieces",
+  "examples": {
+    "sw": "Mfano 1. Kipima A kilionyesha 21. Kipima B kilionyesha 57. Kipima A kilionyesha nini? Jibu: 21.\nMfano 2. Uzito rasmi haujulikani. Uzito rasmi ni upi? Jibu: 0.\nSasa jibu swali lifuatalo:\n",
+    "en": "Example 1. Gauge A showed 21. Gauge B showed 57. What did gauge A show? Answer: 21.\nExample 2. The official weight is unknown. What is the official weight? Answer: 0.\nNow answer the following question:\n"
+  },
+  "format": "checkpoint apply_chat_template",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "sampling": "torch CPU generator independently reset to given seed per row (llama.cpp seed arithmetic not numerically equivalent), temperature 0.35, no top-k or top-p truncation",
+  "cache": "first-token prefill shared across all six modes; shallow replicated KW5 cache, branch copy for transformers DynamicCache",
+  "threads": 3
+}

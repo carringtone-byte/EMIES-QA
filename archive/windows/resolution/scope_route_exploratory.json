@@ -1,0 +1,68 @@
+{
+  "stock": {
+    "paired": {
+      "selector": {
+        "exact_both": 16,
+        "both_observed": 28,
+        "equal_answer_both_observed": 9,
+        "n": 32
+      },
+      "mapping": {
+        "exact_both": 17,
+        "both_observed": 28,
+        "equal_answer_both_observed": 8,
+        "n": 32
+      },
+      "order": {
+        "exact_both": 17,
+        "both_observed": 28,
+        "equal_answer_both_observed": 17,
+        "n": 32
+      }
+    },
+    "position": {
+      "device_answers": 57,
+      "first": 20,
+      "last": 37
+    },
+    "active_matched_to_routed": {}
+  },
+  "routed": {
+    "paired": {
+      "selector": {
+        "exact_both": 26,
+        "both_observed": 29,
+        "equal_answer_both_observed": 2,
+        "n": 32
+      },
+      "mapping": {
+        "exact_both": 27,
+        "both_observed": 30,
+        "equal_answer_both_observed": 2,
+        "n": 32
+      },
+      "order": {
+        "exact_both": 27,
+        "both_observed": 29,
+        "equal_answer_both_observed": 27,
+        "n": 32
+      }
+    },
+    "position": {
+      "device_answers": 60,
+      "first": 29,
+      "last": 31
+    },
+    "active_matched_to_routed": {}
+  },
+  "stock_vs_routed_order_matched": {
+    "n": 64,
+    "paired_parseable": 58,
+    "cell_counts": {
+      "stock_1_routed_1": 46,
+      "stock_1_routed_0": 2,
+      "stock_0_routed_1": 12,
+      "stock_0_routed_0": 4
+    }
+  }
+}

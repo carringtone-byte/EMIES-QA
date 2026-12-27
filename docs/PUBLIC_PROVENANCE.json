@@ -1,0 +1,687 @@
+{
+  "original_bundles": [
+    {
+      "original_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256": "85b42a7966b78d35374691c888f5239e05d56a98362a400918a34f8de24b1eeb",
+      "identical_tracked_members": 9,
+      "retained_unique_members": 64,
+      "omitted_unique_diagnostics_or_packaging": 4
+    },
+    {
+      "original_bundle": "Paper_III_Cloud_Panel_Final.zip",
+      "sha256": "9ff86612aa1787d35ecb4f6cc5679f43a1ee6629db238b8744a8ed7692d979e1",
+      "identical_tracked_members": 57,
+      "retained_unique_members": 0,
+      "omitted_unique_diagnostics_or_packaging": 0
+    },
+    {
+      "original_bundle": "Paper_III_Complete_Answer_Cloud_Six_Native_Final.zip",
+      "sha256": "5923b45de33ba927906f71f093dda78ebe5cbe35649c3421704a9d3bf15724ec",
+      "identical_tracked_members": 22,
+      "retained_unique_members": 0,
+      "omitted_unique_diagnostics_or_packaging": 0
+    },
+    {
+      "original_bundle": "Paper_III_Live_Behavior_Validation.zip",
+      "sha256": "299818d066bb657f58cec5044e39bc13e63874bcb1fbf10315c9aa2ead1485b3",
+      "identical_tracked_members": 3,
+      "retained_unique_members": 0,
+      "omitted_unique_diagnostics_or_packaging": 0
+    },
+    {
+      "original_bundle": "Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility.zip",
+      "sha256": "e8a3843c04d7c8dcae33248bf2e0d7ae1c30762cbe850d52c6b948094843543d",
+      "identical_tracked_members": 40,
+      "retained_unique_members": 4,
+      "omitted_unique_diagnostics_or_packaging": 2
+    },
+    {
+      "original_bundle": "Paper_III_Native_Quick_Validation.zip",
+      "sha256": "27a9d30c41a723de4bdbaf0a9fee93fb79cb2e5b2230879996071ac2086ae458",
+      "identical_tracked_members": 4,
+      "retained_unique_members": 0,
+      "omitted_unique_diagnostics_or_packaging": 0
+    },
+    {
+      "original_bundle": "Paper_III_Windows_Panel_Reproducibility.zip",
+      "sha256": "94262ff237082f916b8776e0c8dd3b09127a3c8703c8eac343cc1cd5fbd047cb",
+      "identical_tracked_members": 170,
+      "retained_unique_members": 1,
+      "omitted_unique_diagnostics_or_packaging": 1
+    },
+    {
+      "original_bundle": "Tiny_Aya_Complete_Native_V2_Recovery.zip",
+      "sha256": "bb2ad96397bae580b36b07fec078a74baa4a9616ad23d8169f80e0b3512c1498",
+      "identical_tracked_members": 10,
+      "retained_unique_members": 0,
+      "omitted_unique_diagnostics_or_packaging": 3
+    }
+  ],
+  "supplemental_unique_members": [
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en001-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "da22e41673015f1c16fbe1f9d7524de19aebe0dfb67a2dfc3ffbd8e80aed5a48"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en001-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "0466cfb5c456d1ce6284da089b62caae8a4a6a6c9c590928c7b3ba76d4f50f48"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en011-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "d26417ef86433c446dcd08d8feb0c8e1ff07cfb19c72fdb4538dd34df63f5f61"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en011-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "a24af519e2811f2c9431ae82fe45ee54f7f8e56e17a4578489863816520b535d"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en101-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "cd636a759856888106e786aceb12cc33f8efd8e7fc238f7488017294d52e88ae"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en101-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "4d322c29e60f46e4ad7931aa59fc21a420a2440a751d628d5ca28d42c2478207"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en111-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "ae1644ebafd182373c67335fb9a7636b7d49644a9a45be10cd99d0410887c862"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en111-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "2af885f9f8425ab0c448e9536848ab3a890f524affc4dcff85dfafa721c24573"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en201-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "c547c5b5ab0e0f449c49cb768d3c33d776f7f09c35c89a652bdf9ad5b7de071e"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en201-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "02847b6844f997732c9e6d97ba2fd9ea8620a0b6076832cbd13fe6eb1c6d9b50"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en211-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "5c68d63ff9db0e0251753f869cea3d2ed7ef116fe75a59478e16bc9800250ab5"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en211-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "58803eba8fed2f0557151701bef7bade95a29f371a353c0c5ae9e6fac61c22ac"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en301-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "829347c21fc223d527c94e25056abfeff14d5eed434d75b6311b953cf4c5b152"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en301-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "319406af9fe2e295f920210c568d8b2f1657a6336e3faecc424ba80e5c108d77"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en311-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "ca9e382943fe0df24bc64cf011890f7729d5ca42d9f9405d80da1f71a5ae5dea"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/en311-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "6254e183e1157e673349d54d279b267dfff77b15b2f69be75c14bc81cef512fa"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw001-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "d1f40b76d4f12a41de60f811a41c3ee02f77e60bc8db6c87f382c8a842ff25d6"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw001-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "591b4fb6af3563ed834defba17fb08b55b5637615c412abd94a3cf7155b2e09b"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw011-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "867145a719773a951150846603f87c6adaca174a669d153d21e45f0c6b7d6893"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw011-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "e9cf6955b66269decc265c0e8c43466db78a002141f7c44b901710fd9bfabc26"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw101-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "7ba40334b4d1459d225148479155c1f6f5deda733287005538b9e043a663f877"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw101-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "7975698684bc82f3e79e42ae51a4e3931a305dd38bae88153e0dde14a7e7c7b9"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw111-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "dc3a15cce9f102654fbef3a39411c51aca6b24c3e2cc7cf4d340e52097f80f94"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw111-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "83e72deb8367b20d12dc3fa71692debf1eb8ca853aa753e3077543259138c2c3"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw201-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "4f349d31f965c6bd8a49b9982dbb224e0a712be16e77f84f583524db136ec509"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw201-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "063dd8f8ef881be2d4c29ef89bb7a18d04127db4c9acb3acfbf5cdc879872969"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw211-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "4f9849f85e8821170af2a7bad1e2cba9493b808a851cea39697a1206aab3e715"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw211-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "d2a9b74b36026b78ad395498dede050d6ba50fdf10cdad0a4ce83a8af68baf83"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw301-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "6a6ec082ffe1989f34ea0533cc8663c359fd1d88a87f3256d262d54698f09d1a"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw301-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "4d5032f1aa7b84d12c2d0fb8b3de25c86b50c2be291a8f831d220bb7af6ee9c0"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw311-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "48da33a089b1d87b0f358867ed28f27abbc7fa94f57da913f2bcf929e76e9d33"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/Qwen3-4B/sw311-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "25aafba8c3fa4fc63602f9f44afa4de0240a868e8b77582f58b1a957f86edeff"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en001-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "da22e41673015f1c16fbe1f9d7524de19aebe0dfb67a2dfc3ffbd8e80aed5a48"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en001-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "0466cfb5c456d1ce6284da089b62caae8a4a6a6c9c590928c7b3ba76d4f50f48"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en011-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "d26417ef86433c446dcd08d8feb0c8e1ff07cfb19c72fdb4538dd34df63f5f61"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en011-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "a24af519e2811f2c9431ae82fe45ee54f7f8e56e17a4578489863816520b535d"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en101-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "cd636a759856888106e786aceb12cc33f8efd8e7fc238f7488017294d52e88ae"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en101-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "4d322c29e60f46e4ad7931aa59fc21a420a2440a751d628d5ca28d42c2478207"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en111-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "ae1644ebafd182373c67335fb9a7636b7d49644a9a45be10cd99d0410887c862"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en111-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "2af885f9f8425ab0c448e9536848ab3a890f524affc4dcff85dfafa721c24573"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en201-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "c547c5b5ab0e0f449c49cb768d3c33d776f7f09c35c89a652bdf9ad5b7de071e"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en201-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "02847b6844f997732c9e6d97ba2fd9ea8620a0b6076832cbd13fe6eb1c6d9b50"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en211-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "5c68d63ff9db0e0251753f869cea3d2ed7ef116fe75a59478e16bc9800250ab5"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en211-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "58803eba8fed2f0557151701bef7bade95a29f371a353c0c5ae9e6fac61c22ac"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en301-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "829347c21fc223d527c94e25056abfeff14d5eed434d75b6311b953cf4c5b152"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en301-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "319406af9fe2e295f920210c568d8b2f1657a6336e3faecc424ba80e5c108d77"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en311-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "ca9e382943fe0df24bc64cf011890f7729d5ca42d9f9405d80da1f71a5ae5dea"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/en311-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "6254e183e1157e673349d54d279b267dfff77b15b2f69be75c14bc81cef512fa"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw001-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "d1f40b76d4f12a41de60f811a41c3ee02f77e60bc8db6c87f382c8a842ff25d6"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw001-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "591b4fb6af3563ed834defba17fb08b55b5637615c412abd94a3cf7155b2e09b"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw011-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "867145a719773a951150846603f87c6adaca174a669d153d21e45f0c6b7d6893"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw011-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "e9cf6955b66269decc265c0e8c43466db78a002141f7c44b901710fd9bfabc26"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw101-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "7ba40334b4d1459d225148479155c1f6f5deda733287005538b9e043a663f877"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw101-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "7975698684bc82f3e79e42ae51a4e3931a305dd38bae88153e0dde14a7e7c7b9"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw111-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "dc3a15cce9f102654fbef3a39411c51aca6b24c3e2cc7cf4d340e52097f80f94"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw111-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "83e72deb8367b20d12dc3fa71692debf1eb8ca853aa753e3077543259138c2c3"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw201-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "4f349d31f965c6bd8a49b9982dbb224e0a712be16e77f84f583524db136ec509"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw201-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "063dd8f8ef881be2d4c29ef89bb7a18d04127db4c9acb3acfbf5cdc879872969"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw211-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "4f9849f85e8821170af2a7bad1e2cba9493b808a851cea39697a1206aab3e715"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw211-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "d2a9b74b36026b78ad395498dede050d6ba50fdf10cdad0a4ce83a8af68baf83"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw301-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "6a6ec082ffe1989f34ea0533cc8663c359fd1d88a87f3256d262d54698f09d1a"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw301-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "4d5032f1aa7b84d12c2d0fb8b3de25c86b50c2be291a8f831d220bb7af6ee9c0"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw311-0.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "48da33a089b1d87b0f358867ed28f27abbc7fa94f57da913f2bcf929e76e9d33"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_4B_Quantized_Heldout_Generation_Final/gguf_replay_fixtures/AfriqueQwen3_5-4B-Instruct-v2/sw311-1.txt",
+      "source_bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "sha256_original": "25aafba8c3fa4fc63602f9f44afa4de0240a868e8b77582f58b1a957f86edeff"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility/qwen_frozen_features_fp32.npz",
+      "source_bundle": "Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility.zip",
+      "sha256_original": "a76d3dd50b3c1383fca61253ff20a04db3baeed9a5f43ac87c45cd2fba6c4d5a"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility/Paper_III_Narrow_Seed_and_Checkpoint_Report.md",
+      "source_bundle": "Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility.zip",
+      "sha256_original": "6cb1d41490226ba09fcd3b7abb26b90a6f0992744c3db5f3b0938bb468acd2d2"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility/append_bilingual_summary.py",
+      "source_bundle": "Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility.zip",
+      "sha256_original": "e4b552c57079743bc3759cb7dafdce13aff2c740e5c127ad9f21fbf9c94ea4b9"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility/bilingual_paired_summary.json",
+      "source_bundle": "Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility.zip",
+      "sha256_original": "03757285f07ad604b43122954c2dd2068caac5ef1bf50cdfe882629fa51f8e3f"
+    },
+    {
+      "file": "archive/supplemental/Paper_III_Windows_Panel_Reproducibility/render_model_panel_tables.py",
+      "source_bundle": "Paper_III_Windows_Panel_Reproducibility.zip",
+      "sha256_original": "eddb398239ad75c8e6c113a2a08a7ac85bf47de18eae43a5ca501eada099fb79"
+    }
+  ],
+  "omitted_unique_nonessential_members": [
+    {
+      "bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "member": "patch_v2/gguf_whole_answer_after_durable_aya.log",
+      "sha256": "abdc032690a40e9bbbbfd8e2b7b99d9a5113bb1883294716966f40d4840be454",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "member": "Qwen3-4B.gguf-whole-answer-heldout.stderr",
+      "sha256": "37a311621e600802dcf6359b06d74e50fbf59295f3e81a787d6073b796d82893",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "member": "AfriqueQwen3_5-4B-Instruct-v2.gguf-whole-answer-heldout.stderr",
+      "sha256": "66ef8838b2db905dfa47628adac9d6e9506d21a9d1c6a535f897069b4097aaa1",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Paper_III_4B_Quantized_Heldout_Generation_Final.zip",
+      "member": "SHA256.json",
+      "sha256": "c5813b1628f95fa49593fca7561ecc55898fe0cafaf91e28bdb64f259c240eb0",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility.zip",
+      "member": "package_followup.ps1",
+      "sha256": "51dc8dd38be6d8308f6afb8b6adcfceb0e83af00269a44d01d7c138ba6ef8264",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Paper_III_Narrow_Seed_and_Checkpoint_Reproducibility.zip",
+      "member": "FOLLOWUP_SHA256SUMS.txt",
+      "sha256": "a349f6ec992075bdc41bb22dc2fd162fdbe554f924fc3a06df8de74ef86920f3",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Paper_III_Windows_Panel_Reproducibility.zip",
+      "member": "SHA256SUMS.txt",
+      "sha256": "7617a0d96397e69f385392b134d3bddafb2b49de9f92749d8bda9e6386152c26",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Tiny_Aya_Complete_Native_V2_Recovery.zip",
+      "member": "patch_v2/aya_v2_suffix_restart_battery.log",
+      "sha256": "30d14f2db997eec6ee33324e19dc58d4f04a579d30e52ac38774aa1a2643a152",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Tiny_Aya_Complete_Native_V2_Recovery.zip",
+      "member": "patch_v2/aya_v2_durable_recovery.log",
+      "sha256": "5063e8731c0dd3538d0775f695065b8b0436b3f4e80eefe3c311f312a9298692",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    },
+    {
+      "bundle": "Tiny_Aya_Complete_Native_V2_Recovery.zip",
+      "member": "SHA256.json",
+      "sha256": "95efe309a024f35523ab9f47af84ac588a589c3daa472d0f88bfedc289f71af0",
+      "reason": "historical diagnostics, packaging script, or checksum of original unredacted bundle"
+    }
+  ],
+  "metadata_edits": [
+    {
+      "file": "archive/cloud/panel/protocol_lock.json",
+      "original_sha256": "b7a570f89c22b43fc25535043714afc71ece9a755782ed4c7a73ab9ddf838b4b",
+      "public_sha256": "7fcc1aa6d634f6c9e100916dda8180c6a37bc8af45eb373708607952158bddcd",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/aya_v2_durable_recovery.meta.json",
+      "original_sha256": "fa7d9219d2f29cb9c31ddf2eab1b8a2c12a4f08b6c2fb4a7ab71f2be4deaf71a",
+      "public_sha256": "5b9ce997eb3132ef040c2059d9e5e7c13afc94d6b343c7dc7c5e4f18ecefbc54",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/aya_v2_suffix_restart_battery.meta.json",
+      "original_sha256": "1114f5d4cc7e2f3ec5810eb6da8f634a2c8cae4d098d5661b428c9f69b714002",
+      "public_sha256": "e449993bbccfbc28148bdbd54dfd8a9889dc07c15b6f8318abdfe86c1ec88491",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/aya_v2_suffix_restart_smoke.meta.json",
+      "original_sha256": "366d162c8970704db1ca3d8407dab8416c654d0af83092cdcece0749326d9f3e",
+      "public_sha256": "84ca9eea5a777a8046909656f0dd3b2fece9fedcc9b4a4e2662c445e1809cd0b",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/aya_v2_suffix_smoke.meta.json",
+      "original_sha256": "46dd97360a2e1f7efafa3ab3ab167a38d10772652bcc90a5592847416dfd5e29",
+      "public_sha256": "5eab9b194524896d61a8d9bb115d1c84801ce089448eea0dc8f7eca5275b7d49",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/qwen17_battery_v2.meta.json",
+      "original_sha256": "a35bfd1b9ed8a5e5fe92d4d13ee5e520c5fdd2e505835c4ec8b4a93804963829",
+      "public_sha256": "85d20d0ceff491f5a4f05d3266105db94c7bf99371f33ef4365b29107edd8fbe",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/qwen17_crossworld_fit.meta.json",
+      "original_sha256": "5199de9680cf7e320833a12dcf09a7fdc0c4917414161e3996b1c075c39de89b",
+      "public_sha256": "1a002fdd57069a6bbdae037b03dfff713094af074f619d98a75828ecddcbe284",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/qwen17_embedding_path_v2.meta.json",
+      "original_sha256": "262ee1d86766057d4eddcd245625a806c277ef7ed410a55b42300d9004138e46",
+      "public_sha256": "c0217db66f1918dcdb9d4e5dcf66f40e4f68e5c95633c9a7376f4262e6830247",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/qwen17_smoke.meta.json",
+      "original_sha256": "010fbbebf0bc0c547b37b6c3fd9637c63644210374d0da834d826aa33075beb2",
+      "public_sha256": "447f34c45acf11f166cd52f54a5b903a8e9f5f92d1155e15a4cbe78b135d771b",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/qwen17_smoke_cutfixed.meta.json",
+      "original_sha256": "0dfe139c58b4a14369982e4e5012e436fb344f15802ee9ea05c2108e3509e851",
+      "public_sha256": "5b5150f3b8e0d6e8c9ad78e16ae99dbe6b4b02a93eb0d8db1ae88ed9ea89406c",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/patch_v2/qwen17_smoke_matchedcut.meta.json",
+      "original_sha256": "9d6f136b71708000c59463dac36b2e4150483d29cb0ea9fbbed9ab3754df5e61",
+      "public_sha256": "e35931c8cccb01539ff056e0aa47d69248d66741029bd9166003ee7922514d2f",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/primary_model_panel/README_PANEL.md",
+      "original_sha256": "cc6639d7e5e4e6651eb5585ba71fd836ef2dd08b566ceb752bf7c95a38d73715",
+      "public_sha256": "df7947bbe245770caa10eb327e8a248cb348334d69286f510c064db94221a065",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_complete_pool_v2_screen.ps1",
+      "original_sha256": "1d5bee689cbb288ec6dc9eab89b1dcc565e50286ddd8ce01858404e50c5fc287",
+      "public_sha256": "dfba50530f9a8e05694b2534b1aed295f83a8fac92ef360622efe8685bf62038",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_complete_pool_v2_screen2.ps1",
+      "original_sha256": "a80ed085db7cfb191afa5e68ff8d2c27ca1603fb866082d0ff011667029159a7",
+      "public_sha256": "a1c737a1242597dbf721da7187d070f5477de329dd00b4ac6d0a19240ce10581",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_context448.ps1",
+      "original_sha256": "08d3e949c9b0f4c93b8edd1c703764ae8ecb2008ad75540fe05a924e09e9f4a9",
+      "public_sha256": "69f04de588ee5062ea8408c6f347fcb45b8d87d6a3acee0d299c48fa89f3407c",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_exact_cue_patch.ps1",
+      "original_sha256": "5829e3d3643cbd728e82513d4f487b7a045aa61375d5319875ea46153d225f64",
+      "public_sha256": "778f3e365d1254b2c629c6b53511940a09fce65555cc9e606055a84c080a2d60",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_exact_cue_patch_tail.ps1",
+      "original_sha256": "d23160c6e21878896f219bc557a74fa366fbaea718fc052230b62168c1d241f9",
+      "public_sha256": "872a709beb3e0ad5a09d9abf00c1840ada957c3e45a51900069f62746961a03b",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_grouped_signed_replay.ps1",
+      "original_sha256": "0ce47a337fd56a20bb92d7d151da8c4561eeca8ebe935101e1000b077d067cd8",
+      "public_sha256": "6ea16b6844668bcd16b5d1270a9f6be081d63cac65bf6bd091aeec73a9b69beb",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_missing_rows_only.ps1",
+      "original_sha256": "b95523460ada99c67b565722b28949bc941235fe04e81c8f16ae2ff9898601c1",
+      "public_sha256": "73f69c22c237798c921ad2a0cd17cf90f7cacdc463ec148a6ee92b9736a0ad55",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_whole_answer_after_aya.ps1",
+      "original_sha256": "fb76ab56a486f686c4575559eb50ae74e7d4d91e60b701eb0b965914710461ed",
+      "public_sha256": "cf2e08e78e829ec49fdd2d1e6984b7cc55cfbe71ffd7614359db22f49edd36c5",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_whole_answer_after_durable_aya.ps1",
+      "original_sha256": "4be60a84fa750297a944971e33ea325e904f7089f56fb22e70a475e188d93bf3",
+      "public_sha256": "7b6c68ccd5c81509372b8d5d7270e231216d6aac5cd80def377611b529dc5026",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_gguf_whole_answer_after_v2_resume.ps1",
+      "original_sha256": "c4881c4c40e77533c00277e38970c7b530a7882c1580116329ac64dd66560a08",
+      "public_sha256": "9e57151e3aff2c1d668fd9b5178d253a1bffefac44c797604af9aa5b957a47c5",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_primary_model_panel.py",
+      "original_sha256": "dae29ca34ca9edd78c4ea1f31a5c93e4faf0d59ac60db51d345e44dc8cd886d1",
+      "public_sha256": "5bf70a54ecadf88ee2f5a5176e37fa62d1c3f173d7ad77198b977bf9f075eb7b",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_qwen17_complete_battery_v2.ps1",
+      "original_sha256": "4d0bd4f762862b754a131d4caf816a90db26f9045c12c34b401a14d76e9bb756",
+      "public_sha256": "ef445a4665edb6d1a51e20ec4821900fdbcf6d8291e9451ef0e3216a02e81ae7",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_qwen17_embedding_path_v2.ps1",
+      "original_sha256": "3184ff996f4ea1cb24fdb00f9feac5c36bf3ed9a521cfd8b3142b5a4a6fbe981",
+      "public_sha256": "abb7581132a6512b3a8164ab1519383cd3d1d20e6e6b23a2d68f238269bffae2",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/run_qwen17_secant_check.ps1",
+      "original_sha256": "e81bd671e60bd2d3f0a64d5557db348978b630a78ff96560534021d9846bf57d",
+      "public_sha256": "ad0731f970893272147da1c221bdc9ec0a7a7c656ed9d7104a6a4791325daea8",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/signed_qwen17_retry.ps1",
+      "original_sha256": "4dea5383942018d38fa7bcdce6828fbd928a03c16a4c7d0e6b26547ee448bb2e",
+      "public_sha256": "40ed646b47d2c1851d4ba48aee87450ce6d239b54008c2637df518013bda3757",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "validation/runtime.json",
+      "original_sha256": "d6753e6025bcd2e7cd3bf76f7fae2f10ff9570c82c8f906edff4b519be272b5f",
+      "public_sha256": "8d556ad22aed56ef4ef7abca5d83928ca5f9bd09cbe241cd047bca809c15fbed",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "validation/validate_quick_native.py",
+      "original_sha256": "3c1efd940c8b8747fe49bb2c2e33adff65179b3789ef04ad8f5d84260b56f3a1",
+      "public_sha256": "d8ccd64810af12eb159ddcf8d1df37b41acb12752ebcae21226cc73e7639aa37",
+      "reason": "environment-specific paths or private source references removed; portable runner separately documented"
+    },
+    {
+      "file": "archive/cloud/panel/SHA256SUMS.txt",
+      "original_sha256": "6779f069227da22a68ed3b977d2aad56003e1b71c96037ee2623477e5a5fd7da",
+      "public_sha256": "d35033faa5de1bc86437b56a6d05d0768ea04afa40f25b2b5bb159f565ed91c2",
+      "reason": "public subtree manifest regenerated after metadata-only sanitation"
+    },
+    {
+      "file": "archive/cloud/native_patch/SHA256SUMS.txt",
+      "original_sha256": "8133784311a0c50bc89db53a65fb1627dd29951a2610e40c14cd4ff821f259ad",
+      "public_sha256": "fac18e9bed6067508174cdb5f5f25fcabca3d22ea3af158d47f0cb94be284f9d",
+      "reason": "public subtree manifest regenerated after metadata-only sanitation"
+    }
+  ],
+  "original_archive_manifest_sha256": "5f315e6d67ef3d7ef447780313baa2d24ff99027853d68fd72baac3c165e39bd",
+  "source_claim": "All frozen science records are retained as-is; selected historical path metadata and diagnostics are intentionally excluded. No raw generation text, gold labels, frozen features, or numeric patch results edited.",
+  "withheld_typesetting_artifacts": [
+    {
+      "file": "archive/windows/resolution/confirmation_followup/primary_model_panel/paired_source_paragraph.tex",
+      "sha256": "a3c047e55ae6201f97f22afe947f461ca2e0789ed87c2c753dab96f9042c27a5",
+      "reason": "manuscript-derived typesetting artifacts intentionally withheld from GitHub publication; raw results preserved"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/primary_model_panel/paper_panel_methods_working.tex",
+      "sha256": "4131a24395981abfbc5d5ac626dd5e8230c89b596cfa01376940c0fa341d2df8",
+      "reason": "manuscript-derived typesetting artifacts intentionally withheld from GitHub publication; raw results preserved"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/primary_model_panel/primary_panel_allarms.tex",
+      "sha256": "2ce22022dffb2546e674ad7c2453646a2440a4ccdd947a1f48ebea5669fe61f5",
+      "reason": "manuscript-derived typesetting artifacts intentionally withheld from GitHub publication; raw results preserved"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/primary_model_panel/primary_panel_seedtable.tex",
+      "sha256": "e35e117c64d11db11ea5be199c42dfd95230aeece7c85cfcfdbb775d8a491c5d",
+      "reason": "manuscript-derived typesetting artifacts intentionally withheld from GitHub publication; raw results preserved"
+    },
+    {
+      "file": "archive/windows/resolution/confirmation_followup/primary_model_panel/primary_panel_table.tex",
+      "sha256": "35ff88bd15ced995d45de6c49a4e6c3b4eba47857b37aeeb45b0691307452161",
+      "reason": "manuscript-derived typesetting artifacts intentionally withheld from GitHub publication; raw results preserved"
+    }
+  ],
+  "publication_scope": "No PDF or manuscript TeX distributed. The complete local research source is retained separately."
+}

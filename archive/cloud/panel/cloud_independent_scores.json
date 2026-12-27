@@ -1,0 +1,4313 @@
+{
+  "KW5": {
+    "rows_per_mode": 904,
+    "modes": {
+      "greedy": {
+        "en": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              2,
+              4
+            ],
+            "separate": [
+              1,
+              4
+            ],
+            "unknown": [
+              0,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              2,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 1,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            }
+          ]
+        }
+      },
+      "17": {
+        "en": {
+          "controls": {
+            "source0": [
+              2,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              1,
+              4
+            ],
+            "separate": [
+              2,
+              4
+            ],
+            "unknown": [
+              0,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              1,
+              4
+            ],
+            "source1": [
+              1,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              1,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            }
+          ]
+        }
+      },
+      "29": {
+        "en": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              1,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              3,
+              4
+            ],
+            "unknown": [
+              0,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              1,
+              4
+            ],
+            "ledger": [
+              2,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "43": {
+        "en": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              1,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              0,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              1,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 1,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 1,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 1,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "71": {
+        "en": {
+          "controls": {
+            "source0": [
+              2,
+              4
+            ],
+            "source1": [
+              1,
+              4
+            ],
+            "ledger": [
+              3,
+              4
+            ],
+            "separate": [
+              3,
+              4
+            ],
+            "unknown": [
+              0,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 2,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 2
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              1,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 1,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            }
+          ]
+        }
+      },
+      "101": {
+        "en": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              1,
+              4
+            ],
+            "unknown": [
+              0,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              1,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              2,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 2,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 2,
+              "correct_after": 2
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 2,
+              "correct_after": 2
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 2,
+              "correct_after": 2
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            }
+          ]
+        }
+      }
+    },
+    "sampled_decoding_deltas": {
+      "en": {
+        "paired_neutral_scope_ledger_delta_per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "sw": {
+        "paired_neutral_scope_ledger_delta_per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    }
+  },
+  "MORENA": {
+    "rows_per_mode": 904,
+    "modes": {
+      "greedy": {
+        "en": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              3,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 8,
+              "correct_after": 8
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 8,
+              "correct_after": 8
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 8,
+              "correct_after": 8
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 8,
+              "correct_after": 8
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 3,
+              "correct_after": 3
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 2
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 3,
+              "correct_after": 2
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 2
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "17": {
+        "en": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              1,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 8,
+              "correct_after": 8
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 8,
+              "correct_after": 8
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 8,
+              "correct_after": 8
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 8,
+              "correct_after": 8
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              1,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 3,
+              "correct_after": 3
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 2
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 3,
+              "correct_after": 2
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 2
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "29": {
+        "en": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              1,
+              4
+            ],
+            "ledger": [
+              3,
+              4
+            ],
+            "separate": [
+              1,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 2,
+              "correct_after": 3
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 3,
+              "correct_after": 2
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 2,
+              "loss": 0,
+              "correct_before": 2,
+              "correct_after": 4
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 2,
+              "loss": 1,
+              "correct_before": 3,
+              "correct_after": 4
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              2,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "43": {
+        "en": {
+          "controls": {
+            "source0": [
+              3,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              2,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 6,
+              "correct_after": 6
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 6,
+              "correct_after": 5
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 6,
+              "correct_after": 5
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 6,
+              "correct_after": 5
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              2,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "71": {
+        "en": {
+          "controls": {
+            "source0": [
+              3,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              3,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 6,
+              "correct_after": 6
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 6,
+              "correct_after": 5
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 2,
+              "correct_before": 6,
+              "correct_after": 4
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 2,
+              "correct_before": 6,
+              "correct_after": 4
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              2,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              1,
+              4
+            ],
+            "unknown": [
+              2,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 2,
+              "correct_after": 3
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 2,
+              "correct_after": 3
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 2,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 2,
+              "correct_after": 2
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "101": {
+        "en": {
+          "controls": {
+            "source0": [
+              4,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              3,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 6,
+              "correct_after": 6
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 6,
+              "correct_after": 5
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 6,
+              "correct_after": 5
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 1,
+              "correct_before": 6,
+              "correct_after": 5
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 1,
+              "correct_after": 1
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              2,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 2,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 2
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "official",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "ledger",
+              "paired_worlds": 24,
+              "gain": 1,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 1
+            },
+            {
+              "scope": 1,
+              "cue": 2,
+              "task": "separate",
+              "paired_worlds": 24,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      }
+    },
+    "sampled_decoding_deltas": {
+      "en": {
+        "paired_neutral_scope_ledger_delta_per_seed": [
+          0.0,
+          0.041666666666666664,
+          0.0,
+          0.0,
+          0.041666666666666664
+        ],
+        "mean": 0.016666666666666666,
+        "sd": 0.02282177322938192
+      },
+      "sw": {
+        "paired_neutral_scope_ledger_delta_per_seed": [
+          0.0,
+          0.041666666666666664,
+          0.041666666666666664,
+          0.041666666666666664,
+          0.08333333333333333
+        ],
+        "mean": 0.041666666666666664,
+        "sd": 0.02946278254943948
+      }
+    }
+  },
+  "Crane": {
+    "rows_per_mode": 48,
+    "modes": {
+      "greedy": {
+        "en": {
+          "controls": {
+            "source0": [
+              2,
+              4
+            ],
+            "source1": [
+              2,
+              4
+            ],
+            "ledger": [
+              1,
+              4
+            ],
+            "separate": [
+              3,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "17": {
+        "en": {
+          "controls": {
+            "source0": [
+              1,
+              4
+            ],
+            "source1": [
+              2,
+              4
+            ],
+            "ledger": [
+              1,
+              4
+            ],
+            "separate": [
+              2,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "29": {
+        "en": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              1,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "43": {
+        "en": {
+          "controls": {
+            "source0": [
+              3,
+              4
+            ],
+            "source1": [
+              2,
+              4
+            ],
+            "ledger": [
+              2,
+              4
+            ],
+            "separate": [
+              3,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "71": {
+        "en": {
+          "controls": {
+            "source0": [
+              4,
+              4
+            ],
+            "source1": [
+              2,
+              4
+            ],
+            "ledger": [
+              4,
+              4
+            ],
+            "separate": [
+              4,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              2,
+              4
+            ],
+            "source1": [
+              0,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      },
+      "101": {
+        "en": {
+          "controls": {
+            "source0": [
+              2,
+              4
+            ],
+            "source1": [
+              2,
+              4
+            ],
+            "ledger": [
+              2,
+              4
+            ],
+            "separate": [
+              3,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        },
+        "sw": {
+          "controls": {
+            "source0": [
+              0,
+              4
+            ],
+            "source1": [
+              1,
+              4
+            ],
+            "ledger": [
+              0,
+              4
+            ],
+            "separate": [
+              0,
+              4
+            ],
+            "unknown": [
+              4,
+              4
+            ]
+          },
+          "qualifies": false,
+          "paired": [
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "official",
+              "paired_worlds": 1,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "ledger",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            },
+            {
+              "scope": 0,
+              "cue": 1,
+              "task": "separate",
+              "paired_worlds": 0,
+              "gain": 0,
+              "loss": 0,
+              "correct_before": 0,
+              "correct_after": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

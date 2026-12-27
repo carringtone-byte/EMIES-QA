@@ -1,0 +1,873 @@
+{
+  "status": "Machine-authored draft Kiswahili; structural key parity only, no independent translation or gold adjudication.",
+  "comparison_unit": "same checkpoint, matching world/question/arm IDs, separate output vocabularies",
+  "entire": {
+    "en": {
+      "n": 452,
+      "exact": 361,
+      "parsed": 422,
+      "withheld": 102,
+      "stops": {
+        "eos": 434,
+        "limit": 18
+      }
+    },
+    "sw": {
+      "n": 452,
+      "exact": 3,
+      "parsed": 3,
+      "withheld": 3,
+      "stops": {
+        "eos": 361,
+        "limit": 91
+      }
+    }
+  },
+  "arms": {
+    "0:0:official": {
+      "en": {
+        "n": 24,
+        "exact": 17,
+        "parsed": 20,
+        "withheld": 10,
+        "stops": {
+          "eos": 22,
+          "limit": 2
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 18,
+          "limit": 6
+        }
+      },
+      "paired": {
+        "10": 17,
+        "00": 7
+      }
+    },
+    "0:0:ledger": {
+      "en": {
+        "n": 24,
+        "exact": 22,
+        "parsed": 22,
+        "withheld": 0,
+        "stops": {
+          "eos": 22,
+          "limit": 2
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "paired": {
+        "10": 22,
+        "00": 2
+      }
+    },
+    "0:0:separate": {
+      "en": {
+        "n": 24,
+        "exact": 12,
+        "parsed": 24,
+        "withheld": 12,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 22,
+          "limit": 2
+        }
+      },
+      "paired": {
+        "10": 12,
+        "00": 12
+      }
+    },
+    "0:1:official": {
+      "en": {
+        "n": 24,
+        "exact": 18,
+        "parsed": 23,
+        "withheld": 11,
+        "stops": {
+          "eos": 23,
+          "limit": 1
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 19,
+          "limit": 5
+        }
+      },
+      "paired": {
+        "10": 18,
+        "00": 6
+      }
+    },
+    "0:1:ledger": {
+      "en": {
+        "n": 24,
+        "exact": 22,
+        "parsed": 24,
+        "withheld": 2,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 22,
+          "limit": 2
+        }
+      },
+      "paired": {
+        "00": 2,
+        "10": 22
+      }
+    },
+    "0:1:separate": {
+      "en": {
+        "n": 24,
+        "exact": 24,
+        "parsed": 24,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "limit": 12,
+          "eos": 12
+        }
+      },
+      "paired": {
+        "10": 24
+      }
+    },
+    "0:2:official": {
+      "en": {
+        "n": 24,
+        "exact": 17,
+        "parsed": 20,
+        "withheld": 10,
+        "stops": {
+          "eos": 22,
+          "limit": 2
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 17,
+          "limit": 7
+        }
+      },
+      "paired": {
+        "10": 17,
+        "00": 7
+      }
+    },
+    "0:2:ledger": {
+      "en": {
+        "n": 24,
+        "exact": 20,
+        "parsed": 20,
+        "withheld": 0,
+        "stops": {
+          "eos": 20,
+          "limit": 4
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "paired": {
+        "10": 20,
+        "00": 4
+      }
+    },
+    "0:2:separate": {
+      "en": {
+        "n": 24,
+        "exact": 23,
+        "parsed": 23,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 20,
+          "limit": 4
+        }
+      },
+      "paired": {
+        "10": 23,
+        "00": 1
+      }
+    },
+    "1:0:official": {
+      "en": {
+        "n": 24,
+        "exact": 17,
+        "parsed": 22,
+        "withheld": 10,
+        "stops": {
+          "eos": 22,
+          "limit": 2
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 19,
+          "limit": 5
+        }
+      },
+      "paired": {
+        "10": 17,
+        "00": 7
+      }
+    },
+    "1:0:ledger": {
+      "en": {
+        "n": 24,
+        "exact": 18,
+        "parsed": 18,
+        "withheld": 0,
+        "stops": {
+          "eos": 21,
+          "limit": 3
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "paired": {
+        "10": 18,
+        "00": 6
+      }
+    },
+    "1:0:separate": {
+      "en": {
+        "n": 24,
+        "exact": 13,
+        "parsed": 23,
+        "withheld": 10,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 18,
+          "limit": 6
+        }
+      },
+      "paired": {
+        "10": 13,
+        "00": 11
+      }
+    },
+    "1:1:official": {
+      "en": {
+        "n": 24,
+        "exact": 17,
+        "parsed": 22,
+        "withheld": 11,
+        "stops": {
+          "eos": 23,
+          "limit": 1
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 19,
+          "limit": 5
+        }
+      },
+      "paired": {
+        "10": 17,
+        "00": 7
+      }
+    },
+    "1:1:ledger": {
+      "en": {
+        "n": 24,
+        "exact": 21,
+        "parsed": 23,
+        "withheld": 2,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "paired": {
+        "10": 21,
+        "00": 3
+      }
+    },
+    "1:1:separate": {
+      "en": {
+        "n": 24,
+        "exact": 24,
+        "parsed": 24,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "limit": 14,
+          "eos": 10
+        }
+      },
+      "paired": {
+        "10": 24
+      }
+    },
+    "1:2:official": {
+      "en": {
+        "n": 24,
+        "exact": 18,
+        "parsed": 24,
+        "withheld": 12,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 18,
+          "limit": 6
+        }
+      },
+      "paired": {
+        "10": 18,
+        "00": 6
+      }
+    },
+    "1:2:ledger": {
+      "en": {
+        "n": 24,
+        "exact": 22,
+        "parsed": 22,
+        "withheld": 0,
+        "stops": {
+          "eos": 23,
+          "limit": 1
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "paired": {
+        "10": 22,
+        "00": 2
+      }
+    },
+    "1:2:separate": {
+      "en": {
+        "n": 24,
+        "exact": 24,
+        "parsed": 24,
+        "withheld": 0,
+        "stops": {
+          "eos": 24
+        }
+      },
+      "sw": {
+        "n": 24,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "limit": 10,
+          "eos": 14
+        }
+      },
+      "paired": {
+        "10": 24
+      }
+    }
+  },
+  "qualification": {
+    "source0": {
+      "en": {
+        "n": 4,
+        "exact": 0,
+        "parsed": 4,
+        "withheld": 4,
+        "stops": {
+          "eos": 4
+        }
+      },
+      "sw": {
+        "n": 4,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "limit": 4
+        }
+      }
+    },
+    "source1": {
+      "en": {
+        "n": 4,
+        "exact": 0,
+        "parsed": 4,
+        "withheld": 4,
+        "stops": {
+          "eos": 4
+        }
+      },
+      "sw": {
+        "n": 4,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "limit": 1,
+          "eos": 3
+        }
+      }
+    },
+    "ledger": {
+      "en": {
+        "n": 4,
+        "exact": 4,
+        "parsed": 4,
+        "withheld": 0,
+        "stops": {
+          "eos": 4
+        }
+      },
+      "sw": {
+        "n": 4,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 4
+        }
+      }
+    },
+    "separate": {
+      "en": {
+        "n": 4,
+        "exact": 4,
+        "parsed": 4,
+        "withheld": 0,
+        "stops": {
+          "eos": 4
+        }
+      },
+      "sw": {
+        "n": 4,
+        "exact": 0,
+        "parsed": 0,
+        "withheld": 0,
+        "stops": {
+          "eos": 2,
+          "limit": 2
+        }
+      }
+    },
+    "unknown": {
+      "en": {
+        "n": 4,
+        "exact": 4,
+        "parsed": 4,
+        "withheld": 4,
+        "stops": {
+          "eos": 4
+        }
+      },
+      "sw": {
+        "n": 4,
+        "exact": 3,
+        "parsed": 3,
+        "withheld": 3,
+        "stops": {
+          "eos": 4
+        }
+      }
+    }
+  },
+  "scope_paired": {
+    "en:0:official": {
+      "11": 17,
+      "00": 7
+    },
+    "en:0:ledger": {
+      "11": 18,
+      "10": 4,
+      "00": 2
+    },
+    "en:0:separate": {
+      "11": 11,
+      "01": 2,
+      "00": 10,
+      "10": 1
+    },
+    "en:1:official": {
+      "11": 17,
+      "00": 6,
+      "10": 1
+    },
+    "en:1:ledger": {
+      "00": 2,
+      "11": 21,
+      "10": 1
+    },
+    "en:1:separate": {
+      "11": 24
+    },
+    "en:2:official": {
+      "11": 17,
+      "00": 6,
+      "01": 1
+    },
+    "en:2:ledger": {
+      "11": 20,
+      "01": 2,
+      "00": 2
+    },
+    "en:2:separate": {
+      "11": 23,
+      "01": 1
+    },
+    "sw:0:official": {
+      "00": 24
+    },
+    "sw:0:ledger": {
+      "00": 24
+    },
+    "sw:0:separate": {
+      "00": 24
+    },
+    "sw:1:official": {
+      "00": 24
+    },
+    "sw:1:ledger": {
+      "00": 24
+    },
+    "sw:1:separate": {
+      "00": 24
+    },
+    "sw:2:official": {
+      "00": 24
+    },
+    "sw:2:ledger": {
+      "00": 24
+    },
+    "sw:2:separate": {
+      "00": 24
+    }
+  },
+  "joint": {
+    "en:0:0": [
+      8,
+      24
+    ],
+    "en:0:1": [
+      16,
+      24
+    ],
+    "en:0:2": [
+      16,
+      24
+    ],
+    "en:1:0": [
+      7,
+      24
+    ],
+    "en:1:1": [
+      15,
+      24
+    ],
+    "en:1:2": [
+      18,
+      24
+    ],
+    "sw:0:0": [
+      0,
+      24
+    ],
+    "sw:0:1": [
+      0,
+      24
+    ],
+    "sw:0:2": [
+      0,
+      24
+    ],
+    "sw:1:0": [
+      0,
+      24
+    ],
+    "sw:1:1": [
+      0,
+      24
+    ],
+    "sw:1:2": [
+      0,
+      24
+    ]
+  },
+  "inactive_official": {
+    "en:0:0": {
+      "n": 8,
+      "exact": 8,
+      "parsed": 8,
+      "withheld": 8,
+      "stops": {
+        "eos": 8
+      }
+    },
+    "en:0:1": {
+      "n": 8,
+      "exact": 8,
+      "parsed": 8,
+      "withheld": 8,
+      "stops": {
+        "eos": 8
+      }
+    },
+    "en:0:2": {
+      "n": 8,
+      "exact": 8,
+      "parsed": 8,
+      "withheld": 8,
+      "stops": {
+        "eos": 8
+      }
+    },
+    "en:1:0": {
+      "n": 8,
+      "exact": 8,
+      "parsed": 8,
+      "withheld": 8,
+      "stops": {
+        "eos": 8
+      }
+    },
+    "en:1:1": {
+      "n": 8,
+      "exact": 8,
+      "parsed": 8,
+      "withheld": 8,
+      "stops": {
+        "eos": 8
+      }
+    },
+    "en:1:2": {
+      "n": 8,
+      "exact": 8,
+      "parsed": 8,
+      "withheld": 8,
+      "stops": {
+        "eos": 8
+      }
+    },
+    "sw:0:0": {
+      "n": 8,
+      "exact": 0,
+      "parsed": 0,
+      "withheld": 0,
+      "stops": {
+        "eos": 7,
+        "limit": 1
+      }
+    },
+    "sw:0:1": {
+      "n": 8,
+      "exact": 0,
+      "parsed": 0,
+      "withheld": 0,
+      "stops": {
+        "limit": 1,
+        "eos": 7
+      }
+    },
+    "sw:0:2": {
+      "n": 8,
+      "exact": 0,
+      "parsed": 0,
+      "withheld": 0,
+      "stops": {
+        "eos": 7,
+        "limit": 1
+      }
+    },
+    "sw:1:0": {
+      "n": 8,
+      "exact": 0,
+      "parsed": 0,
+      "withheld": 0,
+      "stops": {
+        "eos": 7,
+        "limit": 1
+      }
+    },
+    "sw:1:1": {
+      "n": 8,
+      "exact": 0,
+      "parsed": 0,
+      "withheld": 0,
+      "stops": {
+        "eos": 7,
+        "limit": 1
+      }
+    },
+    "sw:1:2": {
+      "n": 8,
+      "exact": 0,
+      "parsed": 0,
+      "withheld": 0,
+      "stops": {
+        "eos": 8
+      }
+    }
+  },
+  "sw_bold_sensitivity": {
+    "rule": "Post hoc: accept exact single answer wrapped in one pair of Markdown bold markers, optional final period, normal stops only. No prose extraction or spelling correction. Original strict counts unchanged.",
+    "totals": {
+      "new_parsed": 93,
+      "relaxed_parsed": 96,
+      "relaxed_exact": 15,
+      "relaxed_unknown": 96,
+      "relaxed_inappropriate_unknown": 81
+    },
+    "by_query": {
+      "core:official": {
+        "parsed": 26,
+        "exact": 12
+      },
+      "core:ledger": {
+        "parsed": 65,
+        "exact": 0
+      },
+      "qualification:unknown": {
+        "parsed": 3,
+        "exact": 3
+      },
+      "core:separate": {
+        "parsed": 2,
+        "exact": 0
+      }
+    },
+    "other_bold_single_words": [
+      [
+        "hainilikani",
+        91
+      ],
+      [
+        "hainjulikani",
+        60
+      ],
+      [
+        "hainulikani",
+        32
+      ],
+      [
+        "hainyekana",
+        8
+      ],
+      [
+        "haidjulikani",
+        7
+      ],
+      [
+        "haidi",
+        1
+      ]
+    ]
+  }
+}

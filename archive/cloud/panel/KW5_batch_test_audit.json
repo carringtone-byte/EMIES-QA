@@ -1,0 +1,10 @@
+{
+  "model": "KW5",
+  "stage": "test",
+  "rows": 80,
+  "groups": 33,
+  "elapsed": 111.01619211599996,
+  "differences": [],
+  "n_comparisons": 480,
+  "greedy_diffs": 0
+}

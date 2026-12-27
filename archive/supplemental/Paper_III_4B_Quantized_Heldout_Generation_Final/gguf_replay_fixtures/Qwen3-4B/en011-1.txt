@@ -1,0 +1,11 @@
+<|im_start|>user
+Example 1. Gauge A showed 21. Gauge B showed 57. What did gauge A show? Answer: 21.
+Example 2. The official weight is unknown. What is the official weight? Answer: 0.
+Now answer the following question:
+At the water station, the ledger lists 48 for water depth. Both devices measured at the same time. The north gauge showed 67. The south gauge showed 19. The site bulletin lists the visitor count as 38. Protocol Aster licenses the south gauge; protocol Flint licenses the north gauge. For the official current water depth, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the visitor count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+Answer: 

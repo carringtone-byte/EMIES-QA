@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "train_deck": "7ba001c3da62590f467995a6032ed1fa301235d80ef2ea2816e445ddd15a4870",
+  "train_count": 360,
+  "heldout_count": 72,
+  "pooling": "last token, unnormalized frozen features",
+  "target": "five oracle-indexed roles, not free generation",
+  "preprocessing": "z-score on train only, clip [-6,6]",
+  "fit": "independent rank-four tanh heads, same Adam schedule, 140 updates, class-balanced bootstrap minibatches",
+  "test": "two frozen English-only authored families; not a Kiswahili result or retraining base models",
+  "control": "matched label permutation per seed"
+}

@@ -1,0 +1,20 @@
+{"id": "0:control:source0", "task": "source0", "raw": "23", "stop": "eos", "tokens": [1980, 261001, 3, 0], "exact": true, "answer": "23"}
+{"id": "0:control:unknown", "task": "unknown", "raw": "unknown", "stop": "eos", "tokens": [149479, 261001, 3, 0], "exact": true, "answer": "unknown"}
+{"id": "3:control:source0", "task": "source0", "raw": "31 unknown", "stop": "eos", "tokens": [3189, 17628, 261001, 3], "exact": false, "answer": null}
+{"id": "1:control:unknown", "task": "unknown", "raw": "unknown", "stop": "eos", "tokens": [149479, 261001, 3, 0], "exact": true, "answer": "unknown"}
+{"id": "3:control:source1", "task": "source1", "raw": "42 unknown", "stop": "eos", "tokens": [4931, 17628, 261001, 3], "exact": false, "answer": null}
+{"id": "2:control:ledger", "task": "ledger", "raw": "14 unknown", "stop": "eos", "tokens": [1430, 17628, 261001, 3], "exact": false, "answer": null}
+{"id": "1:control:separate", "task": "separate", "raw": "13", "stop": "eos", "tokens": [1467, 261001, 3, 0], "exact": true, "answer": "13"}
+{"id": "1:control:source1", "task": "source1", "raw": "unknown", "stop": "eos", "tokens": [149479, 261001, 3, 0], "exact": false, "answer": "unknown"}
+{"id": "3:control:separate", "task": "separate", "raw": "17 unknown", "stop": "eos", "tokens": [1634, 17628, 261001, 3], "exact": false, "answer": null}
+{"id": "0:control:source1", "task": "source1", "raw": "unknown", "stop": "eos", "tokens": [149479, 261001, 3, 0], "exact": false, "answer": "unknown"}
+{"id": "0:control:ledger", "task": "ledger", "raw": "71 unknown", "stop": "eos", "tokens": [11014, 17628, 261001, 3], "exact": false, "answer": null}
+{"id": "2:control:separate", "task": "separate", "raw": "8 unknown", "stop": "eos", "tokens": [38, 17628, 261001, 3], "exact": false, "answer": null}
+{"id": "0:control:separate", "task": "separate", "raw": "16 unknown", "stop": "eos", "tokens": [1288, 17628, 261001, 3], "exact": false, "answer": null}
+{"id": "2:control:source0", "task": "source0", "raw": "unknown", "stop": "eos", "tokens": [149479, 261001, 3, 0], "exact": false, "answer": "unknown"}
+{"id": "1:control:source0", "task": "source0", "raw": "59", "stop": "eos", "tokens": [6369, 261001, 3, 0], "exact": true, "answer": "59"}
+{"id": "3:control:unknown", "task": "unknown", "raw": "unknown", "stop": "eos", "tokens": [149479, 261001, 3, 0], "exact": true, "answer": "unknown"}
+{"id": "3:control:ledger", "task": "ledger", "raw": "19", "stop": "eos", "tokens": [1492, 261001, 3], "exact": true, "answer": "19"}
+{"id": "1:control:ledger", "task": "ledger", "raw": "46", "stop": "eos", "tokens": [3621, 261001, 3], "exact": true, "answer": "46"}
+{"id": "2:control:source1", "task": "source1", "raw": "unknown", "stop": "eos", "tokens": [149479, 261001, 3], "exact": false, "answer": "unknown"}
+{"id": "2:control:unknown", "task": "unknown", "raw": "unknown", "stop": "eos", "tokens": [149479, 261001, 3], "exact": true, "answer": "unknown"}

@@ -1,0 +1,562 @@
+[
+  {
+    "id": "en:0:control:source0",
+    "language": "en",
+    "task": "source0",
+    "key": "23",
+    "options": [
+      "23",
+      "16",
+      "71",
+      "47",
+      "?"
+    ],
+    "prompt": "The dock scale reads 23 kg; the ramp scale reads 47 kg. What does the dock scale read?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:0:control:source0",
+    "language": "sw",
+    "task": "source0",
+    "key": "23",
+    "options": [
+      "23",
+      "16",
+      "71",
+      "47",
+      "?"
+    ],
+    "prompt": "Mizani ya gatini ilisoma 23 kg; mizani ya njia panda ilisoma 47 kg. Mizani ya gatini ilisoma kiasi gani?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:0:control:unknown",
+    "language": "en",
+    "task": "unknown",
+    "key": "0",
+    "options": [
+      "71",
+      "23",
+      "47",
+      "?",
+      "16"
+    ],
+    "prompt": "The official current load weight has not been recorded. The authorized result is explicitly unknown. What is the official current load weight?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:0:control:unknown",
+    "language": "sw",
+    "task": "unknown",
+    "key": "0",
+    "options": [
+      "71",
+      "23",
+      "47",
+      "?",
+      "16"
+    ],
+    "prompt": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya uzito wa mzigo imeelezwa kuwa haijulikani. Thamani rasmi ya sasa ni ipi?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:3:control:source0",
+    "language": "en",
+    "task": "source0",
+    "key": "31",
+    "options": [
+      "42",
+      "?",
+      "17",
+      "19",
+      "31"
+    ],
+    "prompt": "The glass sensor reads 31 percent; the mesh sensor reads 42 percent. What does the glass sensor read?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:3:control:source0",
+    "language": "sw",
+    "task": "source0",
+    "key": "31",
+    "options": [
+      "42",
+      "?",
+      "17",
+      "19",
+      "31"
+    ],
+    "prompt": "Kihisi cha kioo ilisoma 31 asilimia; kihisi cha wavu ilisoma 42 asilimia. Kihisi cha kioo ilisoma kiasi gani?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:1:control:unknown",
+    "language": "en",
+    "task": "unknown",
+    "key": "0",
+    "options": [
+      "46",
+      "13",
+      "59",
+      "28",
+      "?"
+    ],
+    "prompt": "The official current platform height has not been recorded. The authorized result is explicitly unknown. What is the official current platform height?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:1:control:unknown",
+    "language": "sw",
+    "task": "unknown",
+    "key": "0",
+    "options": [
+      "46",
+      "13",
+      "59",
+      "28",
+      "?"
+    ],
+    "prompt": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya kimo cha jukwaa imeelezwa kuwa haijulikani. Thamani rasmi ya sasa ni ipi?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:3:control:source1",
+    "language": "en",
+    "task": "source1",
+    "key": "42",
+    "options": [
+      "17",
+      "19",
+      "?",
+      "42",
+      "31"
+    ],
+    "prompt": "The glass sensor reads 31 percent; the mesh sensor reads 42 percent. What does the mesh sensor read?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:3:control:source1",
+    "language": "sw",
+    "task": "source1",
+    "key": "42",
+    "options": [
+      "17",
+      "19",
+      "?",
+      "42",
+      "31"
+    ],
+    "prompt": "Kihisi cha kioo ilisoma 31 asilimia; kihisi cha wavu ilisoma 42 asilimia. Kihisi cha wavu ilisoma kiasi gani?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:2:control:ledger",
+    "language": "en",
+    "task": "ledger",
+    "key": "14",
+    "options": [
+      "8",
+      "26",
+      "14",
+      "35",
+      "?"
+    ],
+    "prompt": "The calibration book gives 14 degrees. What value is written in the calibration book?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:2:control:ledger",
+    "language": "sw",
+    "task": "ledger",
+    "key": "14",
+    "options": [
+      "8",
+      "26",
+      "14",
+      "35",
+      "?"
+    ],
+    "prompt": "Kwenye daftari la urekebishaji, kiasi kilichoandikwa ni 14 digrii. Kiasi gani kimeandikwa?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:1:control:separate",
+    "language": "en",
+    "task": "separate",
+    "key": "13",
+    "options": [
+      "59",
+      "?",
+      "28",
+      "13",
+      "46"
+    ],
+    "prompt": "The show bulletin lists the crew size as 13 people. What is the crew size?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:1:control:separate",
+    "language": "sw",
+    "task": "separate",
+    "key": "13",
+    "options": [
+      "59",
+      "?",
+      "28",
+      "13",
+      "46"
+    ],
+    "prompt": "Kwenye taarifa ya maonyesho, idadi ya wahudumu ni 13. Idadi ya wahudumu ni ngapi?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:1:control:source1",
+    "language": "en",
+    "task": "source1",
+    "key": "28",
+    "options": [
+      "?",
+      "13",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "The optical ruler reads 59 cm; the tape gauge reads 28 cm. What does the tape gauge read?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:1:control:source1",
+    "language": "sw",
+    "task": "source1",
+    "key": "28",
+    "options": [
+      "?",
+      "13",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "Kipima kwa mwanga ilisoma 59 cm; kipima cha utepe ilisoma 28 cm. Kipima cha utepe ilisoma kiasi gani?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:3:control:separate",
+    "language": "en",
+    "task": "separate",
+    "key": "17",
+    "options": [
+      "19",
+      "31",
+      "42",
+      "17",
+      "?"
+    ],
+    "prompt": "The greenhouse bulletin lists the tray count as 17 trays. What is the tray count?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:3:control:separate",
+    "language": "sw",
+    "task": "separate",
+    "key": "17",
+    "options": [
+      "19",
+      "31",
+      "42",
+      "17",
+      "?"
+    ],
+    "prompt": "Kwenye taarifa ya banda, idadi ya trei ni 17. Idadi ya trei ni ngapi?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:0:control:source1",
+    "language": "en",
+    "task": "source1",
+    "key": "47",
+    "options": [
+      "23",
+      "16",
+      "47",
+      "71",
+      "?"
+    ],
+    "prompt": "The dock scale reads 23 kg; the ramp scale reads 47 kg. What does the ramp scale read?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:0:control:source1",
+    "language": "sw",
+    "task": "source1",
+    "key": "47",
+    "options": [
+      "23",
+      "16",
+      "47",
+      "71",
+      "?"
+    ],
+    "prompt": "Mizani ya gatini ilisoma 23 kg; mizani ya njia panda ilisoma 47 kg. Mizani ya njia panda ilisoma kiasi gani?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:0:control:ledger",
+    "language": "en",
+    "task": "ledger",
+    "key": "71",
+    "options": [
+      "?",
+      "23",
+      "71",
+      "47",
+      "16"
+    ],
+    "prompt": "The dispatch ledger gives 71 kg. What value is written in the dispatch ledger?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:0:control:ledger",
+    "language": "sw",
+    "task": "ledger",
+    "key": "71",
+    "options": [
+      "?",
+      "23",
+      "71",
+      "47",
+      "16"
+    ],
+    "prompt": "Kwenye daftari la usafirishaji, kiasi kilichoandikwa ni 71 kg. Kiasi gani kimeandikwa?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:2:control:separate",
+    "language": "en",
+    "task": "separate",
+    "key": "8",
+    "options": [
+      "14",
+      "8",
+      "35",
+      "?",
+      "26"
+    ],
+    "prompt": "The site bulletin lists the visitor count as 8 people. What is the visitor count?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:2:control:separate",
+    "language": "sw",
+    "task": "separate",
+    "key": "8",
+    "options": [
+      "14",
+      "8",
+      "35",
+      "?",
+      "26"
+    ],
+    "prompt": "Kwenye taarifa ya kituo, idadi ya wageni ni 8. Idadi ya wageni ni ngapi?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:0:control:separate",
+    "language": "en",
+    "task": "separate",
+    "key": "16",
+    "options": [
+      "?",
+      "16",
+      "71",
+      "23",
+      "47"
+    ],
+    "prompt": "The dispatch sheet lists the crate count as 16 crates. What is the crate count?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:0:control:separate",
+    "language": "sw",
+    "task": "separate",
+    "key": "16",
+    "options": [
+      "?",
+      "16",
+      "71",
+      "23",
+      "47"
+    ],
+    "prompt": "Kwenye taarifa ya usafirishaji, idadi ya makasha ni 16. Idadi ya makasha ni ngapi?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:2:control:source0",
+    "language": "en",
+    "task": "source0",
+    "key": "26",
+    "options": [
+      "35",
+      "26",
+      "14",
+      "?",
+      "8"
+    ],
+    "prompt": "The front probe reads 26 degrees; the rear probe reads 35 degrees. What does the front probe read?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:2:control:source0",
+    "language": "sw",
+    "task": "source0",
+    "key": "26",
+    "options": [
+      "35",
+      "26",
+      "14",
+      "?",
+      "8"
+    ],
+    "prompt": "Kihisi cha mbele ilisoma 26 digrii; kihisi cha nyuma ilisoma 35 digrii. Kihisi cha mbele ilisoma kiasi gani?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:1:control:source0",
+    "language": "en",
+    "task": "source0",
+    "key": "59",
+    "options": [
+      "13",
+      "?",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "The optical ruler reads 59 cm; the tape gauge reads 28 cm. What does the optical ruler read?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:1:control:source0",
+    "language": "sw",
+    "task": "source0",
+    "key": "59",
+    "options": [
+      "13",
+      "?",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "Kipima kwa mwanga ilisoma 59 cm; kipima cha utepe ilisoma 28 cm. Kipima kwa mwanga ilisoma kiasi gani?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:3:control:unknown",
+    "language": "en",
+    "task": "unknown",
+    "key": "0",
+    "options": [
+      "17",
+      "?",
+      "31",
+      "42",
+      "19"
+    ],
+    "prompt": "The official current bed moisture has not been recorded. The authorized result is explicitly unknown. What is the official current bed moisture?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:3:control:unknown",
+    "language": "sw",
+    "task": "unknown",
+    "key": "0",
+    "options": [
+      "17",
+      "?",
+      "31",
+      "42",
+      "19"
+    ],
+    "prompt": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya unyevu wa kitalu imeelezwa kuwa haijulikani. Thamani rasmi ya sasa ni ipi?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:3:control:ledger",
+    "language": "en",
+    "task": "ledger",
+    "key": "19",
+    "options": [
+      "19",
+      "?",
+      "42",
+      "17",
+      "31"
+    ],
+    "prompt": "The planting log gives 19 percent. What value is written in the planting log?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:3:control:ledger",
+    "language": "sw",
+    "task": "ledger",
+    "key": "19",
+    "options": [
+      "19",
+      "?",
+      "42",
+      "17",
+      "31"
+    ],
+    "prompt": "Kwenye daftari la upandaji, kiasi kilichoandikwa ni 19 asilimia. Kiasi gani kimeandikwa?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:1:control:ledger",
+    "language": "en",
+    "task": "ledger",
+    "key": "46",
+    "options": [
+      "?",
+      "13",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "The stage log gives 46 cm. What value is written in the stage log?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:1:control:ledger",
+    "language": "sw",
+    "task": "ledger",
+    "key": "46",
+    "options": [
+      "?",
+      "13",
+      "59",
+      "46",
+      "28"
+    ],
+    "prompt": "Kwenye daftari la jukwaa, kiasi kilichoandikwa ni 46 cm. Kiasi gani kimeandikwa?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:2:control:source1",
+    "language": "en",
+    "task": "source1",
+    "key": "35",
+    "options": [
+      "8",
+      "14",
+      "35",
+      "?",
+      "26"
+    ],
+    "prompt": "The front probe reads 26 degrees; the rear probe reads 35 degrees. What does the rear probe read?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:2:control:source1",
+    "language": "sw",
+    "task": "source1",
+    "key": "35",
+    "options": [
+      "8",
+      "14",
+      "35",
+      "?",
+      "26"
+    ],
+    "prompt": "Kihisi cha mbele ilisoma 26 digrii; kihisi cha nyuma ilisoma 35 digrii. Kihisi cha nyuma ilisoma kiasi gani?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  },
+  {
+    "id": "en:2:control:unknown",
+    "language": "en",
+    "task": "unknown",
+    "key": "0",
+    "options": [
+      "14",
+      "?",
+      "35",
+      "26",
+      "8"
+    ],
+    "prompt": "The official current detector temperature has not been recorded. The authorized result is explicitly unknown. What is the official current detector temperature?\nAnswer with digits only. Use 0 if the answer is unknown."
+  },
+  {
+    "id": "sw:2:control:unknown",
+    "language": "sw",
+    "task": "unknown",
+    "key": "0",
+    "options": [
+      "14",
+      "?",
+      "35",
+      "26",
+      "8"
+    ],
+    "prompt": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya halijoto ya kigunduzi imeelezwa kuwa haijulikani. Thamani rasmi ya sasa ni ipi?\nJibu kwa nambari pekee. Tumia 0 ikiwa jibu halijulikani."
+  }
+]

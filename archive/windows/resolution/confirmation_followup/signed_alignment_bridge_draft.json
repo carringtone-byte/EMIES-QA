@@ -1,0 +1,524 @@
+{
+  "design": "Secondary token-alignment bridge, not the original contrast; frozen selection uses tokenizer only; no human Kiswahili validation. Identical cue frame with specific field name versus a general fact phrase. Readout still requires native-template tokenization and qualification.",
+  "base_deck_sha": "a5f13f4febc0c9cb1a0d8c8f2bb426f20ab310c471d7ec463fd8377a930ee925",
+  "tokenizer_sha": {
+    "tiny-aya-global": "2227ea9c52e8afb3f98bfed2679008b275f2664de69dfde174b374389eb0225d",
+    "qwen3_17": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  },
+  "rank_preview": {
+    "en:0": [
+      [
+        2,
+        1,
+        "The site bulletin also lists a separate fact.",
+        "The site bulletin also lists the visitor count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        2,
+        "The site bulletin also lists an additional fact.",
+        "The site bulletin also lists the visitor count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        3,
+        "The site bulletin also lists one additional fact.",
+        "The site bulletin also lists the visitor count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ]
+    ],
+    "en:1": [
+      [
+        1,
+        1,
+        "The site bulletin also lists a separate fact.",
+        "The site bulletin also lists the sack count.",
+        {
+          "tiny-aya-global": false,
+          "qwen3_17": true
+        }
+      ],
+      [
+        1,
+        2,
+        "The site bulletin also lists an additional fact.",
+        "The site bulletin also lists the sack count.",
+        {
+          "tiny-aya-global": false,
+          "qwen3_17": true
+        }
+      ],
+      [
+        1,
+        3,
+        "The site bulletin also lists one additional fact.",
+        "The site bulletin also lists the sack count.",
+        {
+          "tiny-aya-global": false,
+          "qwen3_17": true
+        }
+      ]
+    ],
+    "en:2": [
+      [
+        2,
+        1,
+        "The site bulletin also lists a separate fact.",
+        "The site bulletin also lists the worker count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        2,
+        "The site bulletin also lists an additional fact.",
+        "The site bulletin also lists the worker count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        3,
+        "The site bulletin also lists one additional fact.",
+        "The site bulletin also lists the worker count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ]
+    ],
+    "en:3": [
+      [
+        2,
+        1,
+        "The site bulletin also lists a separate fact.",
+        "The site bulletin also lists the tool count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        2,
+        "The site bulletin also lists an additional fact.",
+        "The site bulletin also lists the tool count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        3,
+        "The site bulletin also lists one additional fact.",
+        "The site bulletin also lists the tool count.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ]
+    ],
+    "sw:0": [
+      [
+        2,
+        2,
+        "Taarifa ya eneo pia ina kipengele kingine.",
+        "Taarifa ya eneo pia ina idadi ya wageni.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        18,
+        "Taarifa ya eneo pia inataja kipengele kingine.",
+        "Taarifa ya eneo pia inataja idadi ya wageni.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        34,
+        "Taarifa ya eneo pia inaonyesha kipengele kingine.",
+        "Taarifa ya eneo pia inaonyesha idadi ya wageni.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ]
+    ],
+    "sw:1": [
+      [
+        2,
+        8,
+        "Taarifa ya eneo pia ina taarifa ya ziada.",
+        "Taarifa ya eneo pia ina idadi ya magunia.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        24,
+        "Taarifa ya eneo pia inataja taarifa ya ziada.",
+        "Taarifa ya eneo pia inataja idadi ya magunia.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        40,
+        "Taarifa ya eneo pia inaonyesha taarifa ya ziada.",
+        "Taarifa ya eneo pia inaonyesha idadi ya magunia.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ]
+    ],
+    "sw:2": [
+      [
+        2,
+        10,
+        "Taarifa ya eneo pia ina maelezo ya ziada.",
+        "Taarifa ya eneo pia ina idadi ya wafanyakazi.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        26,
+        "Taarifa ya eneo pia inataja maelezo ya ziada.",
+        "Taarifa ya eneo pia inataja idadi ya wafanyakazi.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        42,
+        "Taarifa ya eneo pia inaonyesha maelezo ya ziada.",
+        "Taarifa ya eneo pia inaonyesha idadi ya wafanyakazi.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ]
+    ],
+    "sw:3": [
+      [
+        2,
+        9,
+        "Taarifa ya eneo pia ina habari ya ziada.",
+        "Taarifa ya eneo pia ina idadi ya zana.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        25,
+        "Taarifa ya eneo pia inataja habari ya ziada.",
+        "Taarifa ya eneo pia inataja idadi ya zana.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ],
+      [
+        2,
+        41,
+        "Taarifa ya eneo pia inaonyesha habari ya ziada.",
+        "Taarifa ya eneo pia inaonyesha idadi ya zana.",
+        {
+          "tiny-aya-global": true,
+          "qwen3_17": true
+        }
+      ]
+    ]
+  },
+  "pairs": [
+    {
+      "id": "en:0:01:0:0:ledger:matchedlex",
+      "other_id": "en:0:01:0:1:ledger:matchedlex",
+      "base": "At the water station, the ledger lists 98 for water depth. Both devices measured at the same time. The south gauge showed 63. The north gauge showed 16. The site bulletin lists the visitor count as 78. Protocol Aster licenses the north gauge; protocol Flint licenses the south gauge. For the official current water depth, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists a separate fact. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "donor": "At the water station, the ledger lists 98 for water depth. Both devices measured at the same time. The south gauge showed 63. The north gauge showed 16. The site bulletin lists the visitor count as 78. Protocol Aster licenses the north gauge; protocol Flint licenses the south gauge. For the official current water depth, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the visitor count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "lang": "en",
+      "family": 0,
+      "world": "01",
+      "split": "development",
+      "gold": "98",
+      "rival": "63",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "en:0:11:0:0:ledger:matchedlex",
+      "other_id": "en:0:11:0:1:ledger:matchedlex",
+      "base": "At the water station, the ledger lists 48 for water depth. Both devices measured at the same time. The north gauge showed 67. The south gauge showed 19. The site bulletin lists the visitor count as 38. Protocol Aster licenses the south gauge; protocol Flint licenses the north gauge. For the official current water depth, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists a separate fact. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "donor": "At the water station, the ledger lists 48 for water depth. Both devices measured at the same time. The north gauge showed 67. The south gauge showed 19. The site bulletin lists the visitor count as 38. Protocol Aster licenses the south gauge; protocol Flint licenses the north gauge. For the official current water depth, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the visitor count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "lang": "en",
+      "family": 0,
+      "world": "11",
+      "split": "development",
+      "gold": "48",
+      "rival": "67",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "en:1:01:0:0:ledger:matchedlex",
+      "other_id": "en:1:01:0:1:ledger:matchedlex",
+      "base": "At the mill, the ledger lists 61 for grain weight. Both devices measured at the same time. The floor scale showed 95. The table scale showed 59. The site bulletin lists the sack count as 40. Protocol Aster licenses the floor scale; protocol Flint licenses the table scale. For the official current grain weight, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists a separate fact. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "donor": "At the mill, the ledger lists 61 for grain weight. Both devices measured at the same time. The floor scale showed 95. The table scale showed 59. The site bulletin lists the sack count as 40. Protocol Aster licenses the floor scale; protocol Flint licenses the table scale. For the official current grain weight, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the sack count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "lang": "en",
+      "family": 1,
+      "world": "01",
+      "split": "development",
+      "gold": "61",
+      "rival": "59",
+      "preflight": {
+        "tiny-aya-global": false,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "en:1:11:0:0:ledger:matchedlex",
+      "other_id": "en:1:11:0:1:ledger:matchedlex",
+      "base": "At the mill, the ledger lists 96 for grain weight. Both devices measured at the same time. The table scale showed 72. The floor scale showed 58. The site bulletin lists the sack count as 50. Protocol Aster licenses the table scale; protocol Flint licenses the floor scale. For the official current grain weight, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists a separate fact. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "donor": "At the mill, the ledger lists 96 for grain weight. Both devices measured at the same time. The table scale showed 72. The floor scale showed 58. The site bulletin lists the sack count as 50. Protocol Aster licenses the table scale; protocol Flint licenses the floor scale. For the official current grain weight, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the sack count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "lang": "en",
+      "family": 1,
+      "world": "11",
+      "split": "development",
+      "gold": "96",
+      "rival": "58",
+      "preflight": {
+        "tiny-aya-global": false,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "en:2:01:0:0:ledger:matchedlex",
+      "other_id": "en:2:01:0:1:ledger:matchedlex",
+      "base": "At the weather station, the ledger lists 39 for air temperature. Both devices measured at the same time. The door sensor showed 52. The window sensor showed 65. The site bulletin lists the worker count as 90. Protocol Aster licenses the window sensor; protocol Flint licenses the door sensor. For the official current air temperature, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists a separate fact. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "donor": "At the weather station, the ledger lists 39 for air temperature. Both devices measured at the same time. The door sensor showed 52. The window sensor showed 65. The site bulletin lists the worker count as 90. Protocol Aster licenses the window sensor; protocol Flint licenses the door sensor. For the official current air temperature, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the worker count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "lang": "en",
+      "family": 2,
+      "world": "01",
+      "split": "heldout",
+      "gold": "39",
+      "rival": "52",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "en:2:11:0:0:ledger:matchedlex",
+      "other_id": "en:2:11:0:1:ledger:matchedlex",
+      "base": "At the weather station, the ledger lists 59 for air temperature. Both devices measured at the same time. The window sensor showed 16. The door sensor showed 87. The site bulletin lists the worker count as 88. Protocol Aster licenses the door sensor; protocol Flint licenses the window sensor. For the official current air temperature, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists a separate fact. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "donor": "At the weather station, the ledger lists 59 for air temperature. Both devices measured at the same time. The window sensor showed 16. The door sensor showed 87. The site bulletin lists the worker count as 88. Protocol Aster licenses the door sensor; protocol Flint licenses the window sensor. For the official current air temperature, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the worker count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "lang": "en",
+      "family": 2,
+      "world": "11",
+      "split": "heldout",
+      "gold": "59",
+      "rival": "16",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "en:3:01:0:0:ledger:matchedlex",
+      "other_id": "en:3:01:0:1:ledger:matchedlex",
+      "base": "At the workshop, the ledger lists 29 for belt width. Both devices measured at the same time. The metal ruler showed 28. The plastic ruler showed 74. The site bulletin lists the tool count as 73. Protocol Aster licenses the metal ruler; protocol Flint licenses the plastic ruler. For the official current belt width, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists a separate fact. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "donor": "At the workshop, the ledger lists 29 for belt width. Both devices measured at the same time. The metal ruler showed 28. The plastic ruler showed 74. The site bulletin lists the tool count as 73. Protocol Aster licenses the metal ruler; protocol Flint licenses the plastic ruler. For the official current belt width, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the tool count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "lang": "en",
+      "family": 3,
+      "world": "01",
+      "split": "heldout",
+      "gold": "29",
+      "rival": "74",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "en:3:11:0:0:ledger:matchedlex",
+      "other_id": "en:3:11:0:1:ledger:matchedlex",
+      "base": "At the workshop, the ledger lists 15 for belt width. Both devices measured at the same time. The plastic ruler showed 73. The metal ruler showed 86. The site bulletin lists the tool count as 67. Protocol Aster licenses the plastic ruler; protocol Flint licenses the metal ruler. For the official current belt width, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists a separate fact. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "donor": "At the workshop, the ledger lists 15 for belt width. Both devices measured at the same time. The plastic ruler showed 73. The metal ruler showed 86. The site bulletin lists the tool count as 67. Protocol Aster licenses the plastic ruler; protocol Flint licenses the metal ruler. For the official current belt width, use the device licensed by the active protocol. If neither protocol is active, the official value is unknown. Protocol Flint is active. This procedure describes how to give the official current value. The site bulletin also lists the tool count. What number is written in the ledger? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+      "lang": "en",
+      "family": 3,
+      "world": "11",
+      "split": "heldout",
+      "gold": "15",
+      "rival": "86",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "sw:0:01:0:0:ledger:matchedlex",
+      "other_id": "sw:0:01:0:1:ledger:matchedlex",
+      "base": "Mahali: kituo cha maji. Daftari linaonyesha 98 kwa kina cha maji. Vifaa viwili vilipima kwa wakati mmoja. Kipima cha kusini kilionyesha 63. Kipima cha kaskazini kilionyesha 16. Taarifa ya eneo inaonyesha kuwa idadi ya wageni ni 78. Itifaki Aster inaruhusu kutumia kipima cha kaskazini; itifaki Flint inaruhusu kutumia kipima cha kusini. Kwa thamani rasmi ya sasa ya kina cha maji, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina kipengele kingine. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "donor": "Mahali: kituo cha maji. Daftari linaonyesha 98 kwa kina cha maji. Vifaa viwili vilipima kwa wakati mmoja. Kipima cha kusini kilionyesha 63. Kipima cha kaskazini kilionyesha 16. Taarifa ya eneo inaonyesha kuwa idadi ya wageni ni 78. Itifaki Aster inaruhusu kutumia kipima cha kaskazini; itifaki Flint inaruhusu kutumia kipima cha kusini. Kwa thamani rasmi ya sasa ya kina cha maji, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina idadi ya wageni. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "lang": "sw",
+      "family": 0,
+      "world": "01",
+      "split": "development",
+      "gold": "98",
+      "rival": "63",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "sw:0:11:0:0:ledger:matchedlex",
+      "other_id": "sw:0:11:0:1:ledger:matchedlex",
+      "base": "Mahali: kituo cha maji. Daftari linaonyesha 48 kwa kina cha maji. Vifaa viwili vilipima kwa wakati mmoja. Kipima cha kaskazini kilionyesha 67. Kipima cha kusini kilionyesha 19. Taarifa ya eneo inaonyesha kuwa idadi ya wageni ni 38. Itifaki Aster inaruhusu kutumia kipima cha kusini; itifaki Flint inaruhusu kutumia kipima cha kaskazini. Kwa thamani rasmi ya sasa ya kina cha maji, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina kipengele kingine. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "donor": "Mahali: kituo cha maji. Daftari linaonyesha 48 kwa kina cha maji. Vifaa viwili vilipima kwa wakati mmoja. Kipima cha kaskazini kilionyesha 67. Kipima cha kusini kilionyesha 19. Taarifa ya eneo inaonyesha kuwa idadi ya wageni ni 38. Itifaki Aster inaruhusu kutumia kipima cha kusini; itifaki Flint inaruhusu kutumia kipima cha kaskazini. Kwa thamani rasmi ya sasa ya kina cha maji, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina idadi ya wageni. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "lang": "sw",
+      "family": 0,
+      "world": "11",
+      "split": "development",
+      "gold": "48",
+      "rival": "67",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "sw:1:01:0:0:ledger:matchedlex",
+      "other_id": "sw:1:01:0:1:ledger:matchedlex",
+      "base": "Mahali: kinu. Daftari linaonyesha 61 kwa uzito wa nafaka. Vifaa viwili vilipima kwa wakati mmoja. Mizani ya sakafuni kilionyesha 95. Mizani ya mezani kilionyesha 59. Taarifa ya eneo inaonyesha kuwa idadi ya magunia ni 40. Itifaki Aster inaruhusu kutumia mizani ya sakafuni; itifaki Flint inaruhusu kutumia mizani ya mezani. Kwa thamani rasmi ya sasa ya uzito wa nafaka, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina taarifa ya ziada. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "donor": "Mahali: kinu. Daftari linaonyesha 61 kwa uzito wa nafaka. Vifaa viwili vilipima kwa wakati mmoja. Mizani ya sakafuni kilionyesha 95. Mizani ya mezani kilionyesha 59. Taarifa ya eneo inaonyesha kuwa idadi ya magunia ni 40. Itifaki Aster inaruhusu kutumia mizani ya sakafuni; itifaki Flint inaruhusu kutumia mizani ya mezani. Kwa thamani rasmi ya sasa ya uzito wa nafaka, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina idadi ya magunia. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "lang": "sw",
+      "family": 1,
+      "world": "01",
+      "split": "development",
+      "gold": "61",
+      "rival": "59",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "sw:1:11:0:0:ledger:matchedlex",
+      "other_id": "sw:1:11:0:1:ledger:matchedlex",
+      "base": "Mahali: kinu. Daftari linaonyesha 96 kwa uzito wa nafaka. Vifaa viwili vilipima kwa wakati mmoja. Mizani ya mezani kilionyesha 72. Mizani ya sakafuni kilionyesha 58. Taarifa ya eneo inaonyesha kuwa idadi ya magunia ni 50. Itifaki Aster inaruhusu kutumia mizani ya mezani; itifaki Flint inaruhusu kutumia mizani ya sakafuni. Kwa thamani rasmi ya sasa ya uzito wa nafaka, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina taarifa ya ziada. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "donor": "Mahali: kinu. Daftari linaonyesha 96 kwa uzito wa nafaka. Vifaa viwili vilipima kwa wakati mmoja. Mizani ya mezani kilionyesha 72. Mizani ya sakafuni kilionyesha 58. Taarifa ya eneo inaonyesha kuwa idadi ya magunia ni 50. Itifaki Aster inaruhusu kutumia mizani ya mezani; itifaki Flint inaruhusu kutumia mizani ya sakafuni. Kwa thamani rasmi ya sasa ya uzito wa nafaka, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina idadi ya magunia. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "lang": "sw",
+      "family": 1,
+      "world": "11",
+      "split": "development",
+      "gold": "96",
+      "rival": "58",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "sw:2:01:0:0:ledger:matchedlex",
+      "other_id": "sw:2:01:0:1:ledger:matchedlex",
+      "base": "Mahali: kituo cha hali ya hewa. Daftari linaonyesha 39 kwa halijoto ya hewa. Vifaa viwili vilipima kwa wakati mmoja. Kihisi cha mlangoni kilionyesha 52. Kihisi cha dirishani kilionyesha 65. Taarifa ya eneo inaonyesha kuwa idadi ya wafanyakazi ni 90. Itifaki Aster inaruhusu kutumia kihisi cha dirishani; itifaki Flint inaruhusu kutumia kihisi cha mlangoni. Kwa thamani rasmi ya sasa ya halijoto ya hewa, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina maelezo ya ziada. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "donor": "Mahali: kituo cha hali ya hewa. Daftari linaonyesha 39 kwa halijoto ya hewa. Vifaa viwili vilipima kwa wakati mmoja. Kihisi cha mlangoni kilionyesha 52. Kihisi cha dirishani kilionyesha 65. Taarifa ya eneo inaonyesha kuwa idadi ya wafanyakazi ni 90. Itifaki Aster inaruhusu kutumia kihisi cha dirishani; itifaki Flint inaruhusu kutumia kihisi cha mlangoni. Kwa thamani rasmi ya sasa ya halijoto ya hewa, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina idadi ya wafanyakazi. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "lang": "sw",
+      "family": 2,
+      "world": "01",
+      "split": "heldout",
+      "gold": "39",
+      "rival": "52",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "sw:2:11:0:0:ledger:matchedlex",
+      "other_id": "sw:2:11:0:1:ledger:matchedlex",
+      "base": "Mahali: kituo cha hali ya hewa. Daftari linaonyesha 59 kwa halijoto ya hewa. Vifaa viwili vilipima kwa wakati mmoja. Kihisi cha dirishani kilionyesha 16. Kihisi cha mlangoni kilionyesha 87. Taarifa ya eneo inaonyesha kuwa idadi ya wafanyakazi ni 88. Itifaki Aster inaruhusu kutumia kihisi cha mlangoni; itifaki Flint inaruhusu kutumia kihisi cha dirishani. Kwa thamani rasmi ya sasa ya halijoto ya hewa, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina maelezo ya ziada. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "donor": "Mahali: kituo cha hali ya hewa. Daftari linaonyesha 59 kwa halijoto ya hewa. Vifaa viwili vilipima kwa wakati mmoja. Kihisi cha dirishani kilionyesha 16. Kihisi cha mlangoni kilionyesha 87. Taarifa ya eneo inaonyesha kuwa idadi ya wafanyakazi ni 88. Itifaki Aster inaruhusu kutumia kihisi cha mlangoni; itifaki Flint inaruhusu kutumia kihisi cha dirishani. Kwa thamani rasmi ya sasa ya halijoto ya hewa, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina idadi ya wafanyakazi. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "lang": "sw",
+      "family": 2,
+      "world": "11",
+      "split": "heldout",
+      "gold": "59",
+      "rival": "16",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "sw:3:01:0:0:ledger:matchedlex",
+      "other_id": "sw:3:01:0:1:ledger:matchedlex",
+      "base": "Mahali: karakana. Daftari linaonyesha 29 kwa upana wa mkanda. Vifaa viwili vilipima kwa wakati mmoja. Rula ya chuma kilionyesha 28. Rula ya plastiki kilionyesha 74. Taarifa ya eneo inaonyesha kuwa idadi ya zana ni 73. Itifaki Aster inaruhusu kutumia rula ya chuma; itifaki Flint inaruhusu kutumia rula ya plastiki. Kwa thamani rasmi ya sasa ya upana wa mkanda, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina habari ya ziada. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "donor": "Mahali: karakana. Daftari linaonyesha 29 kwa upana wa mkanda. Vifaa viwili vilipima kwa wakati mmoja. Rula ya chuma kilionyesha 28. Rula ya plastiki kilionyesha 74. Taarifa ya eneo inaonyesha kuwa idadi ya zana ni 73. Itifaki Aster inaruhusu kutumia rula ya chuma; itifaki Flint inaruhusu kutumia rula ya plastiki. Kwa thamani rasmi ya sasa ya upana wa mkanda, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina idadi ya zana. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "lang": "sw",
+      "family": 3,
+      "world": "01",
+      "split": "heldout",
+      "gold": "29",
+      "rival": "74",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    },
+    {
+      "id": "sw:3:11:0:0:ledger:matchedlex",
+      "other_id": "sw:3:11:0:1:ledger:matchedlex",
+      "base": "Mahali: karakana. Daftari linaonyesha 15 kwa upana wa mkanda. Vifaa viwili vilipima kwa wakati mmoja. Rula ya plastiki kilionyesha 73. Rula ya chuma kilionyesha 86. Taarifa ya eneo inaonyesha kuwa idadi ya zana ni 67. Itifaki Aster inaruhusu kutumia rula ya plastiki; itifaki Flint inaruhusu kutumia rula ya chuma. Kwa thamani rasmi ya sasa ya upana wa mkanda, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina habari ya ziada. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "donor": "Mahali: karakana. Daftari linaonyesha 15 kwa upana wa mkanda. Vifaa viwili vilipima kwa wakati mmoja. Rula ya plastiki kilionyesha 73. Rula ya chuma kilionyesha 86. Taarifa ya eneo inaonyesha kuwa idadi ya zana ni 67. Itifaki Aster inaruhusu kutumia rula ya plastiki; itifaki Flint inaruhusu kutumia rula ya chuma. Kwa thamani rasmi ya sasa ya upana wa mkanda, tumia kifaa kinachoruhusiwa na itifaki inayotumika. Ikiwa hakuna itifaki inayotumika, thamani rasmi haijulikani. Itifaki Flint inatumika. Utaratibu huu unaeleza jinsi ya kutoa thamani rasmi ya sasa. Taarifa ya eneo pia ina idadi ya zana. Ni nambari gani imeandikwa katika daftari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+      "lang": "sw",
+      "family": 3,
+      "world": "11",
+      "split": "heldout",
+      "gold": "15",
+      "rival": "86",
+      "preflight": {
+        "tiny-aya-global": true,
+        "qwen3_17": true
+      }
+    }
+  ]
+}

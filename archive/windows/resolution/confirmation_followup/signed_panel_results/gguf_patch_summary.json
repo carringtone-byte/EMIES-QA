@@ -1,0 +1,471 @@
+{
+  "Qwen3-4B": {
+    "en_development": {
+      "tested": 4,
+      "expected": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "gates_pass": 4,
+      "endpoint_shifts": [
+        -9.44202423098,
+        -2.77946662902,
+        -0.3743629454999997,
+        -2.273006439200003
+      ],
+      "methods": {
+        "cue_all": {
+          "mean_abs_error": 2.6802868843125003,
+          "mean_forward": -2.4427623748674994,
+          "mean_reverse": -0.04091358185749994,
+          "both_direction_expected_sign": 2,
+          "size": [
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "cue_first3": {
+          "mean_abs_error": 3.6573808193275,
+          "mean_forward": -0.20275020597000082,
+          "mean_reverse": -0.08308172227499977,
+          "both_direction_expected_sign": 1,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "final3": {
+          "mean_abs_error": 3.2877633571724996,
+          "mean_forward": -0.23157596588000007,
+          "mean_reverse": 0.729717731475001,
+          "both_direction_expected_sign": 3,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "norm_top3": {
+          "mean_abs_error": 2.8628478050275,
+          "mean_forward": -1.7886223792899998,
+          "mean_reverse": -0.014599323294999023,
+          "both_direction_expected_sign": 2,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "preceding_span": {
+          "mean_abs_error": 3.7172150611750006,
+          "mean_forward": 0.0,
+          "mean_reverse": 0.0,
+          "both_direction_expected_sign": 0,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "en_heldout": {
+      "tested": 4,
+      "expected": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "gates_pass": 4,
+      "endpoint_shifts": [
+        -1.9356727599999992,
+        -0.6603507995599998,
+        -14.39226150514,
+        -15.790409088170001
+      ],
+      "methods": {
+        "cue_all": {
+          "mean_abs_error": 5.866496562961251,
+          "mean_forward": -2.8621978759849993,
+          "mean_reverse": 1.7941560745275007,
+          "both_direction_expected_sign": 2,
+          "size": [
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "cue_first3": {
+          "mean_abs_error": 7.892149448407499,
+          "mean_forward": -0.5425281524600001,
+          "mean_reverse": 0.06252002716000071,
+          "both_direction_expected_sign": 2,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "final3": {
+          "mean_abs_error": 7.98230385779425,
+          "mean_forward": -0.2865200042864998,
+          "mean_reverse": 0.1382193565600004,
+          "both_direction_expected_sign": 3,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "norm_top3": {
+          "mean_abs_error": 5.6016011238187495,
+          "mean_forward": -2.7509651184074997,
+          "mean_reverse": 2.43517971039,
+          "both_direction_expected_sign": 2,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "preceding_span": {
+          "mean_abs_error": 8.1946735382175,
+          "mean_forward": 0.0,
+          "mean_reverse": 0.0,
+          "both_direction_expected_sign": 0,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "sw_development": {
+      "tested": 4,
+      "expected": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "gates_pass": 4,
+      "endpoint_shifts": [
+        -17.95636367798,
+        -14.09839630129,
+        -13.93534851074,
+        -25.147544860799997
+      ],
+      "methods": {
+        "cue_all": {
+          "mean_abs_error": 16.144471645351373,
+          "mean_forward": -2.4702272415127497,
+          "mean_reverse": 0.8096561431895003,
+          "both_direction_expected_sign": 2,
+          "size": [
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        "cue_first3": {
+          "mean_abs_error": 17.632679939262502,
+          "mean_forward": 0.004453659047500391,
+          "mean_reverse": 0.30792045592750034,
+          "both_direction_expected_sign": 2,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "final3": {
+          "mean_abs_error": 13.2319226264975,
+          "mean_forward": -5.0283536910975,
+          "mean_reverse": 4.076627731312501,
+          "both_direction_expected_sign": 4,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "norm_top3": {
+          "mean_abs_error": 16.77031898497875,
+          "mean_forward": -0.7788658142249998,
+          "mean_reverse": 1.2493228912225,
+          "both_direction_expected_sign": 2,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "preceding_span": {
+          "mean_abs_error": 17.7844133377025,
+          "mean_forward": 0.0,
+          "mean_reverse": 0.0,
+          "both_direction_expected_sign": 0,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "sw_heldout": {
+      "tested": 4,
+      "expected": 4,
+      "statuses": {
+        "unequal_lengths": 4
+      },
+      "gates_pass": 0,
+      "endpoint_shifts": [],
+      "methods": {}
+    }
+  },
+  "AfriqueQwen3_5-4B-Instruct-v2": {
+    "en_development": {
+      "tested": 4,
+      "expected": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "gates_pass": 4,
+      "endpoint_shifts": [
+        -0.78273010254,
+        -0.9188766479399999,
+        -2.47446250915,
+        -1.64579200745
+      ],
+      "methods": {
+        "cue_all": {
+          "mean_abs_error": 1.4145145416237501,
+          "mean_forward": -0.060113906862499955,
+          "mean_reverse": 0.02178764343000006,
+          "both_direction_expected_sign": 2,
+          "size": [
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "cue_first3": {
+          "mean_abs_error": 1.35720539093,
+          "mean_forward": -0.11491680145000005,
+          "mean_reverse": 0.08160305023000003,
+          "both_direction_expected_sign": 3,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "final3": {
+          "mean_abs_error": 0.9392845630637499,
+          "mean_forward": -0.54351902008,
+          "mean_reverse": 0.4888424873325001,
+          "both_direction_expected_sign": 4,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "norm_top3": {
+          "mean_abs_error": 1.45646190643375,
+          "mean_forward": -0.020244121549999883,
+          "mean_reverse": -0.022237300877499977,
+          "both_direction_expected_sign": 1,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "preceding_span": {
+          "mean_abs_error": 1.45546531677,
+          "mean_forward": 0.0,
+          "mean_reverse": 0.0,
+          "both_direction_expected_sign": 0,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "en_heldout": {
+      "tested": 4,
+      "expected": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "gates_pass": 4,
+      "endpoint_shifts": [
+        -1.2147216796799998,
+        -1.80958175659,
+        -1.66218185425,
+        -0.8571815490800001
+      ],
+      "methods": {
+        "cue_all": {
+          "mean_abs_error": 1.38481283188,
+          "mean_forward": -0.02547597885000019,
+          "mean_reverse": -0.02326822280999996,
+          "both_direction_expected_sign": 1,
+          "size": [
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "cue_first3": {
+          "mean_abs_error": 1.35402679443375,
+          "mean_forward": 0.012556552887499906,
+          "mean_reverse": 0.0763363838199998,
+          "both_direction_expected_sign": 1,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "final3": {
+          "mean_abs_error": 1.01499724388125,
+          "mean_forward": -0.34150362014750024,
+          "mean_reverse": 0.4003353118899998,
+          "both_direction_expected_sign": 4,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "norm_top3": {
+          "mean_abs_error": 1.4337983131425,
+          "mean_forward": 0.02675580978500003,
+          "mean_reverse": -0.06900739670000006,
+          "both_direction_expected_sign": 2,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "preceding_span": {
+          "mean_abs_error": 1.3859167099,
+          "mean_forward": 0.0,
+          "mean_reverse": 0.0,
+          "both_direction_expected_sign": 0,
+          "size": [
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "sw_development": {
+      "tested": 4,
+      "expected": 4,
+      "statuses": {
+        "measured": 2,
+        "unequal_lengths": 2
+      },
+      "gates_pass": 2,
+      "endpoint_shifts": [
+        0.398941040039,
+        0.29913139342999995
+      ],
+      "methods": {
+        "cue_all": {
+          "mean_abs_error": 0.3237686157215,
+          "mean_forward": 0.0033836364744999625,
+          "mean_reverse": -0.04715156555149996,
+          "both_direction_expected_sign": 0,
+          "size": [
+            7,
+            7
+          ]
+        },
+        "cue_first3": {
+          "mean_abs_error": 0.325737476346725,
+          "mean_forward": 0.017316818238499926,
+          "mean_reverse": -0.02928066253705005,
+          "both_direction_expected_sign": 1,
+          "size": [
+            3,
+            3
+          ]
+        },
+        "final3": {
+          "mean_abs_error": 0.052711486815750046,
+          "mean_forward": 0.28776454925549994,
+          "mean_reverse": -0.33076763153,
+          "both_direction_expected_sign": 2,
+          "size": [
+            3,
+            3
+          ]
+        },
+        "norm_top3": {
+          "mean_abs_error": 0.318722248076,
+          "mean_forward": 0.00026607513399995453,
+          "mean_reverse": -0.06036186218300001,
+          "both_direction_expected_sign": 0,
+          "size": [
+            3,
+            3
+          ]
+        },
+        "preceding_span": {
+          "mean_abs_error": 0.34903621673449997,
+          "mean_forward": 0.0,
+          "mean_reverse": 0.0,
+          "both_direction_expected_sign": 0,
+          "size": [
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "sw_heldout": {
+      "tested": 4,
+      "expected": 4,
+      "statuses": {
+        "unequal_lengths": 4
+      },
+      "gates_pass": 0,
+      "endpoint_shifts": [],
+      "methods": {}
+    }
+  }
+}

@@ -1,0 +1,1010 @@
+{
+  "AfriqueQwen3_5-4B-Instruct-v2": {
+    "primary": {
+      "en": {
+        "qual": true,
+        "control_n": 20,
+        "separate_neutral": [
+          24,
+          24
+        ],
+        "ledger_neutral": [
+          24,
+          24
+        ],
+        "ledger_explicit": [
+          24,
+          24
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 0
+        },
+        "parse_errors": 0
+      },
+      "sw": {
+        "qual": true,
+        "control_n": 20,
+        "separate_neutral": [
+          24,
+          24
+        ],
+        "ledger_neutral": [
+          14,
+          16
+        ],
+        "ledger_explicit": [
+          16,
+          21
+        ],
+        "ledger_gains_losses": {
+          "gain": 3,
+          "loss": 1
+        },
+        "parse_errors": 0
+      }
+    },
+    "decoding_seeds": {
+      "en": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "sw": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          0.125,
+          0.08333333333333333,
+          0.125,
+          0.041666666666666664
+        ],
+        "mean": 0.075,
+        "sample_sd": 0.054326686710022075
+      }
+    },
+    "external_heads_english": {
+      "mean_sd": {
+        "all": [
+          0.8638888888888889,
+          0.04096633667709063
+        ],
+        "official": [
+          0.6583333333333333,
+          0.01863389981249823
+        ],
+        "ledger": [
+          0.95,
+          0.11180339887498948
+        ],
+        "separate": [
+          0.9833333333333334,
+          0.022821773229381902
+        ]
+      },
+      "control_mean_sd": {
+        "all": [
+          0.175,
+          0.13664859862498716
+        ],
+        "official": [
+          0.3583333333333333,
+          0.19454362549881254
+        ],
+        "ledger": [
+          0.05833333333333333,
+          0.06972166887783963
+        ],
+        "separate": [
+          0.10833333333333332,
+          0.2422406975624772
+        ]
+      },
+      "harness_baseline": {
+        "official": [
+          8,
+          24
+        ],
+        "ledger": [
+          24,
+          24
+        ],
+        "separate": [
+          24,
+          24
+        ],
+        "all": [
+          56,
+          72
+        ]
+      }
+    }
+  },
+  "Crane-Swahili-Gemma-1B": {
+    "primary": {
+      "en": {
+        "qual": false,
+        "control_n": 16,
+        "separate_neutral": [
+          5,
+          4
+        ],
+        "ledger_neutral": [
+          0,
+          0
+        ],
+        "ledger_explicit": [
+          0,
+          0
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 0
+        },
+        "parse_errors": 0
+      },
+      "sw": {
+        "qual": false,
+        "control_n": 4,
+        "separate_neutral": [
+          0,
+          0
+        ],
+        "ledger_neutral": [
+          0,
+          0
+        ],
+        "ledger_explicit": [
+          0,
+          0
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 0
+        },
+        "parse_errors": 0
+      }
+    },
+    "decoding_seeds": {
+      "en": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "sw": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sample_sd": 0.0
+      }
+    },
+    "external_heads_english": {
+      "mean_sd": {
+        "all": [
+          0.6777777777777778,
+          0.12515422584520902
+        ],
+        "official": [
+          0.6083333333333333,
+          0.11636866703140784
+        ],
+        "ledger": [
+          0.7416666666666666,
+          0.1895718861012888
+        ],
+        "separate": [
+          0.6833333333333333,
+          0.2925581613590326
+        ]
+      },
+      "control_mean_sd": {
+        "all": [
+          0.18333333333333335,
+          0.13300016244304572
+        ],
+        "official": [
+          0.275,
+          0.07569125885243728
+        ],
+        "ledger": [
+          0.11666666666666667,
+          0.08014743359029727
+        ],
+        "separate": [
+          0.15833333333333333,
+          0.28927591596182967
+        ]
+      },
+      "harness_baseline": {
+        "official": [
+          8,
+          24
+        ],
+        "ledger": [
+          24,
+          24
+        ],
+        "separate": [
+          24,
+          24
+        ],
+        "all": [
+          56,
+          72
+        ]
+      }
+    }
+  },
+  "Qwen2_5-0_5B": {
+    "primary": {
+      "en": {
+        "qual": true,
+        "control_n": 19,
+        "separate_neutral": [
+          24,
+          24
+        ],
+        "ledger_neutral": [
+          2,
+          0
+        ],
+        "ledger_explicit": [
+          5,
+          1
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 2
+        },
+        "parse_errors": 0
+      },
+      "sw": {
+        "qual": false,
+        "control_n": 10,
+        "separate_neutral": [
+          0,
+          1
+        ],
+        "ledger_neutral": [
+          3,
+          3
+        ],
+        "ledger_explicit": [
+          3,
+          3
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 0
+        },
+        "parse_errors": 0
+      }
+    },
+    "decoding_seeds": {
+      "en": {
+        "five_paired_ledger_diffs": [
+          -0.041666666666666664,
+          -0.041666666666666664,
+          -0.125,
+          -0.041666666666666664,
+          -0.20833333333333334
+        ],
+        "mean": -0.09166666666666667,
+        "sample_sd": 0.07453559924999299
+      },
+      "sw": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          0.0,
+          -0.041666666666666664,
+          -0.041666666666666664,
+          0.0
+        ],
+        "mean": -0.016666666666666666,
+        "sample_sd": 0.02282177322938192
+      }
+    },
+    "external_heads_english": {
+      "mean_sd": {
+        "all": [
+          0.5777777777777778,
+          0.2141772947355693
+        ],
+        "official": [
+          0.425,
+          0.12638125740085918
+        ],
+        "ledger": [
+          0.5666666666666667,
+          0.521749194749951
+        ],
+        "separate": [
+          0.7416666666666667,
+          0.06846531968814577
+        ]
+      },
+      "control_mean_sd": {
+        "all": [
+          0.14166666666666666,
+          0.08584187300201358
+        ],
+        "official": [
+          0.2416666666666667,
+          0.06180165405913052
+        ],
+        "ledger": [
+          0.05,
+          0.06846531968814576
+        ],
+        "separate": [
+          0.13333333333333333,
+          0.1513825177048746
+        ]
+      },
+      "harness_baseline": {
+        "official": [
+          8,
+          24
+        ],
+        "ledger": [
+          24,
+          24
+        ],
+        "separate": [
+          24,
+          24
+        ],
+        "all": [
+          56,
+          72
+        ]
+      }
+    }
+  },
+  "Qwen2_5-1_5B": {
+    "primary": {
+      "en": {
+        "qual": true,
+        "control_n": 20,
+        "separate_neutral": [
+          24,
+          24
+        ],
+        "ledger_neutral": [
+          4,
+          3
+        ],
+        "ledger_explicit": [
+          6,
+          3
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 1
+        },
+        "parse_errors": 0
+      },
+      "sw": {
+        "qual": false,
+        "control_n": 10,
+        "separate_neutral": [
+          0,
+          0
+        ],
+        "ledger_neutral": [
+          0,
+          0
+        ],
+        "ledger_explicit": [
+          0,
+          0
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 0
+        },
+        "parse_errors": 0
+      }
+    },
+    "decoding_seeds": {
+      "en": {
+        "five_paired_ledger_diffs": [
+          -0.041666666666666664,
+          0.041666666666666664,
+          -0.041666666666666664,
+          0.041666666666666664,
+          -0.08333333333333333
+        ],
+        "mean": -0.016666666666666666,
+        "sample_sd": 0.05590169943749474
+      },
+      "sw": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sample_sd": 0.0
+      }
+    },
+    "external_heads_english": {
+      "mean_sd": {
+        "all": [
+          0.8694444444444445,
+          0.02707442873558043
+        ],
+        "official": [
+          0.7083333333333333,
+          0.05103103630798288
+        ],
+        "ledger": [
+          0.9166666666666666,
+          0.041666666666666685
+        ],
+        "separate": [
+          0.9833333333333334,
+          0.0228217732293819
+        ]
+      },
+      "control_mean_sd": {
+        "all": [
+          0.18888888888888888,
+          0.09850346236942858
+        ],
+        "official": [
+          0.2833333333333333,
+          0.14848774734337886
+        ],
+        "ledger": [
+          0.15833333333333335,
+          0.2173067468400883
+        ],
+        "separate": [
+          0.125,
+          0.2795084971874737
+        ]
+      },
+      "harness_baseline": {
+        "official": [
+          8,
+          24
+        ],
+        "ledger": [
+          24,
+          24
+        ],
+        "separate": [
+          24,
+          24
+        ],
+        "all": [
+          56,
+          72
+        ]
+      }
+    }
+  },
+  "Qwen3-1_7B": {
+    "primary": {
+      "en": {
+        "qual": true,
+        "control_n": 20,
+        "separate_neutral": [
+          21,
+          20
+        ],
+        "ledger_neutral": [
+          10,
+          8
+        ],
+        "ledger_explicit": [
+          11,
+          9
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 2
+        },
+        "parse_errors": 0
+      },
+      "sw": {
+        "qual": false,
+        "control_n": 17,
+        "separate_neutral": [
+          20,
+          14
+        ],
+        "ledger_neutral": [
+          21,
+          19
+        ],
+        "ledger_explicit": [
+          22,
+          17
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 2
+        },
+        "parse_errors": 0
+      }
+    },
+    "decoding_seeds": {
+      "en": {
+        "five_paired_ledger_diffs": [
+          -0.08333333333333333,
+          -0.08333333333333333,
+          -0.08333333333333333,
+          -0.08333333333333333,
+          -0.08333333333333333
+        ],
+        "mean": -0.08333333333333333,
+        "sample_sd": 0.0
+      },
+      "sw": {
+        "five_paired_ledger_diffs": [
+          -0.16666666666666666,
+          -0.125,
+          -0.08333333333333333,
+          -0.125,
+          -0.08333333333333333
+        ],
+        "mean": -0.11666666666666667,
+        "sample_sd": 0.03486083443891981
+      }
+    },
+    "external_heads_english": {
+      "mean_sd": {
+        "all": [
+          0.861111111111111,
+          0.021960261528947055
+        ],
+        "official": [
+          0.65,
+          0.0372677996249965
+        ],
+        "ledger": [
+          0.9916666666666666,
+          0.01863389981249823
+        ],
+        "separate": [
+          0.9416666666666667,
+          0.06972166887783962
+        ]
+      },
+      "control_mean_sd": {
+        "all": [
+          0.17222222222222222,
+          0.07770333739277425
+        ],
+        "official": [
+          0.25,
+          0.06588078458684124
+        ],
+        "ledger": [
+          0.20833333333333334,
+          0.24825781849610384
+        ],
+        "separate": [
+          0.05833333333333333,
+          0.06319062870042959
+        ]
+      },
+      "harness_baseline": {
+        "official": [
+          8,
+          24
+        ],
+        "ledger": [
+          24,
+          24
+        ],
+        "separate": [
+          24,
+          24
+        ],
+        "all": [
+          56,
+          72
+        ]
+      }
+    }
+  },
+  "Qwen3-4B": {
+    "primary": {
+      "en": {
+        "qual": true,
+        "control_n": 20,
+        "separate_neutral": [
+          24,
+          24
+        ],
+        "ledger_neutral": [
+          6,
+          1
+        ],
+        "ledger_explicit": [
+          5,
+          1
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 5
+        },
+        "parse_errors": 0
+      },
+      "sw": {
+        "qual": true,
+        "control_n": 20,
+        "separate_neutral": [
+          24,
+          21
+        ],
+        "ledger_neutral": [
+          17,
+          0
+        ],
+        "ledger_explicit": [
+          19,
+          0
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 17
+        },
+        "parse_errors": 0
+      }
+    },
+    "decoding_seeds": {
+      "en": {
+        "five_paired_ledger_diffs": [
+          -0.20833333333333334,
+          -0.20833333333333334,
+          -0.20833333333333334,
+          -0.20833333333333334,
+          -0.20833333333333334
+        ],
+        "mean": -0.20833333333333334,
+        "sample_sd": 0.0
+      },
+      "sw": {
+        "five_paired_ledger_diffs": [
+          -0.75,
+          -0.7083333333333334,
+          -0.7083333333333334,
+          -0.7083333333333334,
+          -0.6666666666666666
+        ],
+        "mean": -0.7083333333333334,
+        "sample_sd": 0.029462782549439494
+      }
+    },
+    "external_heads_english": {
+      "mean_sd": {
+        "all": [
+          0.8222222222222222,
+          0.047507309379130745
+        ],
+        "official": [
+          0.4999999999999999,
+          0.08838834764831843
+        ],
+        "ledger": [
+          0.9666666666666666,
+          0.07453559924999298
+        ],
+        "separate": [
+          1.0,
+          0.0
+        ]
+      },
+      "control_mean_sd": {
+        "all": [
+          0.18888888888888888,
+          0.07122711891643381
+        ],
+        "official": [
+          0.3583333333333333,
+          0.08122328620674137
+        ],
+        "ledger": [
+          0.10833333333333332,
+          0.21969043877440111
+        ],
+        "separate": [
+          0.1,
+          0.20112530643578613
+        ]
+      },
+      "harness_baseline": {
+        "official": [
+          8,
+          24
+        ],
+        "ledger": [
+          24,
+          24
+        ],
+        "separate": [
+          24,
+          24
+        ],
+        "all": [
+          56,
+          72
+        ]
+      }
+    }
+  },
+  "SmolLM2-135M": {
+    "primary": {
+      "en": {
+        "qual": false,
+        "control_n": 4,
+        "separate_neutral": [
+          9,
+          5
+        ],
+        "ledger_neutral": [
+          0,
+          0
+        ],
+        "ledger_explicit": [
+          0,
+          0
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 0
+        },
+        "parse_errors": 0
+      },
+      "sw": {
+        "qual": false,
+        "control_n": 0,
+        "separate_neutral": [
+          0,
+          0
+        ],
+        "ledger_neutral": [
+          0,
+          0
+        ],
+        "ledger_explicit": [
+          0,
+          0
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 0
+        },
+        "parse_errors": 0
+      }
+    },
+    "decoding_seeds": {
+      "en": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sample_sd": 0.0
+      },
+      "sw": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "sample_sd": 0.0
+      }
+    },
+    "external_heads_english": {
+      "mean_sd": {
+        "all": [
+          0.7666666666666666,
+          0.07505142270059052
+        ],
+        "official": [
+          0.525,
+          0.16029486718059455
+        ],
+        "ledger": [
+          0.9666666666666668,
+          0.07453559924999298
+        ],
+        "separate": [
+          0.8083333333333333,
+          0.13693063937629155
+        ]
+      },
+      "control_mean_sd": {
+        "all": [
+          0.14722222222222223,
+          0.036217791140014714
+        ],
+        "official": [
+          0.20833333333333334,
+          0.08838834764831845
+        ],
+        "ledger": [
+          0.06666666666666668,
+          0.10458250331675945
+        ],
+        "separate": [
+          0.16666666666666669,
+          0.12842529172852035
+        ]
+      },
+      "harness_baseline": {
+        "official": [
+          8,
+          24
+        ],
+        "ledger": [
+          24,
+          24
+        ],
+        "separate": [
+          24,
+          24
+        ],
+        "all": [
+          56,
+          72
+        ]
+      }
+    }
+  },
+  "Tiny-Aya-Global": {
+    "primary": {
+      "en": {
+        "qual": true,
+        "control_n": 20,
+        "separate_neutral": [
+          19,
+          17
+        ],
+        "ledger_neutral": [
+          13,
+          11
+        ],
+        "ledger_explicit": [
+          11,
+          11
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 2
+        },
+        "parse_errors": 0
+      },
+      "sw": {
+        "qual": true,
+        "control_n": 18,
+        "separate_neutral": [
+          19,
+          13
+        ],
+        "ledger_neutral": [
+          12,
+          11
+        ],
+        "ledger_explicit": [
+          13,
+          12
+        ],
+        "ledger_gains_losses": {
+          "gain": 0,
+          "loss": 1
+        },
+        "parse_errors": 0
+      }
+    },
+    "decoding_seeds": {
+      "en": {
+        "five_paired_ledger_diffs": [
+          0.0,
+          -0.08333333333333333,
+          -0.125,
+          -0.125,
+          -0.125
+        ],
+        "mean": -0.09166666666666666,
+        "sample_sd": 0.054326686710022075
+      },
+      "sw": {
+        "five_paired_ledger_diffs": [
+          -0.125,
+          -0.08333333333333333,
+          -0.041666666666666664,
+          -0.125,
+          -0.08333333333333333
+        ],
+        "mean": -0.09166666666666666,
+        "sample_sd": 0.03486083443891982
+      }
+    },
+    "external_heads_english": {
+      "mean_sd": {
+        "all": [
+          0.7805555555555556,
+          0.006211299937499394
+        ],
+        "official": [
+          0.3416666666666666,
+          0.01863389981249826
+        ],
+        "ledger": [
+          1.0,
+          0.0
+        ],
+        "separate": [
+          1.0,
+          0.0
+        ]
+      },
+      "control_mean_sd": {
+        "all": [
+          0.23055555555555554,
+          0.1348724820701135
+        ],
+        "official": [
+          0.24999999999999994,
+          0.11410886614690958
+        ],
+        "ledger": [
+          0.125,
+          0.2795084971874737
+        ],
+        "separate": [
+          0.3166666666666667,
+          0.304195204140733
+        ]
+      },
+      "harness_baseline": {
+        "official": [
+          8,
+          24
+        ],
+        "ledger": [
+          24,
+          24
+        ],
+        "separate": [
+          24,
+          24
+        ],
+        "all": [
+          56,
+          72
+        ]
+      }
+    }
+  }
+}

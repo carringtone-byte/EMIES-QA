@@ -1,0 +1,104 @@
+{
+  "Qwen3-1.7B-native.m8.cuda.fp16.eps0.015625.jsonl": {
+    "rows": 16,
+    "statuses": {
+      "measured": 12,
+      "unaligned_lengths": 4
+    },
+    "summary": {
+      "en_development": {
+        "intended_rows": 4,
+        "recorded_rows": 4,
+        "aligned_measured": 4,
+        "valid_controls": 4,
+        "large_margin_shift": 4,
+        "both_native_correct": 0,
+        "native_correct_to_wrong": 0,
+        "native_wrong_to_correct": 0,
+        "signed_wins_at_fixed_patch_budget": {
+          "linear": 2,
+          "norm": 4,
+          "random": 4,
+          "query_only": 4,
+          "rollout": 4
+        },
+        "median_reciprocal_relative_error": {
+          "signed": 0.4265253277229325,
+          "linear": 0.28443113772455086,
+          "norm": 0.9206586826347305,
+          "random": 0.845808383233533,
+          "query_only": 0.6072045098991207,
+          "full": 0.0,
+          "no_op": 1.0,
+          "rollout": 0.5380949812087537
+        }
+      },
+      "en_heldout": {
+        "intended_rows": 4,
+        "recorded_rows": 4,
+        "aligned_measured": 4,
+        "valid_controls": 4,
+        "large_margin_shift": 2,
+        "both_native_correct": 0,
+        "native_correct_to_wrong": 0,
+        "native_wrong_to_correct": 0,
+        "signed_wins_at_fixed_patch_budget": {
+          "linear": 1,
+          "norm": 1,
+          "random": 2,
+          "query_only": 1,
+          "rollout": 2
+        },
+        "median_reciprocal_relative_error": {
+          "signed": 0.485369921164342,
+          "linear": 0.39349605821710126,
+          "norm": 0.8819549727107339,
+          "random": 1.3824476955730747,
+          "query_only": 0.7011635839902971,
+          "full": 0.0,
+          "no_op": 1.0,
+          "rollout": 0.7732716798059429
+        }
+      },
+      "sw_development": {
+        "intended_rows": 4,
+        "recorded_rows": 4,
+        "aligned_measured": 4,
+        "valid_controls": 4,
+        "large_margin_shift": 4,
+        "both_native_correct": 0,
+        "native_correct_to_wrong": 0,
+        "native_wrong_to_correct": 0,
+        "signed_wins_at_fixed_patch_budget": {
+          "linear": 2,
+          "norm": 4,
+          "random": 4,
+          "query_only": 4,
+          "rollout": 2
+        },
+        "median_reciprocal_relative_error": {
+          "signed": 0.31789072229140725,
+          "linear": 0.304453213774023,
+          "norm": 0.9876243201243202,
+          "random": 0.9577797202797202,
+          "query_only": 0.9372175512348923,
+          "full": 0.0,
+          "no_op": 1.0,
+          "rollout": 0.3397694129912635
+        }
+      },
+      "sw_heldout": {
+        "intended_rows": 4,
+        "recorded_rows": 4,
+        "aligned_measured": 0,
+        "valid_controls": 0,
+        "large_margin_shift": 0,
+        "both_native_correct": 0,
+        "native_correct_to_wrong": 0,
+        "native_wrong_to_correct": 0,
+        "signed_wins_at_fixed_patch_budget": {},
+        "median_reciprocal_relative_error": {}
+      }
+    }
+  }
+}

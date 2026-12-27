@@ -1,0 +1,193 @@
+﻿item,prompt,your_answer,only_one_answer_yes_no,ambiguity_or_naturalness_note
+SW001,"Saba = 2; Tisa = 1. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW002,"Kivu = 1; Pesa = 2. Weka thamani ya Kivu kuwa 3. Weka thamani ya Pesa kuwa 4. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW003,"Saba = 2; Tisa = 1. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW004,"Saba = 1; Tisa = 2. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW005,"Ruka = 2; Kena = 1. Weka thamani ya Ruka kuwa 4. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW006,"Saba = 2; Tisa = 1. Weka thamani ya Saba kuwa 3. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW007,"Saba = 2; Tisa = 1. Weka thamani ya Saba kuwa 4. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW008,"Ruka = 2; Kena = 1. Weka thamani ya Ruka kuwa 3. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW009,"Nuru = 1; Zuri = 2. Weka thamani ya Nuru kuwa 3. Weka thamani ya Zuri kuwa 4. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW010,"Ruka = 2; Kena = 1. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW011,"Ruka = 1; Kena = 2. Weka thamani ya Ruka kuwa 4. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW012,"Nuru = 1; Zuri = 2. Weka thamani ya Nuru kuwa 3. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW013,"Nuru = 2; Zuri = 1. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW014,"Saba = 1; Tisa = 2. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW015,"Ruka = 1; Kena = 2. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW016,"Saba = 1; Tisa = 2. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW017,"Nuru = 1; Zuri = 2. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW018,"Kivu = 1; Pesa = 2. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW019,"Ruka = 1; Kena = 2. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW020,"Nuru = 1; Zuri = 2. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW021,"Ruka = 2; Kena = 1. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW022,"Kivu = 1; Pesa = 2. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW023,"Ruka = 1; Kena = 2. Weka thamani ya Ruka kuwa 3. Weka thamani ya Kena kuwa 4. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW024,"Saba = 2; Tisa = 1. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW025,"Kivu = 2; Pesa = 1. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW026,"Kivu = 2; Pesa = 1. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW027,"Ruka = 1; Kena = 2. Weka thamani ya Ruka kuwa 4. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW028,"Saba = 1; Tisa = 2. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW029,"Ruka = 1; Kena = 2. Weka thamani ya Ruka kuwa 3. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW030,"Nuru = 1; Zuri = 2. Weka thamani ya Nuru kuwa 4. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW031,"Nuru = 1; Zuri = 2. Weka thamani ya Nuru kuwa 3. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW032,"Ruka = 1; Kena = 2. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW033,"Saba = 2; Tisa = 1. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW034,"Ruka = 1; Kena = 2. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW035,"Ruka = 1; Kena = 2. Weka thamani ya Ruka kuwa 3. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW036,"Kivu = 1; Pesa = 2. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW037,"Nuru = 2; Zuri = 1. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW038,"Ruka = 2; Kena = 1. Weka thamani ya Ruka kuwa 3. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW039,"Nuru = 2; Zuri = 1. Weka thamani ya Zuri kuwa 4. Weka thamani ya Nuru kuwa 3. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW040,"Kivu = 2; Pesa = 1. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW041,"Saba = 1; Tisa = 2. Weka thamani ya Saba kuwa 3. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW042,"Saba = 2; Tisa = 1. Weka thamani ya Tisa kuwa 4. Weka thamani ya Saba kuwa 3. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW043,"Nuru = 2; Zuri = 1. Weka thamani ya Zuri kuwa 4. Weka thamani ya Nuru kuwa 3. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW044,"Ruka = 1; Kena = 2. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW045,"Saba = 2; Tisa = 1. Weka thamani ya Saba kuwa 3. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW046,"Saba = 2; Tisa = 1. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW047,"Kivu = 2; Pesa = 1. Weka thamani ya Kivu kuwa 4. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW048,"Kivu = 1; Pesa = 2. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW049,"Ruka = 1; Kena = 2. Weka thamani ya Ruka kuwa 3. Weka thamani ya Kena kuwa 4. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW050,"Nuru = 2; Zuri = 1. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW051,"Kivu = 1; Pesa = 2. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW052,"Kivu = 2; Pesa = 1. Weka thamani ya Kivu kuwa 4. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW053,"Kivu = 1; Pesa = 2. Weka thamani ya Kivu kuwa 3. Weka thamani ya Pesa kuwa 4. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW054,"Saba = 1; Tisa = 2. Weka thamani ya Saba kuwa 3. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW055,"Ruka = 2; Kena = 1. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW056,"Nuru = 2; Zuri = 1. Weka thamani ya Nuru kuwa 3. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW057,"Ruka = 2; Kena = 1. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW058,"Kivu = 2; Pesa = 1. Weka thamani ya Kivu kuwa 3. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW059,"Ruka = 1; Kena = 2. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW060,"Saba = 1; Tisa = 2. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW061,"Nuru = 1; Zuri = 2. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW062,"Ruka = 2; Kena = 1. Weka thamani ya Ruka kuwa 4. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW063,"Saba = 2; Tisa = 1. Weka thamani ya Saba kuwa 4. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW064,"Saba = 1; Tisa = 2. Weka thamani ya Saba kuwa 3. Weka thamani ya Tisa kuwa 4. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW065,"Kivu = 2; Pesa = 1. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW066,"Nuru = 1; Zuri = 2. Weka thamani ya Nuru kuwa 4. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW067,"Nuru = 1; Zuri = 2. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW068,"Kivu = 1; Pesa = 2. Weka thamani ya Kivu kuwa 4. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW069,"Nuru = 2; Zuri = 1. Weka thamani ya Nuru kuwa 3. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW070,"Saba = 2; Tisa = 1. Weka thamani ya Tisa kuwa 4. Weka thamani ya Saba kuwa 3. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW071,"Ruka = 2; Kena = 1. Weka thamani ya Kena kuwa 4. Weka thamani ya Ruka kuwa 3. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW072,"Nuru = 1; Zuri = 2. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW073,"Kivu = 2; Pesa = 1. Weka thamani ya Pesa kuwa 4. Weka thamani ya Kivu kuwa 3. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW074,"Ruka = 2; Kena = 1. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW075,"Kivu = 1; Pesa = 2. Weka thamani ya Kivu kuwa 3. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW076,"Nuru = 2; Zuri = 1. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW077,"Kivu = 1; Pesa = 2. Weka thamani ya Kivu kuwa 4. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW078,"Nuru = 2; Zuri = 1. Badilisha thamani za Nuru na Zuri: kila moja ipate thamani ya nyingine. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW079,"Kivu = 1; Pesa = 2. Weka thamani ya Kivu kuwa 3. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW080,"Saba = 1; Tisa = 2. Weka thamani ya Saba kuwa 4. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW081,"Nuru = 2; Zuri = 1. Weka thamani ya Nuru kuwa 4. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW082,"Saba = 1; Tisa = 2. Weka thamani ya Saba kuwa 4. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW083,"Ruka = 2; Kena = 1. Badilisha thamani za Ruka na Kena: kila moja ipate thamani ya nyingine. Thamani ya Kena sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW084,"Saba = 2; Tisa = 1. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW085,"Ruka = 2; Kena = 1. Weka thamani ya Kena kuwa 4. Weka thamani ya Ruka kuwa 3. Thamani ya Ruka sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW086,"Nuru = 1; Zuri = 2. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW087,"Kivu = 1; Pesa = 2. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW088,"Saba = 1; Tisa = 2. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Badilisha thamani za Saba na Tisa: kila moja ipate thamani ya nyingine. Thamani ya Tisa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW089,"Kivu = 2; Pesa = 1. Weka thamani ya Kivu kuwa 3. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW090,"Nuru = 1; Zuri = 2. Weka thamani ya Nuru kuwa 3. Weka thamani ya Zuri kuwa 4. Thamani ya Nuru sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW091,"Kivu = 2; Pesa = 1. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Thamani ya Kivu sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW092,"Kivu = 2; Pesa = 1. Weka thamani ya Pesa kuwa 4. Weka thamani ya Kivu kuwa 3. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW093,"Nuru = 2; Zuri = 1. Weka thamani ya Nuru kuwa 4. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW094,"Nuru = 2; Zuri = 1. Thamani ya Zuri sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW095,"Kivu = 2; Pesa = 1. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Badilisha thamani za Kivu na Pesa: kila moja ipate thamani ya nyingine. Thamani ya Pesa sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,
+SW096,"Saba = 1; Tisa = 2. Weka thamani ya Saba kuwa 3. Weka thamani ya Tisa kuwa 4. Thamani ya Saba sasa ni ipi?
+Jibu kwa namba tu, au andika ""unknown"".",,,

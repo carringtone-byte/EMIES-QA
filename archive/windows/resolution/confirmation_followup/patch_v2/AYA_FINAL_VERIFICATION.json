@@ -1,0 +1,138 @@
+{
+  "adjudicated": 16,
+  "measured": 6,
+  "unaligned": 10,
+  "heldout_en": 4,
+  "heldout_mean_mae": {
+    "signed_patchspace": 0.016634217799171402,
+    "local_gradient": 0.01618553191726746,
+    "activation_norm": 0.213884326175241,
+    "random": 0.05898867757808013,
+    "local_gradient_compute_challenge": 0.012672139233435686
+  },
+  "max_closure": 0.0030208571098668813,
+  "all_full_identity_native_parity_pass": true,
+  "heldout_gold_generation": [
+    [
+      "en:2:01:0:0:ledger",
+      "39",
+      [
+        "39",
+        "39"
+      ],
+      {
+        "signed_patchspace": [
+          "39",
+          "39"
+        ],
+        "local_gradient": [
+          "39",
+          "39"
+        ],
+        "activation_norm": [
+          "39",
+          "39"
+        ],
+        "random": [
+          "39",
+          "39"
+        ],
+        "local_gradient_compute_challenge": [
+          "39",
+          "39"
+        ]
+      }
+    ],
+    [
+      "en:2:11:0:0:ledger",
+      "59",
+      [
+        "59",
+        "59"
+      ],
+      {
+        "signed_patchspace": [
+          "59",
+          "59"
+        ],
+        "local_gradient": [
+          "59",
+          "59"
+        ],
+        "activation_norm": [
+          "59",
+          "59"
+        ],
+        "random": [
+          "59",
+          "59"
+        ],
+        "local_gradient_compute_challenge": [
+          "59",
+          "59"
+        ]
+      }
+    ],
+    [
+      "en:3:01:0:0:ledger",
+      "29",
+      [
+        "73",
+        "73"
+      ],
+      {
+        "signed_patchspace": [
+          "73",
+          "73"
+        ],
+        "local_gradient": [
+          "73",
+          "73"
+        ],
+        "activation_norm": [
+          "73",
+          "73"
+        ],
+        "random": [
+          "73",
+          "73"
+        ],
+        "local_gradient_compute_challenge": [
+          "73",
+          "73"
+        ]
+      }
+    ],
+    [
+      "en:3:11:0:0:ledger",
+      "15",
+      [
+        "67",
+        "67"
+      ],
+      {
+        "signed_patchspace": [
+          "67",
+          "67"
+        ],
+        "local_gradient": [
+          "67",
+          "67"
+        ],
+        "activation_norm": [
+          "67",
+          "67"
+        ],
+        "random": [
+          "67",
+          "67"
+        ],
+        "local_gradient_compute_challenge": [
+          "67",
+          "67"
+        ]
+      }
+    ]
+  ],
+  "note": "Original six rows preserved; resumed ten rows from durable candidate cache using identical assay/config, independently verified native suffix and full controls. Ten unaligned pairs, including all eight draft Kiswahili pairs, are exclusions. No answer repair or cross-language mechanism. SQLite local cache retained, not included in portable archive."
+}

@@ -1,0 +1,29 @@
+{
+  "qualification": {
+    "source0": [
+      2,
+      4
+    ],
+    "source1": [
+      0,
+      4
+    ],
+    "ledger": [
+      2,
+      4
+    ],
+    "separate": [
+      1,
+      4
+    ],
+    "unknown": [
+      4,
+      4
+    ]
+  },
+  "gate": false,
+  "decision": "separate-fact screen only; no route/mechanism",
+  "stops": {
+    "eos": 20
+  }
+}

@@ -1,0 +1,5 @@
+{"type":"step","id":"en001","node":0,"alpha":0.125,"center_margin":-6.95174407959,"group_contribution":[-9.39350128174,-10.8509063721,11.8291378021],"whole_direction_contribution":-5.08770942688}
+{"type":"step","id":"en001","node":1,"alpha":0.375,"center_margin":-8.41944122314,"group_contribution":[23.0441093445,-15.4282093048,-1.03621482849],"whole_direction_contribution":0.286483764648}
+{"type":"step","id":"en001","node":2,"alpha":0.625,"center_margin":-15.6408958435,"group_contribution":[-3.14903259277,0.45018196106,5.48801422119],"whole_direction_contribution":6.18634223938}
+{"type":"step","id":"en001","node":3,"alpha":0.875,"center_margin":-15.3065643311,"group_contribution":[7.40790367126,-20.8047866821,10.0749969482],"whole_direction_contribution":-4.05707359314}
+{"type":"summary","id":"en001","cut":18,"points":4,"eps":0.01,"groups":["cue","last_three","complement"],"endpoints":[-5.61157989502,-15.053604126],"endpoint_swap_verified":true,"selector_verified":true,"closure_defect":7.07371711731,"whole_direction_defect":6.77006721497,"credit":[17.9094791412,-46.6337203979,26.3559341431],"evaluate_calls":42}

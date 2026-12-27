@@ -1,0 +1,368 @@
+{
+  "groups": {
+    "stock": {
+      "active": {
+        "n": 64,
+        "exact": 48,
+        "parseable": 60,
+        "stop": {
+          "eos": 64
+        }
+      },
+      "inactive": {
+        "n": 32,
+        "exact": 32,
+        "parseable": 32,
+        "stop": {
+          "eos": 32
+        }
+      },
+      "families": {
+        "0": {
+          "n": 8,
+          "exact": 6,
+          "parseable": 7,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "1": {
+          "n": 8,
+          "exact": 7,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "2": {
+          "n": 8,
+          "exact": 5,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "3": {
+          "n": 8,
+          "exact": 7,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "4": {
+          "n": 8,
+          "exact": 6,
+          "parseable": 7,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "5": {
+          "n": 8,
+          "exact": 7,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "6": {
+          "n": 8,
+          "exact": 5,
+          "parseable": 7,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "7": {
+          "n": 8,
+          "exact": 5,
+          "parseable": 7,
+          "stop": {
+            "eos": 8
+          }
+        }
+      },
+      "active_pairs": 16,
+      "mapping_quartets": 3,
+      "all_active_families": 0,
+      "active_value_source": {
+        "licensed": 48,
+        "unparsed": 4,
+        "unlicensed_device": 9,
+        "ledger": 2,
+        "unknown": 1
+      },
+      "active_same_number_in_pair": 9
+    },
+    "routed": {
+      "active": {
+        "n": 64,
+        "exact": 58,
+        "parseable": 61,
+        "stop": {
+          "eos": 64
+        }
+      },
+      "inactive": {
+        "n": 32,
+        "exact": 32,
+        "parseable": 32,
+        "stop": {
+          "eos": 32
+        }
+      },
+      "families": {
+        "0": {
+          "n": 8,
+          "exact": 7,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "1": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "2": {
+          "n": 8,
+          "exact": 6,
+          "parseable": 7,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "3": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "4": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "5": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "6": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "7": {
+          "n": 8,
+          "exact": 5,
+          "parseable": 6,
+          "stop": {
+            "eos": 8
+          }
+        }
+      },
+      "active_pairs": 26,
+      "mapping_quartets": 12,
+      "all_active_families": 5,
+      "active_value_source": {
+        "licensed": 58,
+        "ledger": 1,
+        "unparsed": 3,
+        "unlicensed_device": 2
+      },
+      "active_same_number_in_pair": 2
+    },
+    "ledger": {
+      "active": {
+        "n": 64,
+        "exact": 56,
+        "parseable": 57,
+        "stop": {
+          "eos": 64
+        }
+      },
+      "inactive": {
+        "n": 32,
+        "exact": 27,
+        "parseable": 31,
+        "stop": {
+          "eos": 32
+        }
+      },
+      "families": {
+        "0": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "1": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "2": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "3": {
+          "n": 8,
+          "exact": 7,
+          "parseable": 7,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "4": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "5": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "6": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "7": {
+          "n": 8,
+          "exact": 1,
+          "parseable": 2,
+          "stop": {
+            "eos": 8
+          }
+        }
+      },
+      "active_pairs": 27,
+      "mapping_quartets": 13,
+      "all_active_families": 6
+    },
+    "spectator": {
+      "active": {
+        "n": 64,
+        "exact": 18,
+        "parseable": 64,
+        "stop": {
+          "eos": 64
+        }
+      },
+      "inactive": {
+        "n": 32,
+        "exact": 4,
+        "parseable": 32,
+        "stop": {
+          "eos": 32
+        }
+      },
+      "families": {
+        "0": {
+          "n": 8,
+          "exact": 0,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "1": {
+          "n": 8,
+          "exact": 0,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "2": {
+          "n": 8,
+          "exact": 0,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "3": {
+          "n": 8,
+          "exact": 0,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "4": {
+          "n": 8,
+          "exact": 0,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "5": {
+          "n": 8,
+          "exact": 7,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "6": {
+          "n": 8,
+          "exact": 8,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        },
+        "7": {
+          "n": 8,
+          "exact": 3,
+          "parseable": 8,
+          "stop": {
+            "eos": 8
+          }
+        }
+      },
+      "active_pairs": 7,
+      "mapping_quartets": 3,
+      "all_active_families": 1
+    }
+  },
+  "joint_full_families": 0
+}

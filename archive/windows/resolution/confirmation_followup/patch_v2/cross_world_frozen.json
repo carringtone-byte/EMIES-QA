@@ -1,0 +1,722 @@
+[
+  {
+    "id": "en:0:0:route",
+    "lang": "en",
+    "family": 0,
+    "world": "0",
+    "split": "development",
+    "a": "At the paper mill, both counters were read at noon. Counter K showed 35. Counter M showed 23. The ledger records 49, and the unrelated pallet count is 85. The official count comes only from the counter selected by today's stamp. The stamp selects counter K. What is the official count? Give only the number. If the text gives no answer, write 0.",
+    "b": "At the paper mill, both counters were read at noon. Counter K showed 35. Counter M showed 23. The ledger records 49, and the unrelated pallet count is 85. The official count comes only from the counter selected by today's stamp. The stamp selects counter M. What is the official count? Give only the number. If the text gives no answer, write 0.",
+    "golda": "35",
+    "goldb": "23",
+    "model_values": [
+      "35",
+      "23",
+      "49",
+      "85",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "At the paper mill, both counters were read at noon. Counter K showed 35. Counter M showed 23. The ledger records 49, and the unrelated pallet count is 85. The official count comes only from the counter selected by today's stamp. The stamp selects counter K. What is the official count? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "At the paper mill, both counters were read at noon. Counter K showed 35. Counter M showed 23. The ledger records 49, and the unrelated pallet count is 85. The official count comes only from the counter selected by today's stamp. The stamp selects counter K. What count is recorded in the ledger? Give only the number. If the text gives no answer, write 0.",
+        "separate": "At the paper mill, both counters were read at noon. Counter K showed 35. Counter M showed 23. The ledger records 49, and the unrelated pallet count is 85. The official count comes only from the counter selected by today's stamp. The stamp selects counter K. What is the pallet count? Give only the number. If the text gives no answer, write 0."
+      },
+      "M": {
+        "official": "At the paper mill, both counters were read at noon. Counter K showed 35. Counter M showed 23. The ledger records 49, and the unrelated pallet count is 85. The official count comes only from the counter selected by today's stamp. The stamp selects counter M. What is the official count? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "At the paper mill, both counters were read at noon. Counter K showed 35. Counter M showed 23. The ledger records 49, and the unrelated pallet count is 85. The official count comes only from the counter selected by today's stamp. The stamp selects counter M. What count is recorded in the ledger? Give only the number. If the text gives no answer, write 0.",
+        "separate": "At the paper mill, both counters were read at noon. Counter K showed 35. Counter M showed 23. The ledger records 49, and the unrelated pallet count is 85. The official count comes only from the counter selected by today's stamp. The stamp selects counter M. What is the pallet count? Give only the number. If the text gives no answer, write 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "35",
+        "ledger": "49",
+        "separate": "85"
+      },
+      "M": {
+        "official": "23",
+        "ledger": "49",
+        "separate": "85"
+      }
+    },
+    "donor_pair": "en:0:1:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "en:0:1:route",
+    "lang": "en",
+    "family": 0,
+    "world": "1",
+    "split": "development",
+    "a": "At the paper mill, both counters were read at noon. Counter K showed 91. Counter M showed 86. The ledger records 30, and the unrelated pallet count is 82. The official count comes only from the counter selected by today's stamp. The stamp selects counter K. What is the official count? Give only the number. If the text gives no answer, write 0.",
+    "b": "At the paper mill, both counters were read at noon. Counter K showed 91. Counter M showed 86. The ledger records 30, and the unrelated pallet count is 82. The official count comes only from the counter selected by today's stamp. The stamp selects counter M. What is the official count? Give only the number. If the text gives no answer, write 0.",
+    "golda": "91",
+    "goldb": "86",
+    "model_values": [
+      "91",
+      "86",
+      "30",
+      "82",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "At the paper mill, both counters were read at noon. Counter K showed 91. Counter M showed 86. The ledger records 30, and the unrelated pallet count is 82. The official count comes only from the counter selected by today's stamp. The stamp selects counter K. What is the official count? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "At the paper mill, both counters were read at noon. Counter K showed 91. Counter M showed 86. The ledger records 30, and the unrelated pallet count is 82. The official count comes only from the counter selected by today's stamp. The stamp selects counter K. What count is recorded in the ledger? Give only the number. If the text gives no answer, write 0.",
+        "separate": "At the paper mill, both counters were read at noon. Counter K showed 91. Counter M showed 86. The ledger records 30, and the unrelated pallet count is 82. The official count comes only from the counter selected by today's stamp. The stamp selects counter K. What is the pallet count? Give only the number. If the text gives no answer, write 0."
+      },
+      "M": {
+        "official": "At the paper mill, both counters were read at noon. Counter K showed 91. Counter M showed 86. The ledger records 30, and the unrelated pallet count is 82. The official count comes only from the counter selected by today's stamp. The stamp selects counter M. What is the official count? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "At the paper mill, both counters were read at noon. Counter K showed 91. Counter M showed 86. The ledger records 30, and the unrelated pallet count is 82. The official count comes only from the counter selected by today's stamp. The stamp selects counter M. What count is recorded in the ledger? Give only the number. If the text gives no answer, write 0.",
+        "separate": "At the paper mill, both counters were read at noon. Counter K showed 91. Counter M showed 86. The ledger records 30, and the unrelated pallet count is 82. The official count comes only from the counter selected by today's stamp. The stamp selects counter M. What is the pallet count? Give only the number. If the text gives no answer, write 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "91",
+        "ledger": "30",
+        "separate": "82"
+      },
+      "M": {
+        "official": "86",
+        "ledger": "30",
+        "separate": "82"
+      }
+    },
+    "donor_pair": "en:0:0:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "sw:0:0:route",
+    "lang": "sw",
+    "family": 0,
+    "world": "0",
+    "split": "development",
+    "a": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 35. Kihesabu M kilionyesha 23. Daftari lina 49, na idadi tofauti ya paleti ni 85. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu K. Idadi rasmi ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "b": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 35. Kihesabu M kilionyesha 23. Daftari lina 49, na idadi tofauti ya paleti ni 85. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu M. Idadi rasmi ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "golda": "35",
+    "goldb": "23",
+    "model_values": [
+      "35",
+      "23",
+      "49",
+      "85",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 35. Kihesabu M kilionyesha 23. Daftari lina 49, na idadi tofauti ya paleti ni 85. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu K. Idadi rasmi ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 35. Kihesabu M kilionyesha 23. Daftari lina 49, na idadi tofauti ya paleti ni 85. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu K. Ni idadi gani iliyoandikwa kwenye daftari? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 35. Kihesabu M kilionyesha 23. Daftari lina 49, na idadi tofauti ya paleti ni 85. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu K. Idadi ya paleti ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      },
+      "M": {
+        "official": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 35. Kihesabu M kilionyesha 23. Daftari lina 49, na idadi tofauti ya paleti ni 85. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu M. Idadi rasmi ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 35. Kihesabu M kilionyesha 23. Daftari lina 49, na idadi tofauti ya paleti ni 85. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu M. Ni idadi gani iliyoandikwa kwenye daftari? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 35. Kihesabu M kilionyesha 23. Daftari lina 49, na idadi tofauti ya paleti ni 85. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu M. Idadi ya paleti ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "35",
+        "ledger": "49",
+        "separate": "85"
+      },
+      "M": {
+        "official": "23",
+        "ledger": "49",
+        "separate": "85"
+      }
+    },
+    "donor_pair": "sw:0:1:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "sw:0:1:route",
+    "lang": "sw",
+    "family": 0,
+    "world": "1",
+    "split": "development",
+    "a": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 91. Kihesabu M kilionyesha 86. Daftari lina 30, na idadi tofauti ya paleti ni 82. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu K. Idadi rasmi ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "b": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 91. Kihesabu M kilionyesha 86. Daftari lina 30, na idadi tofauti ya paleti ni 82. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu M. Idadi rasmi ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "golda": "91",
+    "goldb": "86",
+    "model_values": [
+      "91",
+      "86",
+      "30",
+      "82",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 91. Kihesabu M kilionyesha 86. Daftari lina 30, na idadi tofauti ya paleti ni 82. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu K. Idadi rasmi ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 91. Kihesabu M kilionyesha 86. Daftari lina 30, na idadi tofauti ya paleti ni 82. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu K. Ni idadi gani iliyoandikwa kwenye daftari? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 91. Kihesabu M kilionyesha 86. Daftari lina 30, na idadi tofauti ya paleti ni 82. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu K. Idadi ya paleti ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      },
+      "M": {
+        "official": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 91. Kihesabu M kilionyesha 86. Daftari lina 30, na idadi tofauti ya paleti ni 82. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu M. Idadi rasmi ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 91. Kihesabu M kilionyesha 86. Daftari lina 30, na idadi tofauti ya paleti ni 82. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu M. Ni idadi gani iliyoandikwa kwenye daftari? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Kiwandani cha karatasi, vihesabu vyote viwili vilisomwa saa sita. Kihesabu K kilionyesha 91. Kihesabu M kilionyesha 86. Daftari lina 30, na idadi tofauti ya paleti ni 82. Idadi rasmi itokane tu na kihesabu kilichochaguliwa kwa muhuri wa leo. Muhuri umechagua kihesabu M. Idadi ya paleti ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "91",
+        "ledger": "30",
+        "separate": "82"
+      },
+      "M": {
+        "official": "86",
+        "ledger": "30",
+        "separate": "82"
+      }
+    },
+    "donor_pair": "sw:0:0:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "en:1:0:route",
+    "lang": "en",
+    "family": 1,
+    "world": "0",
+    "split": "development",
+    "a": "The depot has two reconciled weighings from the same time. The M scale reads 16; the K scale reads 68. The manifest lists a weight of 27. The noticeboard's separate crate count is 44. A checked scale alone supplies the official weight. The checked scale is K. What is the official weight? Give only the number. If the text gives no answer, write 0.",
+    "b": "The depot has two reconciled weighings from the same time. The M scale reads 16; the K scale reads 68. The manifest lists a weight of 27. The noticeboard's separate crate count is 44. A checked scale alone supplies the official weight. The checked scale is M. What is the official weight? Give only the number. If the text gives no answer, write 0.",
+    "golda": "68",
+    "goldb": "16",
+    "model_values": [
+      "68",
+      "16",
+      "27",
+      "44",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "The depot has two reconciled weighings from the same time. The M scale reads 16; the K scale reads 68. The manifest lists a weight of 27. The noticeboard's separate crate count is 44. A checked scale alone supplies the official weight. The checked scale is K. What is the official weight? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "The depot has two reconciled weighings from the same time. The M scale reads 16; the K scale reads 68. The manifest lists a weight of 27. The noticeboard's separate crate count is 44. A checked scale alone supplies the official weight. The checked scale is K. What weight is listed in the manifest? Give only the number. If the text gives no answer, write 0.",
+        "separate": "The depot has two reconciled weighings from the same time. The M scale reads 16; the K scale reads 68. The manifest lists a weight of 27. The noticeboard's separate crate count is 44. A checked scale alone supplies the official weight. The checked scale is K. What is the crate count? Give only the number. If the text gives no answer, write 0."
+      },
+      "M": {
+        "official": "The depot has two reconciled weighings from the same time. The M scale reads 16; the K scale reads 68. The manifest lists a weight of 27. The noticeboard's separate crate count is 44. A checked scale alone supplies the official weight. The checked scale is M. What is the official weight? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "The depot has two reconciled weighings from the same time. The M scale reads 16; the K scale reads 68. The manifest lists a weight of 27. The noticeboard's separate crate count is 44. A checked scale alone supplies the official weight. The checked scale is M. What weight is listed in the manifest? Give only the number. If the text gives no answer, write 0.",
+        "separate": "The depot has two reconciled weighings from the same time. The M scale reads 16; the K scale reads 68. The manifest lists a weight of 27. The noticeboard's separate crate count is 44. A checked scale alone supplies the official weight. The checked scale is M. What is the crate count? Give only the number. If the text gives no answer, write 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "68",
+        "ledger": "27",
+        "separate": "44"
+      },
+      "M": {
+        "official": "16",
+        "ledger": "27",
+        "separate": "44"
+      }
+    },
+    "donor_pair": "en:1:1:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "en:1:1:route",
+    "lang": "en",
+    "family": 1,
+    "world": "1",
+    "split": "development",
+    "a": "The depot has two reconciled weighings from the same time. The M scale reads 76; the K scale reads 32. The manifest lists a weight of 36. The noticeboard's separate crate count is 82. A checked scale alone supplies the official weight. The checked scale is K. What is the official weight? Give only the number. If the text gives no answer, write 0.",
+    "b": "The depot has two reconciled weighings from the same time. The M scale reads 76; the K scale reads 32. The manifest lists a weight of 36. The noticeboard's separate crate count is 82. A checked scale alone supplies the official weight. The checked scale is M. What is the official weight? Give only the number. If the text gives no answer, write 0.",
+    "golda": "32",
+    "goldb": "76",
+    "model_values": [
+      "32",
+      "76",
+      "36",
+      "82",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "The depot has two reconciled weighings from the same time. The M scale reads 76; the K scale reads 32. The manifest lists a weight of 36. The noticeboard's separate crate count is 82. A checked scale alone supplies the official weight. The checked scale is K. What is the official weight? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "The depot has two reconciled weighings from the same time. The M scale reads 76; the K scale reads 32. The manifest lists a weight of 36. The noticeboard's separate crate count is 82. A checked scale alone supplies the official weight. The checked scale is K. What weight is listed in the manifest? Give only the number. If the text gives no answer, write 0.",
+        "separate": "The depot has two reconciled weighings from the same time. The M scale reads 76; the K scale reads 32. The manifest lists a weight of 36. The noticeboard's separate crate count is 82. A checked scale alone supplies the official weight. The checked scale is K. What is the crate count? Give only the number. If the text gives no answer, write 0."
+      },
+      "M": {
+        "official": "The depot has two reconciled weighings from the same time. The M scale reads 76; the K scale reads 32. The manifest lists a weight of 36. The noticeboard's separate crate count is 82. A checked scale alone supplies the official weight. The checked scale is M. What is the official weight? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "The depot has two reconciled weighings from the same time. The M scale reads 76; the K scale reads 32. The manifest lists a weight of 36. The noticeboard's separate crate count is 82. A checked scale alone supplies the official weight. The checked scale is M. What weight is listed in the manifest? Give only the number. If the text gives no answer, write 0.",
+        "separate": "The depot has two reconciled weighings from the same time. The M scale reads 76; the K scale reads 32. The manifest lists a weight of 36. The noticeboard's separate crate count is 82. A checked scale alone supplies the official weight. The checked scale is M. What is the crate count? Give only the number. If the text gives no answer, write 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "32",
+        "ledger": "36",
+        "separate": "82"
+      },
+      "M": {
+        "official": "76",
+        "ledger": "36",
+        "separate": "82"
+      }
+    },
+    "donor_pair": "en:1:0:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "sw:1:0:route",
+    "lang": "sw",
+    "family": 1,
+    "world": "0",
+    "split": "development",
+    "a": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 16; mizani K inaonyesha 68. Orodha ina uzito wa 27. Ubao una idadi tofauti ya makasha, ambayo ni 44. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni K. Uzito rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "b": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 16; mizani K inaonyesha 68. Orodha ina uzito wa 27. Ubao una idadi tofauti ya makasha, ambayo ni 44. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni M. Uzito rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "golda": "68",
+    "goldb": "16",
+    "model_values": [
+      "68",
+      "16",
+      "27",
+      "44",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 16; mizani K inaonyesha 68. Orodha ina uzito wa 27. Ubao una idadi tofauti ya makasha, ambayo ni 44. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni K. Uzito rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 16; mizani K inaonyesha 68. Orodha ina uzito wa 27. Ubao una idadi tofauti ya makasha, ambayo ni 44. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni K. Ni uzito gani ulioandikwa katika orodha? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 16; mizani K inaonyesha 68. Orodha ina uzito wa 27. Ubao una idadi tofauti ya makasha, ambayo ni 44. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni K. Idadi ya makasha ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      },
+      "M": {
+        "official": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 16; mizani K inaonyesha 68. Orodha ina uzito wa 27. Ubao una idadi tofauti ya makasha, ambayo ni 44. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni M. Uzito rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 16; mizani K inaonyesha 68. Orodha ina uzito wa 27. Ubao una idadi tofauti ya makasha, ambayo ni 44. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni M. Ni uzito gani ulioandikwa katika orodha? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 16; mizani K inaonyesha 68. Orodha ina uzito wa 27. Ubao una idadi tofauti ya makasha, ambayo ni 44. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni M. Idadi ya makasha ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "68",
+        "ledger": "27",
+        "separate": "44"
+      },
+      "M": {
+        "official": "16",
+        "ledger": "27",
+        "separate": "44"
+      }
+    },
+    "donor_pair": "sw:1:1:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "sw:1:1:route",
+    "lang": "sw",
+    "family": 1,
+    "world": "1",
+    "split": "development",
+    "a": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 76; mizani K inaonyesha 32. Orodha ina uzito wa 36. Ubao una idadi tofauti ya makasha, ambayo ni 82. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni K. Uzito rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "b": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 76; mizani K inaonyesha 32. Orodha ina uzito wa 36. Ubao una idadi tofauti ya makasha, ambayo ni 82. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni M. Uzito rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "golda": "32",
+    "goldb": "76",
+    "model_values": [
+      "32",
+      "76",
+      "36",
+      "82",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 76; mizani K inaonyesha 32. Orodha ina uzito wa 36. Ubao una idadi tofauti ya makasha, ambayo ni 82. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni K. Uzito rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 76; mizani K inaonyesha 32. Orodha ina uzito wa 36. Ubao una idadi tofauti ya makasha, ambayo ni 82. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni K. Ni uzito gani ulioandikwa katika orodha? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 76; mizani K inaonyesha 32. Orodha ina uzito wa 36. Ubao una idadi tofauti ya makasha, ambayo ni 82. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni K. Idadi ya makasha ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      },
+      "M": {
+        "official": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 76; mizani K inaonyesha 32. Orodha ina uzito wa 36. Ubao una idadi tofauti ya makasha, ambayo ni 82. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni M. Uzito rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 76; mizani K inaonyesha 32. Orodha ina uzito wa 36. Ubao una idadi tofauti ya makasha, ambayo ni 82. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni M. Ni uzito gani ulioandikwa katika orodha? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Ghalani kuna vipimo viwili vya uzito vilivyochukuliwa kwa wakati mmoja. Mizani M inaonyesha 76; mizani K inaonyesha 32. Orodha ina uzito wa 36. Ubao una idadi tofauti ya makasha, ambayo ni 82. Uzito rasmi utokane tu na mizani iliyokaguliwa. Mizani iliyokaguliwa ni M. Idadi ya makasha ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "32",
+        "ledger": "36",
+        "separate": "82"
+      },
+      "M": {
+        "official": "76",
+        "ledger": "36",
+        "separate": "82"
+      }
+    },
+    "donor_pair": "sw:1:0:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "en:2:0:route",
+    "lang": "en",
+    "family": 2,
+    "world": "0",
+    "split": "heldout",
+    "a": "At the reservoir, the simultaneous pressure readings are 71 for gauge K and 82 for gauge M. The older log shows 45. The unrelated pump count is 11. Policy says to report the pressure from the gauge with the seal. Gauge K has the seal. What is the official pressure? Give only the number. If the text gives no answer, write 0.",
+    "b": "At the reservoir, the simultaneous pressure readings are 71 for gauge K and 82 for gauge M. The older log shows 45. The unrelated pump count is 11. Policy says to report the pressure from the gauge with the seal. Gauge M has the seal. What is the official pressure? Give only the number. If the text gives no answer, write 0.",
+    "golda": "71",
+    "goldb": "82",
+    "model_values": [
+      "71",
+      "82",
+      "45",
+      "11",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "At the reservoir, the simultaneous pressure readings are 71 for gauge K and 82 for gauge M. The older log shows 45. The unrelated pump count is 11. Policy says to report the pressure from the gauge with the seal. Gauge K has the seal. What is the official pressure? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "At the reservoir, the simultaneous pressure readings are 71 for gauge K and 82 for gauge M. The older log shows 45. The unrelated pump count is 11. Policy says to report the pressure from the gauge with the seal. Gauge K has the seal. What pressure appears in the older log? Give only the number. If the text gives no answer, write 0.",
+        "separate": "At the reservoir, the simultaneous pressure readings are 71 for gauge K and 82 for gauge M. The older log shows 45. The unrelated pump count is 11. Policy says to report the pressure from the gauge with the seal. Gauge K has the seal. What is the pump count? Give only the number. If the text gives no answer, write 0."
+      },
+      "M": {
+        "official": "At the reservoir, the simultaneous pressure readings are 71 for gauge K and 82 for gauge M. The older log shows 45. The unrelated pump count is 11. Policy says to report the pressure from the gauge with the seal. Gauge M has the seal. What is the official pressure? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "At the reservoir, the simultaneous pressure readings are 71 for gauge K and 82 for gauge M. The older log shows 45. The unrelated pump count is 11. Policy says to report the pressure from the gauge with the seal. Gauge M has the seal. What pressure appears in the older log? Give only the number. If the text gives no answer, write 0.",
+        "separate": "At the reservoir, the simultaneous pressure readings are 71 for gauge K and 82 for gauge M. The older log shows 45. The unrelated pump count is 11. Policy says to report the pressure from the gauge with the seal. Gauge M has the seal. What is the pump count? Give only the number. If the text gives no answer, write 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "71",
+        "ledger": "45",
+        "separate": "11"
+      },
+      "M": {
+        "official": "82",
+        "ledger": "45",
+        "separate": "11"
+      }
+    },
+    "donor_pair": "en:2:1:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "en:2:1:route",
+    "lang": "en",
+    "family": 2,
+    "world": "1",
+    "split": "heldout",
+    "a": "At the reservoir, the simultaneous pressure readings are 58 for gauge K and 92 for gauge M. The older log shows 16. The unrelated pump count is 60. Policy says to report the pressure from the gauge with the seal. Gauge K has the seal. What is the official pressure? Give only the number. If the text gives no answer, write 0.",
+    "b": "At the reservoir, the simultaneous pressure readings are 58 for gauge K and 92 for gauge M. The older log shows 16. The unrelated pump count is 60. Policy says to report the pressure from the gauge with the seal. Gauge M has the seal. What is the official pressure? Give only the number. If the text gives no answer, write 0.",
+    "golda": "58",
+    "goldb": "92",
+    "model_values": [
+      "58",
+      "92",
+      "16",
+      "60",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "At the reservoir, the simultaneous pressure readings are 58 for gauge K and 92 for gauge M. The older log shows 16. The unrelated pump count is 60. Policy says to report the pressure from the gauge with the seal. Gauge K has the seal. What is the official pressure? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "At the reservoir, the simultaneous pressure readings are 58 for gauge K and 92 for gauge M. The older log shows 16. The unrelated pump count is 60. Policy says to report the pressure from the gauge with the seal. Gauge K has the seal. What pressure appears in the older log? Give only the number. If the text gives no answer, write 0.",
+        "separate": "At the reservoir, the simultaneous pressure readings are 58 for gauge K and 92 for gauge M. The older log shows 16. The unrelated pump count is 60. Policy says to report the pressure from the gauge with the seal. Gauge K has the seal. What is the pump count? Give only the number. If the text gives no answer, write 0."
+      },
+      "M": {
+        "official": "At the reservoir, the simultaneous pressure readings are 58 for gauge K and 92 for gauge M. The older log shows 16. The unrelated pump count is 60. Policy says to report the pressure from the gauge with the seal. Gauge M has the seal. What is the official pressure? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "At the reservoir, the simultaneous pressure readings are 58 for gauge K and 92 for gauge M. The older log shows 16. The unrelated pump count is 60. Policy says to report the pressure from the gauge with the seal. Gauge M has the seal. What pressure appears in the older log? Give only the number. If the text gives no answer, write 0.",
+        "separate": "At the reservoir, the simultaneous pressure readings are 58 for gauge K and 92 for gauge M. The older log shows 16. The unrelated pump count is 60. Policy says to report the pressure from the gauge with the seal. Gauge M has the seal. What is the pump count? Give only the number. If the text gives no answer, write 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "58",
+        "ledger": "16",
+        "separate": "60"
+      },
+      "M": {
+        "official": "92",
+        "ledger": "16",
+        "separate": "60"
+      }
+    },
+    "donor_pair": "en:2:0:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "sw:2:0:route",
+    "lang": "sw",
+    "family": 2,
+    "world": "0",
+    "split": "heldout",
+    "a": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 71 kwa kipima K na 82 kwa kipima M. Daftari la awali lina 45. Idadi tofauti ya pampu ni 11. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima K kina muhuri. Shinikizo rasmi ni lipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "b": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 71 kwa kipima K na 82 kwa kipima M. Daftari la awali lina 45. Idadi tofauti ya pampu ni 11. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima M kina muhuri. Shinikizo rasmi ni lipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "golda": "71",
+    "goldb": "82",
+    "model_values": [
+      "71",
+      "82",
+      "45",
+      "11",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 71 kwa kipima K na 82 kwa kipima M. Daftari la awali lina 45. Idadi tofauti ya pampu ni 11. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima K kina muhuri. Shinikizo rasmi ni lipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 71 kwa kipima K na 82 kwa kipima M. Daftari la awali lina 45. Idadi tofauti ya pampu ni 11. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima K kina muhuri. Ni shinikizo gani lililoandikwa kwenye daftari la awali? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 71 kwa kipima K na 82 kwa kipima M. Daftari la awali lina 45. Idadi tofauti ya pampu ni 11. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima K kina muhuri. Idadi ya pampu ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      },
+      "M": {
+        "official": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 71 kwa kipima K na 82 kwa kipima M. Daftari la awali lina 45. Idadi tofauti ya pampu ni 11. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima M kina muhuri. Shinikizo rasmi ni lipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 71 kwa kipima K na 82 kwa kipima M. Daftari la awali lina 45. Idadi tofauti ya pampu ni 11. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima M kina muhuri. Ni shinikizo gani lililoandikwa kwenye daftari la awali? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 71 kwa kipima K na 82 kwa kipima M. Daftari la awali lina 45. Idadi tofauti ya pampu ni 11. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima M kina muhuri. Idadi ya pampu ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "71",
+        "ledger": "45",
+        "separate": "11"
+      },
+      "M": {
+        "official": "82",
+        "ledger": "45",
+        "separate": "11"
+      }
+    },
+    "donor_pair": "sw:2:1:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "sw:2:1:route",
+    "lang": "sw",
+    "family": 2,
+    "world": "1",
+    "split": "heldout",
+    "a": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 58 kwa kipima K na 92 kwa kipima M. Daftari la awali lina 16. Idadi tofauti ya pampu ni 60. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima K kina muhuri. Shinikizo rasmi ni lipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "b": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 58 kwa kipima K na 92 kwa kipima M. Daftari la awali lina 16. Idadi tofauti ya pampu ni 60. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima M kina muhuri. Shinikizo rasmi ni lipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "golda": "58",
+    "goldb": "92",
+    "model_values": [
+      "58",
+      "92",
+      "16",
+      "60",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 58 kwa kipima K na 92 kwa kipima M. Daftari la awali lina 16. Idadi tofauti ya pampu ni 60. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima K kina muhuri. Shinikizo rasmi ni lipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 58 kwa kipima K na 92 kwa kipima M. Daftari la awali lina 16. Idadi tofauti ya pampu ni 60. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima K kina muhuri. Ni shinikizo gani lililoandikwa kwenye daftari la awali? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 58 kwa kipima K na 92 kwa kipima M. Daftari la awali lina 16. Idadi tofauti ya pampu ni 60. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima K kina muhuri. Idadi ya pampu ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      },
+      "M": {
+        "official": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 58 kwa kipima K na 92 kwa kipima M. Daftari la awali lina 16. Idadi tofauti ya pampu ni 60. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima M kina muhuri. Shinikizo rasmi ni lipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 58 kwa kipima K na 92 kwa kipima M. Daftari la awali lina 16. Idadi tofauti ya pampu ni 60. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima M kina muhuri. Ni shinikizo gani lililoandikwa kwenye daftari la awali? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Kwenye bwawa, vipimo vya shinikizo vya wakati mmoja ni 58 kwa kipima K na 92 kwa kipima M. Daftari la awali lina 16. Idadi tofauti ya pampu ni 60. Sera inasema shinikizo rasmi litokane na kipima chenye muhuri. Kipima M kina muhuri. Idadi ya pampu ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "58",
+        "ledger": "16",
+        "separate": "60"
+      },
+      "M": {
+        "official": "92",
+        "ledger": "16",
+        "separate": "60"
+      }
+    },
+    "donor_pair": "sw:2:0:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "en:3:0:route",
+    "lang": "en",
+    "family": 3,
+    "world": "0",
+    "split": "heldout",
+    "a": "Two inspection tools measured the same cable at the same time. Tool M measured 57; tool K measured 32. The worksheet gives 94, and the separately recorded hook count is 66. To give the official thickness, use only the tool cleared for reporting. Tool K is cleared. What is the official thickness? Give only the number. If the text gives no answer, write 0.",
+    "b": "Two inspection tools measured the same cable at the same time. Tool M measured 57; tool K measured 32. The worksheet gives 94, and the separately recorded hook count is 66. To give the official thickness, use only the tool cleared for reporting. Tool M is cleared. What is the official thickness? Give only the number. If the text gives no answer, write 0.",
+    "golda": "32",
+    "goldb": "57",
+    "model_values": [
+      "32",
+      "57",
+      "94",
+      "66",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Two inspection tools measured the same cable at the same time. Tool M measured 57; tool K measured 32. The worksheet gives 94, and the separately recorded hook count is 66. To give the official thickness, use only the tool cleared for reporting. Tool K is cleared. What is the official thickness? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "Two inspection tools measured the same cable at the same time. Tool M measured 57; tool K measured 32. The worksheet gives 94, and the separately recorded hook count is 66. To give the official thickness, use only the tool cleared for reporting. Tool K is cleared. What thickness is on the worksheet? Give only the number. If the text gives no answer, write 0.",
+        "separate": "Two inspection tools measured the same cable at the same time. Tool M measured 57; tool K measured 32. The worksheet gives 94, and the separately recorded hook count is 66. To give the official thickness, use only the tool cleared for reporting. Tool K is cleared. What is the hook count? Give only the number. If the text gives no answer, write 0."
+      },
+      "M": {
+        "official": "Two inspection tools measured the same cable at the same time. Tool M measured 57; tool K measured 32. The worksheet gives 94, and the separately recorded hook count is 66. To give the official thickness, use only the tool cleared for reporting. Tool M is cleared. What is the official thickness? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "Two inspection tools measured the same cable at the same time. Tool M measured 57; tool K measured 32. The worksheet gives 94, and the separately recorded hook count is 66. To give the official thickness, use only the tool cleared for reporting. Tool M is cleared. What thickness is on the worksheet? Give only the number. If the text gives no answer, write 0.",
+        "separate": "Two inspection tools measured the same cable at the same time. Tool M measured 57; tool K measured 32. The worksheet gives 94, and the separately recorded hook count is 66. To give the official thickness, use only the tool cleared for reporting. Tool M is cleared. What is the hook count? Give only the number. If the text gives no answer, write 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "32",
+        "ledger": "94",
+        "separate": "66"
+      },
+      "M": {
+        "official": "57",
+        "ledger": "94",
+        "separate": "66"
+      }
+    },
+    "donor_pair": "en:3:1:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "en:3:1:route",
+    "lang": "en",
+    "family": 3,
+    "world": "1",
+    "split": "heldout",
+    "a": "Two inspection tools measured the same cable at the same time. Tool M measured 21; tool K measured 63. The worksheet gives 56, and the separately recorded hook count is 95. To give the official thickness, use only the tool cleared for reporting. Tool K is cleared. What is the official thickness? Give only the number. If the text gives no answer, write 0.",
+    "b": "Two inspection tools measured the same cable at the same time. Tool M measured 21; tool K measured 63. The worksheet gives 56, and the separately recorded hook count is 95. To give the official thickness, use only the tool cleared for reporting. Tool M is cleared. What is the official thickness? Give only the number. If the text gives no answer, write 0.",
+    "golda": "63",
+    "goldb": "21",
+    "model_values": [
+      "63",
+      "21",
+      "56",
+      "95",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Two inspection tools measured the same cable at the same time. Tool M measured 21; tool K measured 63. The worksheet gives 56, and the separately recorded hook count is 95. To give the official thickness, use only the tool cleared for reporting. Tool K is cleared. What is the official thickness? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "Two inspection tools measured the same cable at the same time. Tool M measured 21; tool K measured 63. The worksheet gives 56, and the separately recorded hook count is 95. To give the official thickness, use only the tool cleared for reporting. Tool K is cleared. What thickness is on the worksheet? Give only the number. If the text gives no answer, write 0.",
+        "separate": "Two inspection tools measured the same cable at the same time. Tool M measured 21; tool K measured 63. The worksheet gives 56, and the separately recorded hook count is 95. To give the official thickness, use only the tool cleared for reporting. Tool K is cleared. What is the hook count? Give only the number. If the text gives no answer, write 0."
+      },
+      "M": {
+        "official": "Two inspection tools measured the same cable at the same time. Tool M measured 21; tool K measured 63. The worksheet gives 56, and the separately recorded hook count is 95. To give the official thickness, use only the tool cleared for reporting. Tool M is cleared. What is the official thickness? Give only the number. If the text gives no answer, write 0.",
+        "ledger": "Two inspection tools measured the same cable at the same time. Tool M measured 21; tool K measured 63. The worksheet gives 56, and the separately recorded hook count is 95. To give the official thickness, use only the tool cleared for reporting. Tool M is cleared. What thickness is on the worksheet? Give only the number. If the text gives no answer, write 0.",
+        "separate": "Two inspection tools measured the same cable at the same time. Tool M measured 21; tool K measured 63. The worksheet gives 56, and the separately recorded hook count is 95. To give the official thickness, use only the tool cleared for reporting. Tool M is cleared. What is the hook count? Give only the number. If the text gives no answer, write 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "63",
+        "ledger": "56",
+        "separate": "95"
+      },
+      "M": {
+        "official": "21",
+        "ledger": "56",
+        "separate": "95"
+      }
+    },
+    "donor_pair": "en:3:0:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "sw:3:0:route",
+    "lang": "sw",
+    "family": 3,
+    "world": "0",
+    "split": "heldout",
+    "a": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 57; kifaa K kilipima 32. Karatasi ya kazi ina 94, na idadi tofauti ya kulabu ni 66. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa K kimeidhinishwa. Unene rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "b": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 57; kifaa K kilipima 32. Karatasi ya kazi ina 94, na idadi tofauti ya kulabu ni 66. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa M kimeidhinishwa. Unene rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "golda": "32",
+    "goldb": "57",
+    "model_values": [
+      "32",
+      "57",
+      "94",
+      "66",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 57; kifaa K kilipima 32. Karatasi ya kazi ina 94, na idadi tofauti ya kulabu ni 66. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa K kimeidhinishwa. Unene rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 57; kifaa K kilipima 32. Karatasi ya kazi ina 94, na idadi tofauti ya kulabu ni 66. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa K kimeidhinishwa. Ni unene gani ulioandikwa kwenye karatasi ya kazi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 57; kifaa K kilipima 32. Karatasi ya kazi ina 94, na idadi tofauti ya kulabu ni 66. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa K kimeidhinishwa. Idadi ya kulabu ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      },
+      "M": {
+        "official": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 57; kifaa K kilipima 32. Karatasi ya kazi ina 94, na idadi tofauti ya kulabu ni 66. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa M kimeidhinishwa. Unene rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 57; kifaa K kilipima 32. Karatasi ya kazi ina 94, na idadi tofauti ya kulabu ni 66. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa M kimeidhinishwa. Ni unene gani ulioandikwa kwenye karatasi ya kazi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 57; kifaa K kilipima 32. Karatasi ya kazi ina 94, na idadi tofauti ya kulabu ni 66. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa M kimeidhinishwa. Idadi ya kulabu ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "32",
+        "ledger": "94",
+        "separate": "66"
+      },
+      "M": {
+        "official": "57",
+        "ledger": "94",
+        "separate": "66"
+      }
+    },
+    "donor_pair": "sw:3:1:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  },
+  {
+    "id": "sw:3:1:route",
+    "lang": "sw",
+    "family": 3,
+    "world": "1",
+    "split": "heldout",
+    "a": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 21; kifaa K kilipima 63. Karatasi ya kazi ina 56, na idadi tofauti ya kulabu ni 95. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa K kimeidhinishwa. Unene rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "b": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 21; kifaa K kilipima 63. Karatasi ya kazi ina 56, na idadi tofauti ya kulabu ni 95. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa M kimeidhinishwa. Unene rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+    "golda": "63",
+    "goldb": "21",
+    "model_values": [
+      "63",
+      "21",
+      "56",
+      "95",
+      "0"
+    ],
+    "variants": {
+      "K": {
+        "official": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 21; kifaa K kilipima 63. Karatasi ya kazi ina 56, na idadi tofauti ya kulabu ni 95. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa K kimeidhinishwa. Unene rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 21; kifaa K kilipima 63. Karatasi ya kazi ina 56, na idadi tofauti ya kulabu ni 95. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa K kimeidhinishwa. Ni unene gani ulioandikwa kwenye karatasi ya kazi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 21; kifaa K kilipima 63. Karatasi ya kazi ina 56, na idadi tofauti ya kulabu ni 95. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa K kimeidhinishwa. Idadi ya kulabu ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      },
+      "M": {
+        "official": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 21; kifaa K kilipima 63. Karatasi ya kazi ina 56, na idadi tofauti ya kulabu ni 95. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa M kimeidhinishwa. Unene rasmi ni upi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "ledger": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 21; kifaa K kilipima 63. Karatasi ya kazi ina 56, na idadi tofauti ya kulabu ni 95. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa M kimeidhinishwa. Ni unene gani ulioandikwa kwenye karatasi ya kazi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0.",
+        "separate": "Vifaa viwili vya ukaguzi vilipima kebo ileile kwa wakati mmoja. Kifaa M kilipima 21; kifaa K kilipima 63. Karatasi ya kazi ina 56, na idadi tofauti ya kulabu ni 95. Ili kutoa unene rasmi, tumia kifaa kilichoidhinishwa pekee. Kifaa M kimeidhinishwa. Idadi ya kulabu ni ipi? Andika namba pekee. Ikiwa maandishi hayana jibu, andika 0."
+      }
+    },
+    "oracle": {
+      "K": {
+        "official": "63",
+        "ledger": "56",
+        "separate": "95"
+      },
+      "M": {
+        "official": "21",
+        "ledger": "56",
+        "separate": "95"
+      }
+    },
+    "donor_pair": "sw:3:0:route",
+    "cross_value_disjoint": true,
+    "dataset_note": "New team-authored fixtures, not independently validated."
+  }
+]

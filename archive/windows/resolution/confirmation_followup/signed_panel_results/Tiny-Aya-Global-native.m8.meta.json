@@ -1,0 +1,11 @@
+{
+  "name": "Tiny-Aya-Global-native",
+  "deck_sha": "a5f13f4febc0c9cb1a0d8c8f2bb426f20ab310c471d7ec463fd8377a930ee925",
+  "model_path": "tiny-aya-global",
+  "num_layers": 36,
+  "torch": "2.6.0+cpu",
+  "points": 8,
+  "screen": false,
+  "split": "fixed first two families development; last two held out",
+  "seed_random": 713
+}

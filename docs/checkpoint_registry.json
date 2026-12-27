@@ -1,0 +1,114 @@
+{
+  "AfriqueQwen3.5-4B-Instruct-v2": {
+    "archive_runtime": "archive/windows/resolution/confirmation_followup/primary_model_panel/AfriqueQwen3_5-4B-Instruct-v2.runtime.json",
+    "weights_filename": "AfriqueQwen3.5-4B-Instruct-v2.Q5_K_M.gguf",
+    "weight_sha256": "2d1339d1bf8c6876ab0f0cfff12d720b5cded08a87b39163fdc4e8e4cc7e9a7d",
+    "runtime_version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+    "original_backend": "Windows llama.cpp Vulkan",
+    "revision": "not recorded here; exact byte digest is authoritative"
+  },
+  "Crane-Swahili-Gemma-1B": {
+    "archive_runtime": "archive/windows/resolution/confirmation_followup/primary_model_panel/Crane-Swahili-Gemma-1B.runtime.json",
+    "weights_filename": "Crane.gguf",
+    "weight_sha256": "696ddc8bf07c611fb3bf62f9147f1df18397fc0b141fc4f1064f8d38c5a81ccf",
+    "runtime_version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+    "original_backend": "Windows llama.cpp Vulkan",
+    "revision": "not recorded here; exact byte digest is authoritative"
+  },
+  "Qwen2.5-0.5B": {
+    "archive_runtime": "archive/windows/resolution/confirmation_followup/primary_model_panel/Qwen2_5-0_5B.runtime.json",
+    "weights_filename": "Qwen2.5-0.5B-Instruct-Q4_K_M.gguf",
+    "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "runtime_version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+    "original_backend": "Windows llama.cpp Vulkan",
+    "revision": "not recorded here; exact byte digest is authoritative"
+  },
+  "Qwen2.5-1.5B": {
+    "archive_runtime": "archive/windows/resolution/confirmation_followup/primary_model_panel/Qwen2_5-1_5B.runtime.json",
+    "weights_filename": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "weight_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "runtime_version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+    "original_backend": "Windows llama.cpp Vulkan",
+    "revision": "not recorded here; exact byte digest is authoritative"
+  },
+  "Qwen3-1.7B": {
+    "archive_runtime": "archive/windows/resolution/confirmation_followup/primary_model_panel/Qwen3-1_7B.runtime.json",
+    "weights_filename": "Qwen3-1.7B.gguf",
+    "weight_sha256": "d2387ca2dbfee2ffabce7120d3770dadca0b293052bc2f0e138fdc940d9bc7b5",
+    "runtime_version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+    "original_backend": "Windows llama.cpp Vulkan",
+    "revision": "not recorded here; exact byte digest is authoritative"
+  },
+  "Qwen3-4B": {
+    "archive_runtime": "archive/windows/resolution/confirmation_followup/primary_model_panel/Qwen3-4B.runtime.json",
+    "weights_filename": "Qwen3-4B-Q4_K_M.gguf",
+    "weight_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+    "runtime_version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+    "original_backend": "Windows llama.cpp Vulkan",
+    "revision": "not recorded here; exact byte digest is authoritative"
+  },
+  "SmolLM2-135M": {
+    "archive_runtime": "archive/windows/resolution/confirmation_followup/primary_model_panel/SmolLM2-135M.runtime.json",
+    "weights_filename": "SmolLM2-135M-Instruct-Q4_K_M.gguf",
+    "weight_sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+    "runtime_version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+    "original_backend": "Windows llama.cpp Vulkan",
+    "revision": "not recorded here; exact byte digest is authoritative"
+  },
+  "Tiny-Aya-Global": {
+    "archive_runtime": "archive/windows/resolution/confirmation_followup/primary_model_panel/Tiny-Aya-Global.runtime.json",
+    "weights_filename": "Aya.gguf",
+    "weight_sha256": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+    "runtime_version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+    "original_backend": "Windows llama.cpp Vulkan",
+    "revision": "not recorded here; exact byte digest is authoritative"
+  },
+  "MORENA (native CPU)": {
+    "archive_runtime": "archive/cloud/panel/MORENA_runtime.json",
+    "model_repo": "vamboai/morena-1.5b-instruct",
+    "revision": "b9bebd76c5725e570d6186ba400eff87f3a2382b",
+    "files_sha256": {
+      "config.json": "e46cbea0588ff434cc5ffec0f06d444579b1f55a47e93f11ce43658a04926391",
+      "tokenizer.json": "97e5dc822407e4ecb6bac02b0fb8a883e465344953e2fac3becf7b5aacae4de3",
+      "tokenizer_config.json": "456f0570f7104e0b305e7650760427b83e89f30a7827ce5c17e6b0322d0a9e1e",
+      "model.safetensors": "2ab0b7f3b88ddb22a7fc91bd674e10481f1c8eefa404595557083edf6bc8029e"
+    },
+    "weight_dtype": "torch.bfloat16",
+    "torch": "2.6.0+cpu"
+  },
+  "KW5 (native CPU)": {
+    "archive_runtime": "archive/cloud/panel/KW5_runtime.json",
+    "model_repo": "regnant-io/kw5-230M-instruct",
+    "revision": "2a94a5fece6640e6527a807af4d3dc7f01abe880",
+    "files_sha256": {
+      "config.json": "29a363948514f3bb1c2f4f030317f2a0172732f5fbbce78704cd934af6f4f79b",
+      "tokenizer_config.json": "338ace52e2b230cb82cab80eea20c782e3b6e166d852017bdb379cffefbc29ad",
+      "modeling_kw5v2.py": "c8fb31ae2bddce4152e9a69ac886d40bcd7c2842039d5321ccb57887deabbdec",
+      "tokenizer.model": "a65b713e053c18b5c98d6666df66e94c4ddf13a991cc882d7026cfab4380ea07",
+      "card_revision_blobs.json": "9e2dc6a4ec2959526a56f250aff7214681c66b1d8456020a90bdbb78b8a45354",
+      "kw5_tokenizer.py": "beac00e51b41b62835c9e89f8ef9025e39c36e26c638f693689fc95932e59981",
+      "generation_config.json": "7f406040b057ab17ad51d5c3c641b8bf013b0ce44945cb2952e337be7dde73e4",
+      "card_metadata.json": "9ad4d4971d97c7c88d7ac64b4acc38558de448b4c7a56768edc2e8038856c228",
+      "model.safetensors": "c0979209eb0b7e787e54dbb731f9b380096da8f11d866fee2602d2de6e25bb16"
+    },
+    "weight_dtype": "torch.float32",
+    "torch": "2.6.0+cpu"
+  },
+  "Crane (native CPU)": {
+    "archive_runtime": "archive/cloud/panel/Crane_runtime.json",
+    "model_repo": "CraneAILabs/swahili-gemma-1b",
+    "revision": null,
+    "files_sha256": {
+      "config.json": "6d947a07ceff77f9c0e8f2875585678e60ecbef31456af2f1629be3e05593de3",
+      "tokenizer.json": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "chat_template.jinja": "3cb7c5da795557bca16f7dfc2c8784d575870b51b1b00f8405896498fccdea3c",
+      "special_tokens_map.json": "45a857d8a2495d0be30a5d2d6de03278195eb028b6e0b8efc248bfa697d65f05",
+      "tokenizer_config.json": "bc1f79b5bcee1fb1555d083db2ba1dd43f326e9e401c8343995a29d2d5dbb4ec",
+      "generation_config.json": "86655daf3bb5af86a9979cc6a3c136229f2e426bfbae6b4a831b4c1366570e8b",
+      "added_tokens.json": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "model.safetensors": "166758c7092a132fd651fd10c5fd25a0c0f7c0f9e58ec9c9b96e132b30ed5c0f"
+    },
+    "weight_dtype": "torch.bfloat16",
+    "torch": "2.6.0+cpu"
+  }
+}

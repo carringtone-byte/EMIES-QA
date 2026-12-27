@@ -1,0 +1,17 @@
+{
+  "name": "Qwen3-1.7B-native",
+  "assay": "cue",
+  "deck_sha": "a5f13f4febc0c9cb1a0d8c8f2bb426f20ab310c471d7ec463fd8377a930ee925",
+  "model_path": "qwen3_17",
+  "num_layers": 28,
+  "torch": "2.6.0+cu124",
+  "points": 32,
+  "eps": 0.015625,
+  "tangent": "adjacent_secants",
+  "device": "cuda",
+  "dtype": "fp16",
+  "checkpoint_grad": false,
+  "screen": false,
+  "split": "fixed first two families development; last two held out",
+  "seed_random": 713
+}

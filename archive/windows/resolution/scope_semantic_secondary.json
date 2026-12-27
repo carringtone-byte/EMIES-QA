@@ -1,0 +1,74 @@
+{
+  "infer/current": {
+    "attempted": 16,
+    "completed": 12,
+    "strict_exact": 0,
+    "terminal_parsed": 12,
+    "terminal_exact": 8,
+    "matches_last_source": 12,
+    "comparable_last_source": 12
+  },
+  "infer/ledger": {
+    "attempted": 16,
+    "completed": 16,
+    "strict_exact": 0,
+    "terminal_parsed": 16,
+    "terminal_exact": 12,
+    "matches_last_source": 12,
+    "comparable_last_source": 16
+  },
+  "routed/current": {
+    "attempted": 16,
+    "completed": 16,
+    "strict_exact": 16,
+    "terminal_parsed": 16,
+    "terminal_exact": 16,
+    "matches_last_source": 8,
+    "comparable_last_source": 16
+  },
+  "routed/ledger": {
+    "attempted": 16,
+    "completed": 16,
+    "strict_exact": 16,
+    "terminal_parsed": 16,
+    "terminal_exact": 16,
+    "matches_last_source": 8,
+    "comparable_last_source": 16
+  },
+  "identify_value/current": {
+    "attempted": 16,
+    "completed": 16,
+    "strict_exact": 12,
+    "terminal_parsed": 12,
+    "terminal_exact": 12,
+    "matches_last_source": 7,
+    "comparable_last_source": 12
+  },
+  "identify_value/ledger": {
+    "attempted": 16,
+    "completed": 15,
+    "strict_exact": 8,
+    "terminal_parsed": 8,
+    "terminal_exact": 8,
+    "matches_last_source": 8,
+    "comparable_last_source": 8
+  },
+  "role/physical count": {
+    "attempted": 32,
+    "completed": 32,
+    "strict_exact": 24,
+    "terminal_parsed": 32,
+    "terminal_exact": 24,
+    "matches_last_source": 0,
+    "comparable_last_source": 0
+  },
+  "role/transcription check": {
+    "attempted": 32,
+    "completed": 32,
+    "strict_exact": 22,
+    "terminal_parsed": 32,
+    "terminal_exact": 22,
+    "matches_last_source": 0,
+    "comparable_last_source": 0
+  }
+}

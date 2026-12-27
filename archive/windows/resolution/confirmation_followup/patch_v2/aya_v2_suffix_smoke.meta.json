@@ -1,0 +1,26 @@
+{
+  "model": "models/tiny-aya-global",
+  "out": "patch_v2\\aya_v2_suffix_smoke.jsonl",
+  "deck": "kisw_fresh_digit_deck.json",
+  "assay": "cue",
+  "device": "cpu",
+  "fp32": true,
+  "threads": 4,
+  "nodes": 2,
+  "check_nodes": 0,
+  "shortlist": 4,
+  "k": 3,
+  "seed": 713,
+  "control_tol": 0.02,
+  "only": [
+    "en:0:01:0:0:ledger"
+  ],
+  "decode": true,
+  "compute_challenge": false,
+  "suffix_cohere": true,
+  "embedding_nodes": 0,
+  "deck_sha256": "a5f13f4febc0c9cb1a0d8c8f2bb426f20ab310c471d7ec463fd8377a930ee925",
+  "cut": 18,
+  "torch": "2.6.0+cpu",
+  "runner_sha256": "0395c25028e60c56b73914d4da7dec3ce80707a7156f906498488bfa091a8214"
+}

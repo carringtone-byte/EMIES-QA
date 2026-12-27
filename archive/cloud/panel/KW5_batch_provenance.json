@@ -1,0 +1,11 @@
+{
+  "serial_rows": 168,
+  "batch_rows": 736,
+  "parity_certificate": [
+    "KW5_batch_test_audit.json",
+    "KW5_batch_vector_test_audit.json"
+  ],
+  "equivalence": "Exact raw answers in all six modes on 40 control and 40 core rows, not global floating-point identity; batch only evaluated previously unseen rows after certificate",
+  "checkpoint": "c0979209eb0b7e787e54dbb731f9b380096da8f11d866fee2602d2de6e25bb16",
+  "unchanged_deck": "a5f13f4febc0c9cb1a0d8c8f2bb426f20ab310c471d7ec463fd8377a930ee925"
+}

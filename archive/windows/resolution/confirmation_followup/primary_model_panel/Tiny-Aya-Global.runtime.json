@@ -1,0 +1,24 @@
+{
+  "model": "Tiny-Aya-Global",
+  "file": "Aya.gguf",
+  "sha256": "d01d995272af305b2b843efcff8a10cf9869cf53e764cb72b0e91b777484570a",
+  "opt": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18821",
+    "-c",
+    "1536",
+    "-t",
+    "4",
+    "--device",
+    "Vulkan1",
+    "-ngl",
+    "99",
+    "--parallel",
+    "1",
+    "--jinja"
+  ],
+  "version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+  "strict": "one/two ASCII digits and normal stop"
+}

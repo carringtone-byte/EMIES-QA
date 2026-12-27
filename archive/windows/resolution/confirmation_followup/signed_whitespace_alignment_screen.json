@@ -1,0 +1,486 @@
+{
+  "tiny-aya-global": {
+    "en:0:01:0:0:ledger": {
+      "locked_lengths": [
+        142,
+        142
+      ],
+      "whitespace_normalized_lengths": [
+        142,
+        142
+      ],
+      "whitespace_only_edit_lengths": [
+        142,
+        142
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:0:11:0:0:ledger": {
+      "locked_lengths": [
+        142,
+        142
+      ],
+      "whitespace_normalized_lengths": [
+        142,
+        142
+      ],
+      "whitespace_only_edit_lengths": [
+        142,
+        142
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:1:01:0:0:ledger": {
+      "locked_lengths": [
+        142,
+        143
+      ],
+      "whitespace_normalized_lengths": [
+        142,
+        143
+      ],
+      "whitespace_only_edit_lengths": [
+        142,
+        142
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:1:11:0:0:ledger": {
+      "locked_lengths": [
+        142,
+        143
+      ],
+      "whitespace_normalized_lengths": [
+        142,
+        143
+      ],
+      "whitespace_only_edit_lengths": [
+        142,
+        142
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:2:01:0:0:ledger": {
+      "locked_lengths": [
+        142,
+        142
+      ],
+      "whitespace_normalized_lengths": [
+        142,
+        142
+      ],
+      "whitespace_only_edit_lengths": [
+        142,
+        142
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:2:11:0:0:ledger": {
+      "locked_lengths": [
+        142,
+        142
+      ],
+      "whitespace_normalized_lengths": [
+        142,
+        142
+      ],
+      "whitespace_only_edit_lengths": [
+        142,
+        142
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:3:01:0:0:ledger": {
+      "locked_lengths": [
+        141,
+        141
+      ],
+      "whitespace_normalized_lengths": [
+        141,
+        141
+      ],
+      "whitespace_only_edit_lengths": [
+        141,
+        141
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:3:11:0:0:ledger": {
+      "locked_lengths": [
+        141,
+        141
+      ],
+      "whitespace_normalized_lengths": [
+        141,
+        141
+      ],
+      "whitespace_only_edit_lengths": [
+        141,
+        141
+      ],
+      "whitespace_edit_applies": false
+    },
+    "sw:0:01:0:0:ledger": {
+      "locked_lengths": [
+        227,
+        229
+      ],
+      "whitespace_normalized_lengths": [
+        226,
+        229
+      ],
+      "whitespace_only_edit_lengths": [
+        227,
+        226
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:0:11:0:0:ledger": {
+      "locked_lengths": [
+        227,
+        229
+      ],
+      "whitespace_normalized_lengths": [
+        226,
+        229
+      ],
+      "whitespace_only_edit_lengths": [
+        227,
+        226
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:1:01:0:0:ledger": {
+      "locked_lengths": [
+        225,
+        226
+      ],
+      "whitespace_normalized_lengths": [
+        224,
+        226
+      ],
+      "whitespace_only_edit_lengths": [
+        225,
+        224
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:1:11:0:0:ledger": {
+      "locked_lengths": [
+        225,
+        226
+      ],
+      "whitespace_normalized_lengths": [
+        224,
+        226
+      ],
+      "whitespace_only_edit_lengths": [
+        225,
+        224
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:2:01:0:0:ledger": {
+      "locked_lengths": [
+        233,
+        234
+      ],
+      "whitespace_normalized_lengths": [
+        232,
+        234
+      ],
+      "whitespace_only_edit_lengths": [
+        233,
+        232
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:2:11:0:0:ledger": {
+      "locked_lengths": [
+        233,
+        234
+      ],
+      "whitespace_normalized_lengths": [
+        232,
+        234
+      ],
+      "whitespace_only_edit_lengths": [
+        233,
+        232
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:3:01:0:0:ledger": {
+      "locked_lengths": [
+        223,
+        224
+      ],
+      "whitespace_normalized_lengths": [
+        222,
+        224
+      ],
+      "whitespace_only_edit_lengths": [
+        223,
+        222
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:3:11:0:0:ledger": {
+      "locked_lengths": [
+        223,
+        224
+      ],
+      "whitespace_normalized_lengths": [
+        222,
+        224
+      ],
+      "whitespace_only_edit_lengths": [
+        223,
+        222
+      ],
+      "whitespace_edit_applies": true
+    }
+  },
+  "qwen3_17": {
+    "en:0:01:0:0:ledger": {
+      "locked_lengths": [
+        145,
+        145
+      ],
+      "whitespace_normalized_lengths": [
+        145,
+        145
+      ],
+      "whitespace_only_edit_lengths": [
+        145,
+        145
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:0:11:0:0:ledger": {
+      "locked_lengths": [
+        145,
+        145
+      ],
+      "whitespace_normalized_lengths": [
+        145,
+        145
+      ],
+      "whitespace_only_edit_lengths": [
+        145,
+        145
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:1:01:0:0:ledger": {
+      "locked_lengths": [
+        144,
+        144
+      ],
+      "whitespace_normalized_lengths": [
+        144,
+        144
+      ],
+      "whitespace_only_edit_lengths": [
+        144,
+        144
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:1:11:0:0:ledger": {
+      "locked_lengths": [
+        144,
+        144
+      ],
+      "whitespace_normalized_lengths": [
+        144,
+        144
+      ],
+      "whitespace_only_edit_lengths": [
+        144,
+        144
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:2:01:0:0:ledger": {
+      "locked_lengths": [
+        145,
+        145
+      ],
+      "whitespace_normalized_lengths": [
+        145,
+        145
+      ],
+      "whitespace_only_edit_lengths": [
+        145,
+        145
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:2:11:0:0:ledger": {
+      "locked_lengths": [
+        145,
+        145
+      ],
+      "whitespace_normalized_lengths": [
+        145,
+        145
+      ],
+      "whitespace_only_edit_lengths": [
+        145,
+        145
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:3:01:0:0:ledger": {
+      "locked_lengths": [
+        144,
+        144
+      ],
+      "whitespace_normalized_lengths": [
+        144,
+        144
+      ],
+      "whitespace_only_edit_lengths": [
+        144,
+        144
+      ],
+      "whitespace_edit_applies": false
+    },
+    "en:3:11:0:0:ledger": {
+      "locked_lengths": [
+        144,
+        144
+      ],
+      "whitespace_normalized_lengths": [
+        144,
+        144
+      ],
+      "whitespace_only_edit_lengths": [
+        144,
+        144
+      ],
+      "whitespace_edit_applies": false
+    },
+    "sw:0:01:0:0:ledger": {
+      "locked_lengths": [
+        302,
+        302
+      ],
+      "whitespace_normalized_lengths": [
+        301,
+        302
+      ],
+      "whitespace_only_edit_lengths": [
+        302,
+        301
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:0:11:0:0:ledger": {
+      "locked_lengths": [
+        302,
+        302
+      ],
+      "whitespace_normalized_lengths": [
+        301,
+        302
+      ],
+      "whitespace_only_edit_lengths": [
+        302,
+        301
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:1:01:0:0:ledger": {
+      "locked_lengths": [
+        295,
+        295
+      ],
+      "whitespace_normalized_lengths": [
+        294,
+        295
+      ],
+      "whitespace_only_edit_lengths": [
+        295,
+        294
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:1:11:0:0:ledger": {
+      "locked_lengths": [
+        295,
+        295
+      ],
+      "whitespace_normalized_lengths": [
+        294,
+        295
+      ],
+      "whitespace_only_edit_lengths": [
+        295,
+        294
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:2:01:0:0:ledger": {
+      "locked_lengths": [
+        309,
+        310
+      ],
+      "whitespace_normalized_lengths": [
+        308,
+        310
+      ],
+      "whitespace_only_edit_lengths": [
+        309,
+        308
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:2:11:0:0:ledger": {
+      "locked_lengths": [
+        309,
+        310
+      ],
+      "whitespace_normalized_lengths": [
+        308,
+        310
+      ],
+      "whitespace_only_edit_lengths": [
+        309,
+        308
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:3:01:0:0:ledger": {
+      "locked_lengths": [
+        289,
+        288
+      ],
+      "whitespace_normalized_lengths": [
+        288,
+        288
+      ],
+      "whitespace_only_edit_lengths": [
+        289,
+        288
+      ],
+      "whitespace_edit_applies": true
+    },
+    "sw:3:11:0:0:ledger": {
+      "locked_lengths": [
+        289,
+        288
+      ],
+      "whitespace_normalized_lengths": [
+        288,
+        288
+      ],
+      "whitespace_only_edit_lengths": [
+        289,
+        288
+      ],
+      "whitespace_edit_applies": true
+    }
+  }
+}

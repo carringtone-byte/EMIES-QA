@@ -1,0 +1,3 @@
+# Historical blank bilingual validation instrument
+
+Two Haki marketing staff members completed internal human validation of the Kiswahili prompts, as reported by the author on 27 December 2026. This directory contains the original **blank** 96-row-per-language planned blind review instrument, not the two completed forms. It documents intended questions for review; it does not demonstrate that the reviewers used this exact packet, completed specific fields, agreed on a particular percentage, or operated independently. Reviewer-level forms/statistics may be added with permission if available. Original prompt decks and model results were not changed.

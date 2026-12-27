@@ -1,0 +1,226 @@
+{
+  "qwen17_battery_v2.jsonl": {
+    "stage": "locked_cue_battery",
+    "recorded": 1,
+    "language": {
+      "en": {
+        "development": {
+          "total": 1,
+          "measured": 1,
+          "statuses": {
+            "measured": 1
+          },
+          "paired": {
+            "activation_norm": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": 0.01613797928144356,
+              "median_signed_mae_difference_vs_local": 0.01613797928144356,
+              "wins_vs_local": 0,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            },
+            "local_gradient": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": 0.0,
+              "median_signed_mae_difference_vs_local": 0.0,
+              "wins_vs_local": 0,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            },
+            "local_gradient_compute_challenge": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": 0.008145941906056997,
+              "median_signed_mae_difference_vs_local": 0.008145941906056997,
+              "wins_vs_local": 0,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            },
+            "random": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": -0.04288153453955834,
+              "median_signed_mae_difference_vs_local": -0.04288153453955834,
+              "wins_vs_local": 1,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            },
+            "signed_patchspace": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": -0.038987776234809424,
+              "median_signed_mae_difference_vs_local": -0.038987776234809424,
+              "wins_vs_local": 1,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            }
+          }
+        },
+        "heldout": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        }
+      },
+      "sw": {
+        "development": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        },
+        "heldout": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        }
+      }
+    }
+  },
+  "qwen17_smoke.jsonl": {
+    "stage": "engineering",
+    "recorded": 2,
+    "language": {
+      "en": {
+        "development": {
+          "total": 1,
+          "measured": 0,
+          "statuses": {
+            "full_identity_failed": 1
+          },
+          "paired": {}
+        },
+        "heldout": {
+          "total": 1,
+          "measured": 0,
+          "statuses": {
+            "full_identity_failed": 1
+          },
+          "paired": {}
+        }
+      },
+      "sw": {
+        "development": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        },
+        "heldout": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        }
+      }
+    }
+  },
+  "qwen17_smoke_cutfixed.jsonl": {
+    "stage": "engineering",
+    "recorded": 2,
+    "language": {
+      "en": {
+        "development": {
+          "total": 1,
+          "measured": 0,
+          "statuses": {
+            "full_identity_failed": 1
+          },
+          "paired": {}
+        },
+        "heldout": {
+          "total": 1,
+          "measured": 0,
+          "statuses": {
+            "full_identity_failed": 1
+          },
+          "paired": {}
+        }
+      },
+      "sw": {
+        "development": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        },
+        "heldout": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        }
+      }
+    }
+  },
+  "qwen17_smoke_matchedcut.jsonl": {
+    "stage": "engineering",
+    "recorded": 2,
+    "language": {
+      "en": {
+        "development": {
+          "total": 1,
+          "measured": 1,
+          "statuses": {
+            "measured": 1
+          },
+          "paired": {
+            "activation_norm": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": -1.2981661891580099,
+              "median_signed_mae_difference_vs_local": -1.2981661891580099,
+              "wins_vs_local": 1,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            },
+            "local_gradient": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": 0.0,
+              "median_signed_mae_difference_vs_local": 0.0,
+              "wins_vs_local": 0,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            },
+            "random": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": -1.0658147818183519,
+              "median_signed_mae_difference_vs_local": -1.0658147818183519,
+              "wins_vs_local": 1,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            },
+            "signed_patchspace": {
+              "n_paired": 1,
+              "mean_signed_mae_difference_vs_local": 0.0,
+              "median_signed_mae_difference_vs_local": 0.0,
+              "wins_vs_local": 0,
+              "relevant_distinct_generation_pairs": 0,
+              "bidirectional_generated_prompt_full_matches": 0
+            }
+          }
+        },
+        "heldout": {
+          "total": 1,
+          "measured": 0,
+          "statuses": {
+            "measured": 1
+          },
+          "paired": {}
+        }
+      },
+      "sw": {
+        "development": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        },
+        "heldout": {
+          "total": 0,
+          "measured": 0,
+          "statuses": {},
+          "paired": {}
+        }
+      }
+    }
+  }
+}

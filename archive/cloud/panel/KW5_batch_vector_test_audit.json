@@ -1,0 +1,10 @@
+{
+  "model": "KW5",
+  "stage": "vector_test",
+  "rows": 80,
+  "groups": 33,
+  "elapsed": 147.70587560900003,
+  "differences": [],
+  "n_comparisons": 480,
+  "greedy_diffs": 0
+}

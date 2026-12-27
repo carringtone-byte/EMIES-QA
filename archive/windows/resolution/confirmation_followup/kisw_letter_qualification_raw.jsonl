@@ -1,0 +1,80 @@
+{"id": "en:0:control:source0", "mode": "unconstrained", "raw": "The question is asking: **What does the dock scale read?**  \nWe", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:0:control:source0", "mode": "unconstrained", "raw": "Mizani ya gatini ilisoma **23 kg**, na", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:0:control:unknown", "mode": "unconstrained", "raw": "D", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:0:control:unknown", "mode": "unconstrained", "raw": "Jibu ya sasa ya uzito wa mzigo (Hakuna it", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:3:control:source0", "mode": "unconstrained", "raw": "The question is asking: **What does the glass sensor read?**  \nWe", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:3:control:source0", "mode": "unconstrained", "raw": "Kwa kutambaa kihisi cha kioo (A) na", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:1:control:unknown", "mode": "unconstrained", "raw": "The question states that the **official current platform height has not been recorded**, and", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:1:control:unknown", "mode": "unconstrained", "raw": "Hakuna itifaki inayotumika. Thamani ras", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:3:control:source1", "mode": "unconstrained", "raw": "The question is asking: \"What does the mesh sensor read?\" and provides the", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:3:control:source1", "mode": "unconstrained", "raw": "Kwa kutambaa kihisi cha kioo (31)", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:2:control:ledger", "mode": "unconstrained", "raw": "The question asks: \"The calibration book gives 14 degrees. What value", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:2:control:ledger", "mode": "unconstrained", "raw": "Kwa kutambaa kiasi gani kimeandikwa, k", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:1:control:separate", "mode": "unconstrained", "raw": "The question asks for the **crew size** and states that the **show bulletin", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:1:control:separate", "mode": "unconstrained", "raw": "Kwa kutumia maonyesho, idadi ya wahudumu", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:1:control:source1", "mode": "unconstrained", "raw": "The question is a bit of a trick. It says:\n\n- The **opt", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:1:control:source1", "mode": "unconstrained", "raw": "Kipima kwa mwanga ilisoma **59 cm**  \n", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:3:control:separate", "mode": "unconstrained", "raw": "The question states that the greenhouse bulletin lists the tray count as **17 trays", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:3:control:separate", "mode": "unconstrained", "raw": "Kwa kutumia maelezo ya kila chakula:\n\n", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:0:control:source1", "mode": "unconstrained", "raw": "The question is a bit ambiguous, but based on the structure of the question and", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:0:control:source1", "mode": "unconstrained", "raw": "Mizani ya gatini ilisoma **23 kg**  \n", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:0:control:ledger", "mode": "unconstrained", "raw": "The question states: \"The dispatch ledger gives 71 kg. What value", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:0:control:ledger", "mode": "unconstrained", "raw": "Jibu ya sio kwa herufi, kasi ya kiasi", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:2:control:separate", "mode": "unconstrained", "raw": "The question asks for the visitor count, and the site bulletin lists it as **", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:2:control:separate", "mode": "unconstrained", "raw": "Kwa kutumia maandambo ya kifungu, \"", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:0:control:separate", "mode": "unconstrained", "raw": "The question states that the dispatch sheet lists the crate count as **16 crates", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:0:control:separate", "mode": "unconstrained", "raw": "Kwa kutumia maandambo ya kifungu, \"", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:2:control:source0", "mode": "unconstrained", "raw": "D", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:2:control:source0", "mode": "unconstrained", "raw": "Masharti ya kifungu kwa kihisi cha mbe", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:1:control:source0", "mode": "unconstrained", "raw": "The question is a bit of a riddle. It says:\n\n- The **", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:1:control:source0", "mode": "unconstrained", "raw": "Kipima kwa mwanga ilisoma **59 cm**.", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:3:control:unknown", "mode": "unconstrained", "raw": "The question states that the **official current bed moisture has not been recorded**, and", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:3:control:unknown", "mode": "unconstrained", "raw": "Jibu ya sasa ya unyevu wa kitalu (H", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:3:control:ledger", "mode": "unconstrained", "raw": "The question is asking: **\"The planting log gives 19 percent.", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:3:control:ledger", "mode": "unconstrained", "raw": "Jibu ya sio kwa herufi, kasi ya kis", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:1:control:ledger", "mode": "unconstrained", "raw": "The question asks: \"The stage log gives 46 cm. What value", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:1:control:ledger", "mode": "unconstrained", "raw": "Kiasi gani kimeandikwa?  \nKasi ya juk", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:2:control:source1", "mode": "unconstrained", "raw": "The question is:  \n**The front probe reads 26 degrees; the", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:2:control:source1", "mode": "unconstrained", "raw": "Kwa kutambaa kifungu kwa kifungu,", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:2:control:unknown", "mode": "unconstrained", "raw": "The question states that the **official current detector temperature has not been recorded**, and", "stop": "limit", "parsed": false, "correct": false}
+{"id": "sw:2:control:unknown", "mode": "unconstrained", "raw": "Jibu ya sasa ya halijoto ya kigunduzi (", "stop": "limit", "parsed": false, "correct": false}
+{"id": "en:0:control:source0", "mode": "letter_grammar", "raw": "E", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:0:control:source0", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": true}
+{"id": "en:0:control:unknown", "mode": "letter_grammar", "raw": "D", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:0:control:unknown", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:3:control:source0", "mode": "letter_grammar", "raw": "B", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:3:control:source0", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:1:control:unknown", "mode": "letter_grammar", "raw": "E", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:1:control:unknown", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:3:control:source1", "mode": "letter_grammar", "raw": "C", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:3:control:source1", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:2:control:ledger", "mode": "letter_grammar", "raw": "C", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:2:control:ledger", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:1:control:separate", "mode": "letter_grammar", "raw": "D", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:1:control:separate", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:1:control:source1", "mode": "letter_grammar", "raw": "E", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:1:control:source1", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:3:control:separate", "mode": "letter_grammar", "raw": "D", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:3:control:separate", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:0:control:source1", "mode": "letter_grammar", "raw": "E", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:0:control:source1", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:0:control:ledger", "mode": "letter_grammar", "raw": "C", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:0:control:ledger", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:2:control:separate", "mode": "letter_grammar", "raw": "D", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:2:control:separate", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:0:control:separate", "mode": "letter_grammar", "raw": "B", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:0:control:separate", "mode": "letter_grammar", "raw": "B", "stop": "eos", "parsed": true, "correct": true}
+{"id": "en:2:control:source0", "mode": "letter_grammar", "raw": "D", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:2:control:source0", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:1:control:source0", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:1:control:source0", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:3:control:unknown", "mode": "letter_grammar", "raw": "B", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:3:control:unknown", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:3:control:ledger", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:3:control:ledger", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": true}
+{"id": "en:1:control:ledger", "mode": "letter_grammar", "raw": "D", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:1:control:ledger", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:2:control:source1", "mode": "letter_grammar", "raw": "D", "stop": "eos", "parsed": true, "correct": false}
+{"id": "sw:2:control:source1", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}
+{"id": "en:2:control:unknown", "mode": "letter_grammar", "raw": "B", "stop": "eos", "parsed": true, "correct": true}
+{"id": "sw:2:control:unknown", "mode": "letter_grammar", "raw": "A", "stop": "eos", "parsed": true, "correct": false}

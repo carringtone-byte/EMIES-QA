@@ -1,0 +1,7 @@
+{
+  "deck": "e26054ade020d670021fdc6a1dd806e1a2c92a728696c4ed41dc399342645d9e",
+  "paired_english": "851a8fb3b3322210eb43e042cbe0d04f8741375827f580d11063e9fa67bcc09a",
+  "status": "Exploratory, assistant-translated, no independent language review; frozen before inference; no multilingual mechanism inference",
+  "stop": "eos/word; strict integer or haijulikani",
+  "n": 452
+}

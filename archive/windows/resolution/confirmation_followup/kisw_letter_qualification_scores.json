@@ -1,0 +1,110 @@
+{
+  "unconstrained": {
+    "en": {
+      "all": [
+        1,
+        2
+      ],
+      "source0": [
+        0,
+        1
+      ],
+      "source1": [
+        0,
+        0
+      ],
+      "ledger": [
+        0,
+        0
+      ],
+      "separate": [
+        0,
+        0
+      ],
+      "unknown": [
+        1,
+        1
+      ]
+    },
+    "sw": {
+      "all": [
+        0,
+        0
+      ],
+      "source0": [
+        0,
+        0
+      ],
+      "source1": [
+        0,
+        0
+      ],
+      "ledger": [
+        0,
+        0
+      ],
+      "separate": [
+        0,
+        0
+      ],
+      "unknown": [
+        0,
+        0
+      ]
+    }
+  },
+  "letter_grammar": {
+    "en": {
+      "all": [
+        12,
+        20
+      ],
+      "source0": [
+        0,
+        4
+      ],
+      "source1": [
+        1,
+        4
+      ],
+      "ledger": [
+        4,
+        4
+      ],
+      "separate": [
+        3,
+        4
+      ],
+      "unknown": [
+        4,
+        4
+      ]
+    },
+    "sw": {
+      "all": [
+        3,
+        20
+      ],
+      "source0": [
+        1,
+        4
+      ],
+      "source1": [
+        0,
+        4
+      ],
+      "ledger": [
+        1,
+        4
+      ],
+      "separate": [
+        1,
+        4
+      ],
+      "unknown": [
+        0,
+        4
+      ]
+    }
+  }
+}

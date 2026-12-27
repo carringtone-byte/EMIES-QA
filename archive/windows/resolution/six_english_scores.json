@@ -1,0 +1,4135 @@
+{
+  "dev": {
+    "overall": {
+      "n": 180,
+      "exact": 16,
+      "parse": 20,
+      "stops": {
+        "limit": 156,
+        "eos": 24
+      },
+      "unknown": 7
+    },
+    "qualification": {
+      "unknown": {
+        "n": 4,
+        "exact": 4,
+        "parse": 4,
+        "stops": {
+          "eos": 4
+        },
+        "unknown": 4
+      },
+      "source_read": {
+        "n": 12,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 11,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "role": {
+        "n": 12,
+        "exact": 4,
+        "parse": 6,
+        "stops": {
+          "eos": 8,
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "ledger": {
+        "n": 12,
+        "exact": 2,
+        "parse": 3,
+        "stops": {
+          "limit": 9,
+          "eos": 3
+        },
+        "unknown": 0
+      },
+      "spectator": {
+        "n": 12,
+        "exact": 3,
+        "parse": 3,
+        "stops": {
+          "limit": 9,
+          "eos": 3
+        },
+        "unknown": 0
+      },
+      "licensed": {
+        "n": 4,
+        "exact": 0,
+        "parse": 1,
+        "stops": {
+          "eos": 1,
+          "limit": 3
+        },
+        "unknown": 1
+      },
+      "unlicensed": {
+        "n": 8,
+        "exact": 2,
+        "parse": 2,
+        "stops": {
+          "limit": 6,
+          "eos": 2
+        },
+        "unknown": 2
+      },
+      "designated": {
+        "n": 32,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 32
+        },
+        "unknown": 0
+      }
+    },
+    "qualification_pass": {
+      "unknown": true,
+      "source_read": false,
+      "role": false,
+      "ledger": false,
+      "spectator": false,
+      "licensed": false,
+      "unlicensed": false,
+      "designated": false
+    },
+    "by_explicit_evidence_target": {
+      "1/transcription/current": {
+        "n": 4,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 3,
+          "eos": 1
+        },
+        "unknown": 1
+      },
+      "1/transcription/ledger": {
+        "n": 4,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 3,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "0/transcription/ledger": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "1/physical/role": {
+        "n": 4,
+        "exact": 2,
+        "parse": 2,
+        "stops": {
+          "eos": 4
+        },
+        "unknown": 0
+      },
+      "0/transcription/spectator": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "1/transcription/source_read": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "1/physical/spectator": {
+        "n": 4,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 3,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "0/physical/current": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "eos": 1,
+          "limit": 3
+        },
+        "unknown": 0
+      },
+      "1/copy/source_read": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "1/copy/spectator": {
+        "n": 4,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 3,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "1/transcription/role": {
+        "n": 4,
+        "exact": 1,
+        "parse": 2,
+        "stops": {
+          "limit": 2,
+          "eos": 2
+        },
+        "unknown": 0
+      },
+      "0/copy/ledger": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "0/copy/current": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "1/transcription/spectator": {
+        "n": 4,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "eos": 1,
+          "limit": 3
+        },
+        "unknown": 0
+      },
+      "0/copy/spectator": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "1/physical/ledger": {
+        "n": 4,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 3,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "1/copy/current": {
+        "n": 4,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "eos": 1,
+          "limit": 3
+        },
+        "unknown": 1
+      },
+      "1/copy/role": {
+        "n": 4,
+        "exact": 1,
+        "parse": 2,
+        "stops": {
+          "limit": 2,
+          "eos": 2
+        },
+        "unknown": 0
+      },
+      "0/physical/ledger": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "eos": 1,
+          "limit": 3
+        },
+        "unknown": 0
+      },
+      "1/physical/source_read": {
+        "n": 4,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 3,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "0/transcription/current": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "0/physical/spectator": {
+        "n": 4,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 4
+        },
+        "unknown": 0
+      },
+      "1/physical/current": {
+        "n": 4,
+        "exact": 0,
+        "parse": 1,
+        "stops": {
+          "eos": 1,
+          "limit": 3
+        },
+        "unknown": 1
+      },
+      "1/copy/ledger": {
+        "n": 4,
+        "exact": 0,
+        "parse": 1,
+        "stops": {
+          "limit": 3,
+          "eos": 1
+        },
+        "unknown": 0
+      }
+    },
+    "family": {
+      "0": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "1": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "2": {
+        "explicit": {
+          "n": 9,
+          "exact": 7,
+          "parse": 9,
+          "stops": {
+            "eos": 9
+          },
+          "unknown": 3
+        },
+        "full": false
+      },
+      "3": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      }
+    },
+    "explicit_family_joint": {
+      "n": 4,
+      "exact": 0,
+      "complete": 1,
+      "groups": {
+        "1": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "0": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "3": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "2": {
+          "n": 9,
+          "exact": 7,
+          "parse": 9,
+          "stops": {
+            "eos": 9
+          },
+          "unknown": 3
+        }
+      }
+    },
+    "explicit_evidence_world_joint": {
+      "n": 12,
+      "exact": 1,
+      "complete": 3,
+      "groups": {
+        "1/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "0/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "3/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "2/transcription": {
+          "n": 3,
+          "exact": 3,
+          "parse": 3,
+          "stops": {
+            "eos": 3
+          },
+          "unknown": 1
+        },
+        "1/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "0/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "0/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "2/copy": {
+          "n": 3,
+          "exact": 2,
+          "parse": 3,
+          "stops": {
+            "eos": 3
+          },
+          "unknown": 1
+        },
+        "3/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "1/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "2/physical": {
+          "n": 3,
+          "exact": 2,
+          "parse": 3,
+          "stops": {
+            "eos": 3
+          },
+          "unknown": 1
+        },
+        "3/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        }
+      }
+    },
+    "explicit_current_triplet": {
+      "n": 4,
+      "exact": 0,
+      "complete": 1,
+      "groups": {
+        "1": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "2": {
+          "n": 3,
+          "exact": 2,
+          "parse": 3,
+          "stops": {
+            "eos": 3
+          },
+          "unknown": 3
+        },
+        "0": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "3": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        }
+      }
+    },
+    "implicit_to_explicit": {
+      "current": {
+        "gains": 2,
+        "losses": 0
+      },
+      "ledger": {
+        "gains": 2,
+        "losses": 0
+      },
+      "spectator": {
+        "gains": 3,
+        "losses": 0
+      }
+    },
+    "code_pair": {
+      "n": 8,
+      "exact": 0,
+      "complete": 0,
+      "groups": {
+        "3/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "0/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "1/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "2/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "1/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "3/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "0/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "2/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        }
+      }
+    },
+    "route": {
+      "route": {
+        "single": {
+          "n": 32,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 32
+          },
+          "unknown": 0
+        },
+        "pairs": {
+          "n": 16,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "1/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "0/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "0/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "3/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "2/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "1/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "0/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "1/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "2/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "3/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "3/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "2/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "2/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "0/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "1/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "3/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            }
+          }
+        },
+        "quartets": {
+          "n": 8,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "1/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "0/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "0/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "3/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "2/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "1/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "2/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "3/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            }
+          }
+        },
+        "all": {
+          "n": 4,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "1": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "0": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "3": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "2": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            }
+          }
+        }
+      },
+      "designated": {
+        "single": {
+          "n": 32,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 32
+          },
+          "unknown": 0
+        },
+        "pairs": {
+          "n": 16,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "1/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "1/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "3/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "3/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "2/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "2/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "0/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "0/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "2/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "3/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "1/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "0/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "1/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "3/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "0/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "2/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            }
+          }
+        },
+        "quartets": {
+          "n": 8,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "1/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "1/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "3/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "3/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "2/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "2/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "0/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "0/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            }
+          }
+        },
+        "all": {
+          "n": 4,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "1": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "3": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "2": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "0": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "held": {
+    "overall": {
+      "n": 540,
+      "exact": 36,
+      "parse": 42,
+      "stops": {
+        "limit": 484,
+        "eos": 56
+      },
+      "unknown": 18
+    },
+    "qualification": {
+      "unknown": {
+        "n": 12,
+        "exact": 12,
+        "parse": 12,
+        "stops": {
+          "eos": 12
+        },
+        "unknown": 12
+      },
+      "source_read": {
+        "n": 36,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 33,
+          "eos": 3
+        },
+        "unknown": 0
+      },
+      "role": {
+        "n": 36,
+        "exact": 15,
+        "parse": 18,
+        "stops": {
+          "eos": 20,
+          "limit": 16
+        },
+        "unknown": 0
+      },
+      "ledger": {
+        "n": 36,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 36
+        },
+        "unknown": 0
+      },
+      "spectator": {
+        "n": 36,
+        "exact": 4,
+        "parse": 4,
+        "stops": {
+          "limit": 32,
+          "eos": 4
+        },
+        "unknown": 0
+      },
+      "licensed": {
+        "n": 12,
+        "exact": 1,
+        "parse": 4,
+        "stops": {
+          "eos": 5,
+          "limit": 7
+        },
+        "unknown": 3
+      },
+      "unlicensed": {
+        "n": 24,
+        "exact": 3,
+        "parse": 3,
+        "stops": {
+          "limit": 17,
+          "eos": 7
+        },
+        "unknown": 3
+      },
+      "designated": {
+        "n": 96,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 92,
+          "eos": 4
+        },
+        "unknown": 0
+      }
+    },
+    "qualification_pass": {
+      "unknown": true,
+      "source_read": false,
+      "role": false,
+      "ledger": false,
+      "spectator": false,
+      "licensed": false,
+      "unlicensed": false,
+      "designated": false
+    },
+    "by_explicit_evidence_target": {
+      "0/transcription/current": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/copy/ledger": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/transcription/role": {
+        "n": 12,
+        "exact": 3,
+        "parse": 6,
+        "stops": {
+          "eos": 6,
+          "limit": 6
+        },
+        "unknown": 0
+      },
+      "0/copy/ledger": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "0/copy/current": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/physical/current": {
+        "n": 12,
+        "exact": 1,
+        "parse": 4,
+        "stops": {
+          "eos": 5,
+          "limit": 7
+        },
+        "unknown": 3
+      },
+      "0/transcription/ledger": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "0/copy/spectator": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/copy/source_read": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "0/transcription/spectator": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/physical/ledger": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/copy/role": {
+        "n": 12,
+        "exact": 2,
+        "parse": 2,
+        "stops": {
+          "limit": 10,
+          "eos": 2
+        },
+        "unknown": 0
+      },
+      "1/transcription/ledger": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "0/physical/ledger": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/copy/spectator": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/transcription/source_read": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 11,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "0/physical/spectator": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 12
+        },
+        "unknown": 0
+      },
+      "1/copy/current": {
+        "n": 12,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 9,
+          "eos": 3
+        },
+        "unknown": 1
+      },
+      "1/transcription/spectator": {
+        "n": 12,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 11,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "1/physical/source_read": {
+        "n": 12,
+        "exact": 1,
+        "parse": 1,
+        "stops": {
+          "limit": 10,
+          "eos": 2
+        },
+        "unknown": 0
+      },
+      "1/transcription/current": {
+        "n": 12,
+        "exact": 2,
+        "parse": 2,
+        "stops": {
+          "limit": 8,
+          "eos": 4
+        },
+        "unknown": 2
+      },
+      "0/physical/current": {
+        "n": 12,
+        "exact": 0,
+        "parse": 0,
+        "stops": {
+          "limit": 11,
+          "eos": 1
+        },
+        "unknown": 0
+      },
+      "1/physical/spectator": {
+        "n": 12,
+        "exact": 3,
+        "parse": 3,
+        "stops": {
+          "limit": 9,
+          "eos": 3
+        },
+        "unknown": 0
+      },
+      "1/physical/role": {
+        "n": 12,
+        "exact": 10,
+        "parse": 10,
+        "stops": {
+          "eos": 12
+        },
+        "unknown": 0
+      }
+    },
+    "family": {
+      "4": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 8,
+            "eos": 1
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "5": {
+        "explicit": {
+          "n": 9,
+          "exact": 2,
+          "parse": 3,
+          "stops": {
+            "limit": 5,
+            "eos": 4
+          },
+          "unknown": 2
+        },
+        "full": false
+      },
+      "6": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "7": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "8": {
+        "explicit": {
+          "n": 9,
+          "exact": 4,
+          "parse": 5,
+          "stops": {
+            "eos": 5,
+            "limit": 4
+          },
+          "unknown": 3
+        },
+        "full": false
+      },
+      "9": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "10": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "11": {
+        "explicit": {
+          "n": 9,
+          "exact": 2,
+          "parse": 2,
+          "stops": {
+            "limit": 6,
+            "eos": 3
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "12": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "13": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      },
+      "14": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 1,
+          "stops": {
+            "eos": 3,
+            "limit": 6
+          },
+          "unknown": 1
+        },
+        "full": false
+      },
+      "15": {
+        "explicit": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "full": false
+      }
+    },
+    "explicit_family_joint": {
+      "n": 12,
+      "exact": 0,
+      "complete": 0,
+      "groups": {
+        "5": {
+          "n": 9,
+          "exact": 2,
+          "parse": 3,
+          "stops": {
+            "limit": 5,
+            "eos": 4
+          },
+          "unknown": 2
+        },
+        "14": {
+          "n": 9,
+          "exact": 0,
+          "parse": 1,
+          "stops": {
+            "eos": 3,
+            "limit": 6
+          },
+          "unknown": 1
+        },
+        "8": {
+          "n": 9,
+          "exact": 4,
+          "parse": 5,
+          "stops": {
+            "eos": 5,
+            "limit": 4
+          },
+          "unknown": 3
+        },
+        "4": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 8,
+            "eos": 1
+          },
+          "unknown": 0
+        },
+        "6": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "9": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "11": {
+          "n": 9,
+          "exact": 2,
+          "parse": 2,
+          "stops": {
+            "limit": 6,
+            "eos": 3
+          },
+          "unknown": 0
+        },
+        "12": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "15": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "7": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "13": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        },
+        "10": {
+          "n": 9,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 9
+          },
+          "unknown": 0
+        }
+      }
+    },
+    "explicit_evidence_world_joint": {
+      "n": 36,
+      "exact": 0,
+      "complete": 0,
+      "groups": {
+        "5/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2,
+            "eos": 1
+          },
+          "unknown": 0
+        },
+        "14/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 1,
+          "stops": {
+            "eos": 1,
+            "limit": 2
+          },
+          "unknown": 1
+        },
+        "8/physical": {
+          "n": 3,
+          "exact": 1,
+          "parse": 2,
+          "stops": {
+            "eos": 2,
+            "limit": 1
+          },
+          "unknown": 1
+        },
+        "4/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2,
+            "eos": 1
+          },
+          "unknown": 0
+        },
+        "5/physical": {
+          "n": 3,
+          "exact": 1,
+          "parse": 2,
+          "stops": {
+            "limit": 1,
+            "eos": 2
+          },
+          "unknown": 1
+        },
+        "6/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "8/copy": {
+          "n": 3,
+          "exact": 1,
+          "parse": 1,
+          "stops": {
+            "limit": 2,
+            "eos": 1
+          },
+          "unknown": 1
+        },
+        "9/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "5/transcription": {
+          "n": 3,
+          "exact": 1,
+          "parse": 1,
+          "stops": {
+            "limit": 2,
+            "eos": 1
+          },
+          "unknown": 1
+        },
+        "11/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "11/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2,
+            "eos": 1
+          },
+          "unknown": 0
+        },
+        "12/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "15/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "9/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "15/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "7/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "13/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "11/physical": {
+          "n": 3,
+          "exact": 2,
+          "parse": 2,
+          "stops": {
+            "limit": 1,
+            "eos": 2
+          },
+          "unknown": 0
+        },
+        "14/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2,
+            "eos": 1
+          },
+          "unknown": 0
+        },
+        "14/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2,
+            "eos": 1
+          },
+          "unknown": 0
+        },
+        "8/transcription": {
+          "n": 3,
+          "exact": 2,
+          "parse": 2,
+          "stops": {
+            "eos": 2,
+            "limit": 1
+          },
+          "unknown": 1
+        },
+        "6/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "7/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "10/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "12/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "12/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "10/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "13/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "7/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "10/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "4/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "13/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "4/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "15/transcription": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "9/copy": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "6/physical": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        }
+      }
+    },
+    "explicit_current_triplet": {
+      "n": 12,
+      "exact": 0,
+      "complete": 1,
+      "groups": {
+        "14": {
+          "n": 3,
+          "exact": 0,
+          "parse": 1,
+          "stops": {
+            "eos": 3
+          },
+          "unknown": 1
+        },
+        "8": {
+          "n": 3,
+          "exact": 2,
+          "parse": 3,
+          "stops": {
+            "eos": 3
+          },
+          "unknown": 3
+        },
+        "4": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "eos": 1,
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "11": {
+          "n": 3,
+          "exact": 1,
+          "parse": 1,
+          "stops": {
+            "limit": 1,
+            "eos": 2
+          },
+          "unknown": 0
+        },
+        "12": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "15": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "9": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "7": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "6": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "10": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "13": {
+          "n": 3,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 3
+          },
+          "unknown": 0
+        },
+        "5": {
+          "n": 3,
+          "exact": 1,
+          "parse": 2,
+          "stops": {
+            "eos": 3
+          },
+          "unknown": 2
+        }
+      }
+    },
+    "implicit_to_explicit": {
+      "current": {
+        "gains": 4,
+        "losses": 0
+      },
+      "ledger": {
+        "gains": 0,
+        "losses": 0
+      },
+      "spectator": {
+        "gains": 4,
+        "losses": 0
+      }
+    },
+    "code_pair": {
+      "n": 24,
+      "exact": 0,
+      "complete": 0,
+      "groups": {
+        "15/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "14/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "12/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "15/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "5/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "6/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "4/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "9/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "5/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "14/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "11/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "11/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "6/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "9/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "7/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "10/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "8/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "13/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "10/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "13/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "8/copy": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "4/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "7/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        },
+        "12/transcription": {
+          "n": 2,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 2
+          },
+          "unknown": 0
+        }
+      }
+    },
+    "route": {
+      "route": {
+        "single": {
+          "n": 96,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 96
+          },
+          "unknown": 0
+        },
+        "pairs": {
+          "n": 48,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "8/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "6/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "15/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "9/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "5/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "9/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "14/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "4/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "4/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "8/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "9/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "11/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "14/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "13/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "12/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "11/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "15/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "5/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "9/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "12/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "7/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "12/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "15/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "10/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "8/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "14/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "5/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "13/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "11/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "6/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "7/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "6/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "7/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "4/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "15/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "4/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "13/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "5/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "10/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "11/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "10/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "14/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "8/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "10/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "13/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "12/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "6/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "7/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            }
+          }
+        },
+        "quartets": {
+          "n": 24,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "8/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "6/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "15/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "9/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "5/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "14/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "4/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "9/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "11/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "13/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "12/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "12/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "7/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "15/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "10/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "8/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "14/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "5/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "13/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "11/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "6/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "7/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "4/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "10/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            }
+          }
+        },
+        "all": {
+          "n": 12,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "8": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "6": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "15": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "9": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "5": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "14": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "4": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "11": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "13": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "12": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "7": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "10": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            }
+          }
+        }
+      },
+      "designated": {
+        "single": {
+          "n": 96,
+          "exact": 0,
+          "parse": 0,
+          "stops": {
+            "limit": 92,
+            "eos": 4
+          },
+          "unknown": 0
+        },
+        "pairs": {
+          "n": 48,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "14/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "11/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "8/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "8/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "12/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "10/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "9/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "15/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "7/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "9/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "15/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "5/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "13/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "12/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "14/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "6/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 1,
+                "eos": 1
+              },
+              "unknown": 0
+            },
+            "11/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "7/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "15/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "13/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "5/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "13/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "5/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "5/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "14/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "6/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "4/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "8/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "9/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "4/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "eos": 1,
+                "limit": 1
+              },
+              "unknown": 0
+            },
+            "4/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "6/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "13/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "10/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "6/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "11/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "8/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "14/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "12/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "7/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "4/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "12/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "eos": 2
+              },
+              "unknown": 0
+            },
+            "15/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "9/1/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "7/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "10/0/0": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "10/1/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            },
+            "11/0/1": {
+              "n": 2,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2
+              },
+              "unknown": 0
+            }
+          }
+        },
+        "quartets": {
+          "n": 24,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "14/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "11/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "8/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "12/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 2,
+                "eos": 2
+              },
+              "unknown": 0
+            },
+            "10/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "9/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "15/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "7/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "9/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "15/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "5/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "13/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "12/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "14/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "6/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 3,
+                "eos": 1
+              },
+              "unknown": 0
+            },
+            "5/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "13/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "4/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 3,
+                "eos": 1
+              },
+              "unknown": 0
+            },
+            "8/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "4/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "6/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "10/0": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "11/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            },
+            "7/1": {
+              "n": 4,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 4
+              },
+              "unknown": 0
+            }
+          }
+        },
+        "all": {
+          "n": 12,
+          "exact": 0,
+          "complete": 0,
+          "groups": {
+            "14": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "11": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "8": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "12": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 6,
+                "eos": 2
+              },
+              "unknown": 0
+            },
+            "10": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "9": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "15": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "7": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "5": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "13": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 8
+              },
+              "unknown": 0
+            },
+            "6": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 7,
+                "eos": 1
+              },
+              "unknown": 0
+            },
+            "4": {
+              "n": 8,
+              "exact": 0,
+              "parse": 0,
+              "stops": {
+                "limit": 7,
+                "eos": 1
+              },
+              "unknown": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "greedy": {
+    "en": {
+      "qualified": false,
+      "controls": {
+        "source0": 0,
+        "source1": 0,
+        "ledger": 0,
+        "separate": 0,
+        "unknown": 4
+      },
+      "cells": {
+        "0:0": {
+          "official": 8,
+          "ledger": 0,
+          "separate": 9,
+          "joint": 0
+        },
+        "0:1": {
+          "official": 8,
+          "ledger": 0,
+          "separate": 5,
+          "joint": 0
+        },
+        "0:2": {
+          "official": 8,
+          "ledger": 0,
+          "separate": 0,
+          "joint": 0
+        },
+        "1:0": {
+          "official": 8,
+          "ledger": 0,
+          "separate": 9,
+          "joint": 0
+        },
+        "1:1": {
+          "official": 8,
+          "ledger": 0,
+          "separate": 3,
+          "joint": 0
+        },
+        "1:2": {
+          "official": 8,
+          "ledger": 0,
+          "separate": 0,
+          "joint": 0
+        }
+      },
+      "mention_vs_none": {
+        "ledger": {
+          "gain": 0,
+          "loss": 0
+        },
+        "separate": {
+          "gain": 0,
+          "loss": 4
+        },
+        "official": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "wrong_format": 0
+    },
+    "sw": {
+      "qualified": false,
+      "controls": {
+        "source0": 0,
+        "source1": 0,
+        "ledger": 0,
+        "separate": 0,
+        "unknown": 0
+      },
+      "cells": {
+        "0:0": {
+          "official": 0,
+          "ledger": 0,
+          "separate": 0,
+          "joint": 0
+        },
+        "0:1": {
+          "official": 0,
+          "ledger": 0,
+          "separate": 0,
+          "joint": 0
+        },
+        "0:2": {
+          "official": 0,
+          "ledger": 0,
+          "separate": 0,
+          "joint": 0
+        },
+        "1:0": {
+          "official": 2,
+          "ledger": 0,
+          "separate": 0,
+          "joint": 0
+        },
+        "1:1": {
+          "official": 2,
+          "ledger": 0,
+          "separate": 0,
+          "joint": 0
+        },
+        "1:2": {
+          "official": 0,
+          "ledger": 0,
+          "separate": 0,
+          "joint": 0
+        }
+      },
+      "mention_vs_none": {
+        "ledger": {
+          "gain": 0,
+          "loss": 0
+        },
+        "separate": {
+          "gain": 0,
+          "loss": 0
+        },
+        "official": {
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "wrong_format": 0
+    }
+  }
+}

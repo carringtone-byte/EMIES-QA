@@ -1,0 +1,7 @@
+* -text
+*.md text eol=lf
+*.py text eol=lf
+archive/** -text
+
+data/** -text
+validation/** -text

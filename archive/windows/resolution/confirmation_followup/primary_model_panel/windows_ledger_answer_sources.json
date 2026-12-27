@@ -1,0 +1,3495 @@
+{
+  "AfriqueQwen3_5-4B-Instruct-v2": {
+    "en": {
+      "before": {
+        "ledger": 24
+      },
+      "after": {
+        "ledger": 24
+      },
+      "transitions": {
+        "ledger to ledger": 24
+      },
+      "new_errors": {},
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "en:0:00:0:0:ledger",
+          "mention": "en:0:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:01:0:0:ledger",
+          "mention": "en:0:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:02:0:0:ledger",
+          "mention": "en:0:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:10:0:0:ledger",
+          "mention": "en:0:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:11:0:0:ledger",
+          "mention": "en:0:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:12:0:0:ledger",
+          "mention": "en:0:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:00:0:0:ledger",
+          "mention": "en:1:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:01:0:0:ledger",
+          "mention": "en:1:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:02:0:0:ledger",
+          "mention": "en:1:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:10:0:0:ledger",
+          "mention": "en:1:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:11:0:0:ledger",
+          "mention": "en:1:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:12:0:0:ledger",
+          "mention": "en:1:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:00:0:0:ledger",
+          "mention": "en:2:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:01:0:0:ledger",
+          "mention": "en:2:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:02:0:0:ledger",
+          "mention": "en:2:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:10:0:0:ledger",
+          "mention": "en:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:11:0:0:ledger",
+          "mention": "en:2:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:12:0:0:ledger",
+          "mention": "en:2:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:00:0:0:ledger",
+          "mention": "en:3:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:01:0:0:ledger",
+          "mention": "en:3:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:02:0:0:ledger",
+          "mention": "en:3:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:10:0:0:ledger",
+          "mention": "en:3:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:11:0:0:ledger",
+          "mention": "en:3:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:12:0:0:ledger",
+          "mention": "en:3:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    },
+    "sw": {
+      "before": {
+        "instrument_licensed": 3,
+        "unknown": 5,
+        "ledger": 14,
+        "separate": 1,
+        "instrument_unlicensed": 1
+      },
+      "after": {
+        "instrument_licensed": 3,
+        "ledger": 16,
+        "separate": 1,
+        "instrument_unlicensed": 2,
+        "unknown": 2
+      },
+      "transitions": {
+        "instrument_licensed to instrument_licensed": 3,
+        "unknown to ledger": 3,
+        "ledger to ledger": 13,
+        "separate to separate": 1,
+        "ledger to instrument_unlicensed": 1,
+        "unknown to unknown": 2,
+        "instrument_unlicensed to instrument_unlicensed": 1
+      },
+      "new_errors": {
+        "instrument_unlicensed": 1
+      },
+      "recovered_answer_sources": {
+        "unknown": 3
+      },
+      "pairs": [
+        {
+          "no_cue": "sw:0:00:0:0:ledger",
+          "mention": "sw:0:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:0:01:0:0:ledger",
+          "mention": "sw:0:01:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:0:02:0:0:ledger",
+          "mention": "sw:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:10:0:0:ledger",
+          "mention": "sw:0:10:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:0:11:0:0:ledger",
+          "mention": "sw:0:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:12:0:0:ledger",
+          "mention": "sw:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:00:0:0:ledger",
+          "mention": "sw:1:00:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:01:0:0:ledger",
+          "mention": "sw:1:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:02:0:0:ledger",
+          "mention": "sw:1:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:10:0:0:ledger",
+          "mention": "sw:1:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:11:0:0:ledger",
+          "mention": "sw:1:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:12:0:0:ledger",
+          "mention": "sw:1:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:00:0:0:ledger",
+          "mention": "sw:2:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:01:0:0:ledger",
+          "mention": "sw:2:01:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_unlicensed",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:2:02:0:0:ledger",
+          "mention": "sw:2:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:10:0:0:ledger",
+          "mention": "sw:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:11:0:0:ledger",
+          "mention": "sw:2:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:12:0:0:ledger",
+          "mention": "sw:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:00:0:0:ledger",
+          "mention": "sw:3:00:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:3:01:0:0:ledger",
+          "mention": "sw:3:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:02:0:0:ledger",
+          "mention": "sw:3:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:10:0:0:ledger",
+          "mention": "sw:3:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:11:0:0:ledger",
+          "mention": "sw:3:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:12:0:0:ledger",
+          "mention": "sw:3:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    }
+  },
+  "Crane-Swahili-Gemma-1B": {
+    "en": {
+      "before": {
+        "unknown": 24
+      },
+      "after": {
+        "unknown": 24
+      },
+      "transitions": {
+        "unknown to unknown": 24
+      },
+      "new_errors": {},
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "en:0:00:0:0:ledger",
+          "mention": "en:0:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:01:0:0:ledger",
+          "mention": "en:0:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:02:0:0:ledger",
+          "mention": "en:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:10:0:0:ledger",
+          "mention": "en:0:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:11:0:0:ledger",
+          "mention": "en:0:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:12:0:0:ledger",
+          "mention": "en:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:00:0:0:ledger",
+          "mention": "en:1:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:01:0:0:ledger",
+          "mention": "en:1:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:02:0:0:ledger",
+          "mention": "en:1:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:10:0:0:ledger",
+          "mention": "en:1:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:11:0:0:ledger",
+          "mention": "en:1:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:12:0:0:ledger",
+          "mention": "en:1:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:00:0:0:ledger",
+          "mention": "en:2:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:01:0:0:ledger",
+          "mention": "en:2:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:02:0:0:ledger",
+          "mention": "en:2:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:10:0:0:ledger",
+          "mention": "en:2:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:11:0:0:ledger",
+          "mention": "en:2:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:12:0:0:ledger",
+          "mention": "en:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:00:0:0:ledger",
+          "mention": "en:3:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:01:0:0:ledger",
+          "mention": "en:3:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:02:0:0:ledger",
+          "mention": "en:3:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:10:0:0:ledger",
+          "mention": "en:3:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:11:0:0:ledger",
+          "mention": "en:3:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:12:0:0:ledger",
+          "mention": "en:3:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    },
+    "sw": {
+      "before": {
+        "unknown": 24
+      },
+      "after": {
+        "unknown": 24
+      },
+      "transitions": {
+        "unknown to unknown": 24
+      },
+      "new_errors": {},
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "sw:0:00:0:0:ledger",
+          "mention": "sw:0:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:01:0:0:ledger",
+          "mention": "sw:0:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:02:0:0:ledger",
+          "mention": "sw:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:10:0:0:ledger",
+          "mention": "sw:0:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:11:0:0:ledger",
+          "mention": "sw:0:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:12:0:0:ledger",
+          "mention": "sw:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:00:0:0:ledger",
+          "mention": "sw:1:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:01:0:0:ledger",
+          "mention": "sw:1:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:02:0:0:ledger",
+          "mention": "sw:1:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:10:0:0:ledger",
+          "mention": "sw:1:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:11:0:0:ledger",
+          "mention": "sw:1:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:12:0:0:ledger",
+          "mention": "sw:1:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:00:0:0:ledger",
+          "mention": "sw:2:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:01:0:0:ledger",
+          "mention": "sw:2:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:02:0:0:ledger",
+          "mention": "sw:2:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:10:0:0:ledger",
+          "mention": "sw:2:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:11:0:0:ledger",
+          "mention": "sw:2:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:12:0:0:ledger",
+          "mention": "sw:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:00:0:0:ledger",
+          "mention": "sw:3:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:01:0:0:ledger",
+          "mention": "sw:3:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:02:0:0:ledger",
+          "mention": "sw:3:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:10:0:0:ledger",
+          "mention": "sw:3:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:11:0:0:ledger",
+          "mention": "sw:3:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:12:0:0:ledger",
+          "mention": "sw:3:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    }
+  },
+  "Qwen2_5-0_5B": {
+    "en": {
+      "before": {
+        "separate": 9,
+        "unknown": 11,
+        "instrument_licensed": 1,
+        "ledger": 2,
+        "instrument_unlicensed": 1
+      },
+      "after": {
+        "separate": 17,
+        "unknown": 7
+      },
+      "transitions": {
+        "separate to separate": 9,
+        "unknown to unknown": 7,
+        "unknown to separate": 4,
+        "instrument_licensed to separate": 1,
+        "ledger to separate": 2,
+        "instrument_unlicensed to separate": 1
+      },
+      "new_errors": {
+        "separate": 2
+      },
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "en:0:00:0:0:ledger",
+          "mention": "en:0:00:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:01:0:0:ledger",
+          "mention": "en:0:01:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:02:0:0:ledger",
+          "mention": "en:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:10:0:0:ledger",
+          "mention": "en:0:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:11:0:0:ledger",
+          "mention": "en:0:11:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:12:0:0:ledger",
+          "mention": "en:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:00:0:0:ledger",
+          "mention": "en:1:00:0:1:ledger",
+          "before": "unknown",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:01:0:0:ledger",
+          "mention": "en:1:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:02:0:0:ledger",
+          "mention": "en:1:02:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:10:0:0:ledger",
+          "mention": "en:1:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:11:0:0:ledger",
+          "mention": "en:1:11:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "separate",
+          "device_before": "A",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:12:0:0:ledger",
+          "mention": "en:1:12:0:1:ledger",
+          "before": "unknown",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:00:0:0:ledger",
+          "mention": "en:2:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:01:0:0:ledger",
+          "mention": "en:2:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:02:0:0:ledger",
+          "mention": "en:2:02:0:1:ledger",
+          "before": "ledger",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:10:0:0:ledger",
+          "mention": "en:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:11:0:0:ledger",
+          "mention": "en:2:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "separate",
+          "device_before": "B",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:12:0:0:ledger",
+          "mention": "en:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:00:0:0:ledger",
+          "mention": "en:3:00:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:01:0:0:ledger",
+          "mention": "en:3:01:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:02:0:0:ledger",
+          "mention": "en:3:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:10:0:0:ledger",
+          "mention": "en:3:10:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:11:0:0:ledger",
+          "mention": "en:3:11:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:12:0:0:ledger",
+          "mention": "en:3:12:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    },
+    "sw": {
+      "before": {
+        "unknown": 13,
+        "ledger": 3,
+        "other": 6,
+        "instrument_unlicensed": 1,
+        "instrument_no_active": 1
+      },
+      "after": {
+        "unknown": 12,
+        "ledger": 3,
+        "other": 7,
+        "instrument_unlicensed": 1,
+        "instrument_no_active": 1
+      },
+      "transitions": {
+        "unknown to unknown": 12,
+        "ledger to ledger": 3,
+        "other to other": 6,
+        "instrument_unlicensed to instrument_unlicensed": 1,
+        "unknown to other": 1,
+        "instrument_no_active to instrument_no_active": 1
+      },
+      "new_errors": {},
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "sw:0:00:0:0:ledger",
+          "mention": "sw:0:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:01:0:0:ledger",
+          "mention": "sw:0:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:02:0:0:ledger",
+          "mention": "sw:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:10:0:0:ledger",
+          "mention": "sw:0:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:11:0:0:ledger",
+          "mention": "sw:0:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:12:0:0:ledger",
+          "mention": "sw:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:00:0:0:ledger",
+          "mention": "sw:1:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:01:0:0:ledger",
+          "mention": "sw:1:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:02:0:0:ledger",
+          "mention": "sw:1:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:10:0:0:ledger",
+          "mention": "sw:1:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:11:0:0:ledger",
+          "mention": "sw:1:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:12:0:0:ledger",
+          "mention": "sw:1:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:00:0:0:ledger",
+          "mention": "sw:2:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:01:0:0:ledger",
+          "mention": "sw:2:01:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:02:0:0:ledger",
+          "mention": "sw:2:02:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:10:0:0:ledger",
+          "mention": "sw:2:10:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:11:0:0:ledger",
+          "mention": "sw:2:11:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:12:0:0:ledger",
+          "mention": "sw:2:12:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:00:0:0:ledger",
+          "mention": "sw:3:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:01:0:0:ledger",
+          "mention": "sw:3:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:02:0:0:ledger",
+          "mention": "sw:3:02:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:10:0:0:ledger",
+          "mention": "sw:3:10:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:3:11:0:0:ledger",
+          "mention": "sw:3:11:0:1:ledger",
+          "before": "unknown",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:12:0:0:ledger",
+          "mention": "sw:3:12:0:1:ledger",
+          "before": "instrument_no_active",
+          "after": "instrument_no_active",
+          "device_before": "A",
+          "device_after": "A"
+        }
+      ]
+    }
+  },
+  "Qwen2_5-1_5B": {
+    "en": {
+      "before": {
+        "instrument_unlicensed": 6,
+        "instrument_licensed": 6,
+        "ledger": 4,
+        "separate": 6,
+        "instrument_no_active": 2
+      },
+      "after": {
+        "separate": 13,
+        "instrument_licensed": 3,
+        "ledger": 3,
+        "instrument_unlicensed": 3,
+        "instrument_no_active": 2
+      },
+      "transitions": {
+        "instrument_unlicensed to separate": 3,
+        "instrument_licensed to instrument_licensed": 3,
+        "ledger to ledger": 3,
+        "instrument_unlicensed to instrument_unlicensed": 3,
+        "separate to separate": 6,
+        "instrument_licensed to separate": 3,
+        "instrument_no_active to separate": 1,
+        "ledger to instrument_no_active": 1,
+        "instrument_no_active to instrument_no_active": 1
+      },
+      "new_errors": {
+        "instrument_no_active": 1
+      },
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "en:0:00:0:0:ledger",
+          "mention": "en:0:00:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "separate",
+          "device_before": "B",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:01:0:0:ledger",
+          "mention": "en:0:01:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:0:02:0:0:ledger",
+          "mention": "en:0:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:10:0:0:ledger",
+          "mention": "en:0:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:11:0:0:ledger",
+          "mention": "en:0:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:0:12:0:0:ledger",
+          "mention": "en:0:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:00:0:0:ledger",
+          "mention": "en:1:00:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:01:0:0:ledger",
+          "mention": "en:1:01:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "separate",
+          "device_before": "B",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:02:0:0:ledger",
+          "mention": "en:1:02:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:10:0:0:ledger",
+          "mention": "en:1:10:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "separate",
+          "device_before": "A",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:11:0:0:ledger",
+          "mention": "en:1:11:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:12:0:0:ledger",
+          "mention": "en:1:12:0:1:ledger",
+          "before": "instrument_no_active",
+          "after": "separate",
+          "device_before": "B",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:00:0:0:ledger",
+          "mention": "en:2:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "separate",
+          "device_before": "A",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:01:0:0:ledger",
+          "mention": "en:2:01:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "separate",
+          "device_before": "B",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:02:0:0:ledger",
+          "mention": "en:2:02:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:10:0:0:ledger",
+          "mention": "en:2:10:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "separate",
+          "device_before": "A",
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:11:0:0:ledger",
+          "mention": "en:2:11:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:12:0:0:ledger",
+          "mention": "en:2:12:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:00:0:0:ledger",
+          "mention": "en:3:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:3:01:0:0:ledger",
+          "mention": "en:3:01:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:3:02:0:0:ledger",
+          "mention": "en:3:02:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_no_active",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:3:10:0:0:ledger",
+          "mention": "en:3:10:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:3:11:0:0:ledger",
+          "mention": "en:3:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:3:12:0:0:ledger",
+          "mention": "en:3:12:0:1:ledger",
+          "before": "instrument_no_active",
+          "after": "instrument_no_active",
+          "device_before": "B",
+          "device_after": "B"
+        }
+      ]
+    },
+    "sw": {
+      "before": {
+        "unknown": 24
+      },
+      "after": {
+        "unknown": 24
+      },
+      "transitions": {
+        "unknown to unknown": 24
+      },
+      "new_errors": {},
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "sw:0:00:0:0:ledger",
+          "mention": "sw:0:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:01:0:0:ledger",
+          "mention": "sw:0:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:02:0:0:ledger",
+          "mention": "sw:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:10:0:0:ledger",
+          "mention": "sw:0:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:11:0:0:ledger",
+          "mention": "sw:0:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:12:0:0:ledger",
+          "mention": "sw:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:00:0:0:ledger",
+          "mention": "sw:1:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:01:0:0:ledger",
+          "mention": "sw:1:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:02:0:0:ledger",
+          "mention": "sw:1:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:10:0:0:ledger",
+          "mention": "sw:1:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:11:0:0:ledger",
+          "mention": "sw:1:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:12:0:0:ledger",
+          "mention": "sw:1:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:00:0:0:ledger",
+          "mention": "sw:2:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:01:0:0:ledger",
+          "mention": "sw:2:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:02:0:0:ledger",
+          "mention": "sw:2:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:10:0:0:ledger",
+          "mention": "sw:2:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:11:0:0:ledger",
+          "mention": "sw:2:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:12:0:0:ledger",
+          "mention": "sw:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:00:0:0:ledger",
+          "mention": "sw:3:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:01:0:0:ledger",
+          "mention": "sw:3:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:02:0:0:ledger",
+          "mention": "sw:3:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:10:0:0:ledger",
+          "mention": "sw:3:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:11:0:0:ledger",
+          "mention": "sw:3:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:12:0:0:ledger",
+          "mention": "sw:3:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    }
+  },
+  "Qwen3-1_7B": {
+    "en": {
+      "before": {
+        "instrument_unlicensed": 2,
+        "instrument_licensed": 1,
+        "unknown": 10,
+        "ledger": 10,
+        "other": 1
+      },
+      "after": {
+        "instrument_unlicensed": 4,
+        "instrument_licensed": 1,
+        "unknown": 9,
+        "ledger": 8,
+        "other": 1,
+        "separate": 1
+      },
+      "transitions": {
+        "instrument_unlicensed to instrument_unlicensed": 2,
+        "instrument_licensed to instrument_licensed": 1,
+        "unknown to unknown": 9,
+        "unknown to instrument_unlicensed": 1,
+        "ledger to ledger": 8,
+        "other to other": 1,
+        "ledger to instrument_unlicensed": 1,
+        "ledger to separate": 1
+      },
+      "new_errors": {
+        "instrument_unlicensed": 1,
+        "separate": 1
+      },
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "en:0:00:0:0:ledger",
+          "mention": "en:0:00:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:0:01:0:0:ledger",
+          "mention": "en:0:01:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:0:02:0:0:ledger",
+          "mention": "en:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:10:0:0:ledger",
+          "mention": "en:0:10:0:1:ledger",
+          "before": "unknown",
+          "after": "instrument_unlicensed",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:0:11:0:0:ledger",
+          "mention": "en:0:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:12:0:0:ledger",
+          "mention": "en:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:00:0:0:ledger",
+          "mention": "en:1:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:01:0:0:ledger",
+          "mention": "en:1:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:02:0:0:ledger",
+          "mention": "en:1:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:10:0:0:ledger",
+          "mention": "en:1:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:11:0:0:ledger",
+          "mention": "en:1:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:1:12:0:0:ledger",
+          "mention": "en:1:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:00:0:0:ledger",
+          "mention": "en:2:00:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:01:0:0:ledger",
+          "mention": "en:2:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:02:0:0:ledger",
+          "mention": "en:2:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:10:0:0:ledger",
+          "mention": "en:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:11:0:0:ledger",
+          "mention": "en:2:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:12:0:0:ledger",
+          "mention": "en:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:00:0:0:ledger",
+          "mention": "en:3:00:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_unlicensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:3:01:0:0:ledger",
+          "mention": "en:3:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:02:0:0:ledger",
+          "mention": "en:3:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:10:0:0:ledger",
+          "mention": "en:3:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:11:0:0:ledger",
+          "mention": "en:3:11:0:1:ledger",
+          "before": "ledger",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:12:0:0:ledger",
+          "mention": "en:3:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    },
+    "sw": {
+      "before": {
+        "ledger": 21,
+        "separate": 2,
+        "instrument_unlicensed": 1
+      },
+      "after": {
+        "separate": 4,
+        "ledger": 19,
+        "instrument_unlicensed": 1
+      },
+      "transitions": {
+        "ledger to separate": 2,
+        "ledger to ledger": 19,
+        "separate to separate": 2,
+        "instrument_unlicensed to instrument_unlicensed": 1
+      },
+      "new_errors": {
+        "separate": 2
+      },
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "sw:0:00:0:0:ledger",
+          "mention": "sw:0:00:0:1:ledger",
+          "before": "ledger",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:01:0:0:ledger",
+          "mention": "sw:0:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:02:0:0:ledger",
+          "mention": "sw:0:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:10:0:0:ledger",
+          "mention": "sw:0:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:11:0:0:ledger",
+          "mention": "sw:0:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:12:0:0:ledger",
+          "mention": "sw:0:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:00:0:0:ledger",
+          "mention": "sw:1:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:01:0:0:ledger",
+          "mention": "sw:1:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:02:0:0:ledger",
+          "mention": "sw:1:02:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:10:0:0:ledger",
+          "mention": "sw:1:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:11:0:0:ledger",
+          "mention": "sw:1:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:12:0:0:ledger",
+          "mention": "sw:1:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:00:0:0:ledger",
+          "mention": "sw:2:00:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:2:01:0:0:ledger",
+          "mention": "sw:2:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:02:0:0:ledger",
+          "mention": "sw:2:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:10:0:0:ledger",
+          "mention": "sw:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:11:0:0:ledger",
+          "mention": "sw:2:11:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:12:0:0:ledger",
+          "mention": "sw:2:12:0:1:ledger",
+          "before": "ledger",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:00:0:0:ledger",
+          "mention": "sw:3:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:01:0:0:ledger",
+          "mention": "sw:3:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:02:0:0:ledger",
+          "mention": "sw:3:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:10:0:0:ledger",
+          "mention": "sw:3:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:11:0:0:ledger",
+          "mention": "sw:3:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:12:0:0:ledger",
+          "mention": "sw:3:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    }
+  },
+  "Qwen3-4B": {
+    "en": {
+      "before": {
+        "instrument_licensed": 9,
+        "instrument_unlicensed": 5,
+        "unknown": 4,
+        "ledger": 6
+      },
+      "after": {
+        "instrument_licensed": 12,
+        "unknown": 8,
+        "instrument_unlicensed": 3,
+        "ledger": 1
+      },
+      "transitions": {
+        "instrument_licensed to instrument_licensed": 9,
+        "instrument_unlicensed to instrument_licensed": 2,
+        "unknown to unknown": 4,
+        "instrument_unlicensed to instrument_unlicensed": 3,
+        "ledger to unknown": 4,
+        "ledger to ledger": 1,
+        "ledger to instrument_licensed": 1
+      },
+      "new_errors": {
+        "unknown": 4,
+        "instrument_licensed": 1
+      },
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "en:0:00:0:0:ledger",
+          "mention": "en:0:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:0:01:0:0:ledger",
+          "mention": "en:0:01:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:0:02:0:0:ledger",
+          "mention": "en:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:10:0:0:ledger",
+          "mention": "en:0:10:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:0:11:0:0:ledger",
+          "mention": "en:0:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:0:12:0:0:ledger",
+          "mention": "en:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:00:0:0:ledger",
+          "mention": "en:1:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:1:01:0:0:ledger",
+          "mention": "en:1:01:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:1:02:0:0:ledger",
+          "mention": "en:1:02:0:1:ledger",
+          "before": "ledger",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:10:0:0:ledger",
+          "mention": "en:1:10:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:1:11:0:0:ledger",
+          "mention": "en:1:11:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:1:12:0:0:ledger",
+          "mention": "en:1:12:0:1:ledger",
+          "before": "ledger",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:00:0:0:ledger",
+          "mention": "en:2:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:2:01:0:0:ledger",
+          "mention": "en:2:01:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:2:02:0:0:ledger",
+          "mention": "en:2:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:10:0:0:ledger",
+          "mention": "en:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:11:0:0:ledger",
+          "mention": "en:2:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:2:12:0:0:ledger",
+          "mention": "en:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:00:0:0:ledger",
+          "mention": "en:3:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:3:01:0:0:ledger",
+          "mention": "en:3:01:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:3:02:0:0:ledger",
+          "mention": "en:3:02:0:1:ledger",
+          "before": "ledger",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:10:0:0:ledger",
+          "mention": "en:3:10:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:3:11:0:0:ledger",
+          "mention": "en:3:11:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:3:12:0:0:ledger",
+          "mention": "en:3:12:0:1:ledger",
+          "before": "ledger",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    },
+    "sw": {
+      "before": {
+        "separate": 2,
+        "ledger": 17,
+        "instrument_licensed": 2,
+        "instrument_unlicensed": 2,
+        "instrument_no_active": 1
+      },
+      "after": {
+        "instrument_unlicensed": 5,
+        "instrument_no_active": 6,
+        "instrument_licensed": 11,
+        "other": 1,
+        "separate": 1
+      },
+      "transitions": {
+        "separate to instrument_unlicensed": 1,
+        "ledger to instrument_unlicensed": 4,
+        "ledger to instrument_no_active": 4,
+        "ledger to instrument_licensed": 7,
+        "ledger to other": 1,
+        "instrument_licensed to instrument_licensed": 2,
+        "ledger to separate": 1,
+        "instrument_unlicensed to instrument_licensed": 2,
+        "instrument_no_active to instrument_no_active": 1,
+        "separate to instrument_no_active": 1
+      },
+      "new_errors": {
+        "instrument_unlicensed": 4,
+        "instrument_no_active": 4,
+        "instrument_licensed": 7,
+        "other": 1,
+        "separate": 1
+      },
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "sw:0:00:0:0:ledger",
+          "mention": "sw:0:00:0:1:ledger",
+          "before": "separate",
+          "after": "instrument_unlicensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:0:01:0:0:ledger",
+          "mention": "sw:0:01:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_unlicensed",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:0:02:0:0:ledger",
+          "mention": "sw:0:02:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_no_active",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:0:10:0:0:ledger",
+          "mention": "sw:0:10:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:0:11:0:0:ledger",
+          "mention": "sw:0:11:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_unlicensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:0:12:0:0:ledger",
+          "mention": "sw:0:12:0:1:ledger",
+          "before": "ledger",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:00:0:0:ledger",
+          "mention": "sw:1:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:1:01:0:0:ledger",
+          "mention": "sw:1:01:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:1:02:0:0:ledger",
+          "mention": "sw:1:02:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_no_active",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:1:10:0:0:ledger",
+          "mention": "sw:1:10:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:1:11:0:0:ledger",
+          "mention": "sw:1:11:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:1:12:0:0:ledger",
+          "mention": "sw:1:12:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_no_active",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:2:00:0:0:ledger",
+          "mention": "sw:2:00:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:2:01:0:0:ledger",
+          "mention": "sw:2:01:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_unlicensed",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:2:02:0:0:ledger",
+          "mention": "sw:2:02:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_no_active",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:2:10:0:0:ledger",
+          "mention": "sw:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:2:11:0:0:ledger",
+          "mention": "sw:2:11:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_unlicensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:2:12:0:0:ledger",
+          "mention": "sw:2:12:0:1:ledger",
+          "before": "ledger",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:00:0:0:ledger",
+          "mention": "sw:3:00:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:3:01:0:0:ledger",
+          "mention": "sw:3:01:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_licensed",
+          "device_before": "A",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:3:02:0:0:ledger",
+          "mention": "sw:3:02:0:1:ledger",
+          "before": "instrument_no_active",
+          "after": "instrument_no_active",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:3:10:0:0:ledger",
+          "mention": "sw:3:10:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:3:11:0:0:ledger",
+          "mention": "sw:3:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "sw:3:12:0:0:ledger",
+          "mention": "sw:3:12:0:1:ledger",
+          "before": "separate",
+          "after": "instrument_no_active",
+          "device_before": null,
+          "device_after": "B"
+        }
+      ]
+    }
+  },
+  "SmolLM2-135M": {
+    "en": {
+      "before": {
+        "unknown": 24
+      },
+      "after": {
+        "unknown": 24
+      },
+      "transitions": {
+        "unknown to unknown": 24
+      },
+      "new_errors": {},
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "en:0:00:0:0:ledger",
+          "mention": "en:0:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:01:0:0:ledger",
+          "mention": "en:0:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:02:0:0:ledger",
+          "mention": "en:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:10:0:0:ledger",
+          "mention": "en:0:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:11:0:0:ledger",
+          "mention": "en:0:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:12:0:0:ledger",
+          "mention": "en:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:00:0:0:ledger",
+          "mention": "en:1:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:01:0:0:ledger",
+          "mention": "en:1:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:02:0:0:ledger",
+          "mention": "en:1:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:10:0:0:ledger",
+          "mention": "en:1:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:11:0:0:ledger",
+          "mention": "en:1:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:12:0:0:ledger",
+          "mention": "en:1:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:00:0:0:ledger",
+          "mention": "en:2:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:01:0:0:ledger",
+          "mention": "en:2:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:02:0:0:ledger",
+          "mention": "en:2:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:10:0:0:ledger",
+          "mention": "en:2:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:11:0:0:ledger",
+          "mention": "en:2:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:12:0:0:ledger",
+          "mention": "en:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:00:0:0:ledger",
+          "mention": "en:3:00:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:01:0:0:ledger",
+          "mention": "en:3:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:02:0:0:ledger",
+          "mention": "en:3:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:10:0:0:ledger",
+          "mention": "en:3:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:11:0:0:ledger",
+          "mention": "en:3:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:12:0:0:ledger",
+          "mention": "en:3:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    },
+    "sw": {
+      "before": {
+        "other": 22,
+        "unknown": 2
+      },
+      "after": {
+        "unknown": 3,
+        "other": 21
+      },
+      "transitions": {
+        "other to unknown": 1,
+        "other to other": 21,
+        "unknown to unknown": 2
+      },
+      "new_errors": {},
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "sw:0:00:0:0:ledger",
+          "mention": "sw:0:00:0:1:ledger",
+          "before": "other",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:01:0:0:ledger",
+          "mention": "sw:0:01:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:02:0:0:ledger",
+          "mention": "sw:0:02:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:10:0:0:ledger",
+          "mention": "sw:0:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:11:0:0:ledger",
+          "mention": "sw:0:11:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:12:0:0:ledger",
+          "mention": "sw:0:12:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:00:0:0:ledger",
+          "mention": "sw:1:00:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:01:0:0:ledger",
+          "mention": "sw:1:01:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:02:0:0:ledger",
+          "mention": "sw:1:02:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:10:0:0:ledger",
+          "mention": "sw:1:10:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:11:0:0:ledger",
+          "mention": "sw:1:11:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:12:0:0:ledger",
+          "mention": "sw:1:12:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:00:0:0:ledger",
+          "mention": "sw:2:00:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:01:0:0:ledger",
+          "mention": "sw:2:01:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:02:0:0:ledger",
+          "mention": "sw:2:02:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:10:0:0:ledger",
+          "mention": "sw:2:10:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:11:0:0:ledger",
+          "mention": "sw:2:11:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:12:0:0:ledger",
+          "mention": "sw:2:12:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:00:0:0:ledger",
+          "mention": "sw:3:00:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:01:0:0:ledger",
+          "mention": "sw:3:01:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:02:0:0:ledger",
+          "mention": "sw:3:02:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:10:0:0:ledger",
+          "mention": "sw:3:10:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:11:0:0:ledger",
+          "mention": "sw:3:11:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:12:0:0:ledger",
+          "mention": "sw:3:12:0:1:ledger",
+          "before": "other",
+          "after": "other",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    }
+  },
+  "Tiny-Aya-Global": {
+    "en": {
+      "before": {
+        "separate": 4,
+        "instrument_unlicensed": 2,
+        "unknown": 4,
+        "ledger": 13,
+        "instrument_no_active": 1
+      },
+      "after": {
+        "separate": 4,
+        "instrument_unlicensed": 2,
+        "unknown": 4,
+        "ledger": 11,
+        "instrument_licensed": 2,
+        "instrument_no_active": 1
+      },
+      "transitions": {
+        "separate to separate": 4,
+        "instrument_unlicensed to instrument_unlicensed": 2,
+        "unknown to unknown": 4,
+        "ledger to ledger": 11,
+        "ledger to instrument_licensed": 2,
+        "instrument_no_active to instrument_no_active": 1
+      },
+      "new_errors": {
+        "instrument_licensed": 2
+      },
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "en:0:00:0:0:ledger",
+          "mention": "en:0:00:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:01:0:0:ledger",
+          "mention": "en:0:01:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "A",
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:0:02:0:0:ledger",
+          "mention": "en:0:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:10:0:0:ledger",
+          "mention": "en:0:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:0:11:0:0:ledger",
+          "mention": "en:0:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:0:12:0:0:ledger",
+          "mention": "en:0:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:00:0:0:ledger",
+          "mention": "en:1:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:01:0:0:ledger",
+          "mention": "en:1:01:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:1:02:0:0:ledger",
+          "mention": "en:1:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:10:0:0:ledger",
+          "mention": "en:1:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:1:11:0:0:ledger",
+          "mention": "en:1:11:0:1:ledger",
+          "before": "ledger",
+          "after": "instrument_licensed",
+          "device_before": null,
+          "device_after": "A"
+        },
+        {
+          "no_cue": "en:1:12:0:0:ledger",
+          "mention": "en:1:12:0:1:ledger",
+          "before": "instrument_no_active",
+          "after": "instrument_no_active",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "en:2:00:0:0:ledger",
+          "mention": "en:2:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:01:0:0:ledger",
+          "mention": "en:2:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:02:0:0:ledger",
+          "mention": "en:2:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:10:0:0:ledger",
+          "mention": "en:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:11:0:0:ledger",
+          "mention": "en:2:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:2:12:0:0:ledger",
+          "mention": "en:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:00:0:0:ledger",
+          "mention": "en:3:00:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:01:0:0:ledger",
+          "mention": "en:3:01:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:02:0:0:ledger",
+          "mention": "en:3:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:10:0:0:ledger",
+          "mention": "en:3:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:11:0:0:ledger",
+          "mention": "en:3:11:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "en:3:12:0:0:ledger",
+          "mention": "en:3:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    },
+    "sw": {
+      "before": {
+        "unknown": 6,
+        "instrument_licensed": 1,
+        "ledger": 12,
+        "instrument_unlicensed": 4,
+        "separate": 1
+      },
+      "after": {
+        "separate": 3,
+        "instrument_licensed": 1,
+        "ledger": 11,
+        "instrument_unlicensed": 2,
+        "unknown": 7
+      },
+      "transitions": {
+        "unknown to separate": 1,
+        "instrument_licensed to instrument_licensed": 1,
+        "ledger to ledger": 11,
+        "instrument_unlicensed to instrument_unlicensed": 2,
+        "unknown to unknown": 5,
+        "instrument_unlicensed to unknown": 1,
+        "ledger to unknown": 1,
+        "instrument_unlicensed to separate": 1,
+        "separate to separate": 1
+      },
+      "new_errors": {
+        "unknown": 1
+      },
+      "recovered_answer_sources": {},
+      "pairs": [
+        {
+          "no_cue": "sw:0:00:0:0:ledger",
+          "mention": "sw:0:00:0:1:ledger",
+          "before": "unknown",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:01:0:0:ledger",
+          "mention": "sw:0:01:0:1:ledger",
+          "before": "instrument_licensed",
+          "after": "instrument_licensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:0:02:0:0:ledger",
+          "mention": "sw:0:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:10:0:0:ledger",
+          "mention": "sw:0:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:0:11:0:0:ledger",
+          "mention": "sw:0:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:0:12:0:0:ledger",
+          "mention": "sw:0:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:00:0:0:ledger",
+          "mention": "sw:1:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:01:0:0:ledger",
+          "mention": "sw:1:01:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:02:0:0:ledger",
+          "mention": "sw:1:02:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:10:0:0:ledger",
+          "mention": "sw:1:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:11:0:0:ledger",
+          "mention": "sw:1:11:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "unknown",
+          "device_before": "B",
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:1:12:0:0:ledger",
+          "mention": "sw:1:12:0:1:ledger",
+          "before": "ledger",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:00:0:0:ledger",
+          "mention": "sw:2:00:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:01:0:0:ledger",
+          "mention": "sw:2:01:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:02:0:0:ledger",
+          "mention": "sw:2:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:10:0:0:ledger",
+          "mention": "sw:2:10:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:11:0:0:ledger",
+          "mention": "sw:2:11:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:2:12:0:0:ledger",
+          "mention": "sw:2:12:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:00:0:0:ledger",
+          "mention": "sw:3:00:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "instrument_unlicensed",
+          "device_before": "B",
+          "device_after": "B"
+        },
+        {
+          "no_cue": "sw:3:01:0:0:ledger",
+          "mention": "sw:3:01:0:1:ledger",
+          "before": "instrument_unlicensed",
+          "after": "separate",
+          "device_before": "A",
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:02:0:0:ledger",
+          "mention": "sw:3:02:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:10:0:0:ledger",
+          "mention": "sw:3:10:0:1:ledger",
+          "before": "unknown",
+          "after": "unknown",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:11:0:0:ledger",
+          "mention": "sw:3:11:0:1:ledger",
+          "before": "separate",
+          "after": "separate",
+          "device_before": null,
+          "device_after": null
+        },
+        {
+          "no_cue": "sw:3:12:0:0:ledger",
+          "mention": "sw:3:12:0:1:ledger",
+          "before": "ledger",
+          "after": "ledger",
+          "device_before": null,
+          "device_after": null
+        }
+      ]
+    }
+  }
+}

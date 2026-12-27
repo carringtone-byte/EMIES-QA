@@ -1,0 +1,6 @@
+{
+  "rows": 32,
+  "status": "Post-result diagnostic, locked before its own inference; cannot repair prior gate.",
+  "hash": "1fe095b047ec07e1ce3d8eb12defac55fb701c7a7a720839a2184dbcb3823c70",
+  "design": "2x2: recorded value wording vs present reading, crossed with number-only vs explicit unknown option; wording arm alters both statement verb and question."
+}

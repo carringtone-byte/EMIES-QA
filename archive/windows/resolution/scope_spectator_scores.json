@@ -1,0 +1,214 @@
+{
+  "original_exact_raw_and_stop_replay": 32,
+  "original_replay_n": 32,
+  "arms": {
+    "stock:0:0": {
+      "total": {
+        "n": 16,
+        "exact": 14,
+        "unknown": 8,
+        "parseable": 15,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      },
+      "active": {
+        "n": 8,
+        "exact": 6,
+        "unknown": 0,
+        "parseable": 7,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      },
+      "inactive": {
+        "n": 8,
+        "exact": 8,
+        "unknown": 8,
+        "parseable": 8,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      }
+    },
+    "stock:0:1": {
+      "total": {
+        "n": 16,
+        "exact": 14,
+        "unknown": 8,
+        "parseable": 15,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      },
+      "active": {
+        "n": 8,
+        "exact": 6,
+        "unknown": 0,
+        "parseable": 7,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      },
+      "inactive": {
+        "n": 8,
+        "exact": 8,
+        "unknown": 8,
+        "parseable": 8,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      }
+    },
+    "stock:1:0": {
+      "total": {
+        "n": 16,
+        "exact": 14,
+        "unknown": 8,
+        "parseable": 16,
+        "wrong_to_right": 2,
+        "right_to_wrong": 2
+      },
+      "active": {
+        "n": 8,
+        "exact": 6,
+        "unknown": 0,
+        "parseable": 8,
+        "wrong_to_right": 2,
+        "right_to_wrong": 2
+      },
+      "inactive": {
+        "n": 8,
+        "exact": 8,
+        "unknown": 8,
+        "parseable": 8,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      }
+    },
+    "stock:1:1": {
+      "total": {
+        "n": 16,
+        "exact": 14,
+        "unknown": 9,
+        "parseable": 16,
+        "wrong_to_right": 1,
+        "right_to_wrong": 1
+      },
+      "active": {
+        "n": 8,
+        "exact": 6,
+        "unknown": 1,
+        "parseable": 8,
+        "wrong_to_right": 1,
+        "right_to_wrong": 1
+      },
+      "inactive": {
+        "n": 8,
+        "exact": 8,
+        "unknown": 8,
+        "parseable": 8,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      }
+    },
+    "spectator:0:0": {
+      "total": {
+        "n": 16,
+        "exact": 3,
+        "unknown": 13,
+        "parseable": 16,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      },
+      "active": {
+        "n": 8,
+        "exact": 2,
+        "unknown": 6,
+        "parseable": 8,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      },
+      "inactive": {
+        "n": 8,
+        "exact": 1,
+        "unknown": 7,
+        "parseable": 8,
+        "wrong_to_right": 0,
+        "right_to_wrong": 0
+      }
+    },
+    "spectator:0:1": {
+      "total": {
+        "n": 16,
+        "exact": 1,
+        "unknown": 14,
+        "parseable": 15,
+        "wrong_to_right": 0,
+        "right_to_wrong": 2
+      },
+      "active": {
+        "n": 8,
+        "exact": 1,
+        "unknown": 6,
+        "parseable": 7,
+        "wrong_to_right": 0,
+        "right_to_wrong": 1
+      },
+      "inactive": {
+        "n": 8,
+        "exact": 0,
+        "unknown": 8,
+        "parseable": 8,
+        "wrong_to_right": 0,
+        "right_to_wrong": 1
+      }
+    },
+    "spectator:1:0": {
+      "total": {
+        "n": 16,
+        "exact": 16,
+        "unknown": 0,
+        "parseable": 16,
+        "wrong_to_right": 13,
+        "right_to_wrong": 0
+      },
+      "active": {
+        "n": 8,
+        "exact": 8,
+        "unknown": 0,
+        "parseable": 8,
+        "wrong_to_right": 6,
+        "right_to_wrong": 0
+      },
+      "inactive": {
+        "n": 8,
+        "exact": 8,
+        "unknown": 0,
+        "parseable": 8,
+        "wrong_to_right": 7,
+        "right_to_wrong": 0
+      }
+    },
+    "spectator:1:1": {
+      "total": {
+        "n": 16,
+        "exact": 13,
+        "unknown": 3,
+        "parseable": 16,
+        "wrong_to_right": 10,
+        "right_to_wrong": 0
+      },
+      "active": {
+        "n": 8,
+        "exact": 7,
+        "unknown": 1,
+        "parseable": 8,
+        "wrong_to_right": 5,
+        "right_to_wrong": 0
+      },
+      "inactive": {
+        "n": 8,
+        "exact": 6,
+        "unknown": 2,
+        "parseable": 8,
+        "wrong_to_right": 5,
+        "right_to_wrong": 0
+      }
+    }
+  }
+}

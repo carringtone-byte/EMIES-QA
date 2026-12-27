@@ -1,0 +1,34 @@
+{
+  "stage": "windows-complete",
+  "time_utc": "2026-12-20T18:12:11Z",
+  "primary": [
+    "Qwen3-4B",
+    "Qwen2.5-1.5B",
+    "AfriqueQwen3.5-4B-Instruct-v2",
+    "Tiny-Aya-Global",
+    "Crane-Swahili-Gemma-1B",
+    "Qwen3-1.7B",
+    "Qwen2.5-0.5B",
+    "SmolLM2-135M"
+  ],
+  "sampling": [
+    "Qwen3-4B",
+    "Qwen2.5-1.5B",
+    "AfriqueQwen3.5-4B-Instruct-v2",
+    "Tiny-Aya-Global",
+    "Crane-Swahili-Gemma-1B",
+    "Qwen3-1.7B",
+    "Qwen2.5-0.5B",
+    "SmolLM2-135M"
+  ],
+  "heads": [
+    "Qwen3-4B",
+    "Qwen2.5-1.5B",
+    "AfriqueQwen3.5-4B-Instruct-v2",
+    "Tiny-Aya-Global",
+    "Crane-Swahili-Gemma-1B",
+    "Qwen3-1.7B",
+    "Qwen2.5-0.5B",
+    "SmolLM2-135M"
+  ]
+}

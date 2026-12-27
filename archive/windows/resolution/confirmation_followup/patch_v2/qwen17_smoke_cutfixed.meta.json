@@ -1,0 +1,23 @@
+{
+  "model": "models/qwen3_17",
+  "out": "patch_v2\\qwen17_smoke_cutfixed.jsonl",
+  "deck": "kisw_fresh_digit_deck.json",
+  "assay": "cue",
+  "device": "cuda",
+  "fp32": false,
+  "threads": 2,
+  "nodes": 4,
+  "check_nodes": 8,
+  "shortlist": 4,
+  "k": 3,
+  "seed": 713,
+  "control_tol": 0.02,
+  "only": [
+    "en:0:01:0:0:ledger",
+    "en:3:01:0:0:ledger"
+  ],
+  "decode": true,
+  "deck_sha256": "a5f13f4febc0c9cb1a0d8c8f2bb426f20ab310c471d7ec463fd8377a930ee925",
+  "cut": 14,
+  "torch": "2.6.0+cu124"
+}

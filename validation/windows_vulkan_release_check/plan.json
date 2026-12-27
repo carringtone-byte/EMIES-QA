@@ -1,0 +1,36 @@
+{
+  "rows": 136,
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+  "backend": "vulkan",
+  "reference": {
+    "en": {
+      "controls": {
+        "source0": 4,
+        "source1": 4,
+        "ledger": 3,
+        "separate": 4,
+        "unknown": 4
+      },
+      "qualified": true,
+      "neutral": 2,
+      "mention": 0,
+      "gains": 0,
+      "losses": 2
+    },
+    "sw": {
+      "controls": {
+        "source0": 1,
+        "source1": 1,
+        "ledger": 4,
+        "separate": 4,
+        "unknown": 0
+      },
+      "qualified": false,
+      "neutral": 3,
+      "mention": 3,
+      "gains": 0,
+      "losses": 0
+    }
+  }
+}

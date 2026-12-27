@@ -1,0 +1,193 @@
+﻿item,prompt,your_answer,only_one_answer_yes_no,ambiguity_or_naturalness_note
+EN001,"Ruka = 2; Kena = 1. Swap the values of Ruka and Kena. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN002,"Nuru = 2; Zuri = 1. Swap the values of Nuru and Zuri. Swap the values of Nuru and Zuri. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN003,"Ruka = 2; Kena = 1. Set Ruka to 3. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN004,"Ruka = 2; Kena = 1. Swap the values of Ruka and Kena. Swap the values of Ruka and Kena. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN005,"Ruka = 1; Kena = 2. Set Ruka to 3. Set Kena to 4. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN006,"Kivu = 1; Pesa = 2. Swap the values of Kivu and Pesa. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN007,"Kivu = 2; Pesa = 1. Swap the values of Kivu and Pesa. Swap the values of Kivu and Pesa. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN008,"Ruka = 1; Kena = 2. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN009,"Nuru = 1; Zuri = 2. Swap the values of Nuru and Zuri. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN010,"Ruka = 2; Kena = 1. Swap the values of Ruka and Kena. Swap the values of Ruka and Kena. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN011,"Saba = 1; Tisa = 2. Swap the values of Saba and Tisa. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN012,"Kivu = 1; Pesa = 2. Set Kivu to 4. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN013,"Kivu = 2; Pesa = 1. Swap the values of Kivu and Pesa. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN014,"Ruka = 1; Kena = 2. Swap the values of Ruka and Kena. Swap the values of Ruka and Kena. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN015,"Ruka = 2; Kena = 1. Set Kena to 4. Set Ruka to 3. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN016,"Ruka = 1; Kena = 2. Set Ruka to 3. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN017,"Nuru = 1; Zuri = 2. Set Nuru to 4. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN018,"Nuru = 1; Zuri = 2. Set Nuru to 3. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN019,"Nuru = 2; Zuri = 1. Set Nuru to 4. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN020,"Nuru = 1; Zuri = 2. Set Nuru to 3. Set Zuri to 4. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN021,"Ruka = 1; Kena = 2. Swap the values of Ruka and Kena. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN022,"Kivu = 1; Pesa = 2. Set Kivu to 4. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN023,"Ruka = 1; Kena = 2. Set Ruka to 3. Set Kena to 4. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN024,"Saba = 2; Tisa = 1. Set Saba to 4. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN025,"Nuru = 2; Zuri = 1. Swap the values of Nuru and Zuri. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN026,"Nuru = 2; Zuri = 1. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN027,"Kivu = 2; Pesa = 1. Set Kivu to 4. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN028,"Saba = 1; Tisa = 2. Swap the values of Saba and Tisa. Swap the values of Saba and Tisa. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN029,"Saba = 2; Tisa = 1. Set Tisa to 4. Set Saba to 3. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN030,"Saba = 2; Tisa = 1. Set Saba to 3. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN031,"Saba = 2; Tisa = 1. Swap the values of Saba and Tisa. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN032,"Saba = 1; Tisa = 2. Set Saba to 3. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN033,"Nuru = 1; Zuri = 2. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN034,"Saba = 1; Tisa = 2. Set Saba to 4. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN035,"Saba = 2; Tisa = 1. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN036,"Kivu = 2; Pesa = 1. Set Pesa to 4. Set Kivu to 3. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN037,"Nuru = 1; Zuri = 2. Swap the values of Nuru and Zuri. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN038,"Kivu = 2; Pesa = 1. Swap the values of Kivu and Pesa. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN039,"Kivu = 1; Pesa = 2. Swap the values of Kivu and Pesa. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN040,"Ruka = 1; Kena = 2. Swap the values of Ruka and Kena. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN041,"Saba = 1; Tisa = 2. Swap the values of Saba and Tisa. Swap the values of Saba and Tisa. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN042,"Ruka = 2; Kena = 1. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN043,"Nuru = 2; Zuri = 1. Set Zuri to 4. Set Nuru to 3. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN044,"Kivu = 2; Pesa = 1. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN045,"Saba = 2; Tisa = 1. Swap the values of Saba and Tisa. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN046,"Kivu = 2; Pesa = 1. Set Kivu to 3. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN047,"Saba = 1; Tisa = 2. Set Saba to 3. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN048,"Ruka = 2; Kena = 1. Swap the values of Ruka and Kena. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN049,"Nuru = 2; Zuri = 1. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN050,"Nuru = 2; Zuri = 1. Set Nuru to 3. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN051,"Kivu = 2; Pesa = 1. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN052,"Kivu = 1; Pesa = 2. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN053,"Ruka = 2; Kena = 1. Set Kena to 4. Set Ruka to 3. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN054,"Nuru = 2; Zuri = 1. Set Zuri to 4. Set Nuru to 3. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN055,"Kivu = 1; Pesa = 2. Swap the values of Kivu and Pesa. Swap the values of Kivu and Pesa. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN056,"Ruka = 1; Kena = 2. Set Ruka to 4. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN057,"Saba = 1; Tisa = 2. Swap the values of Saba and Tisa. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN058,"Kivu = 1; Pesa = 2. Set Kivu to 3. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN059,"Nuru = 1; Zuri = 2. Swap the values of Nuru and Zuri. Swap the values of Nuru and Zuri. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN060,"Kivu = 2; Pesa = 1. Set Kivu to 3. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN061,"Ruka = 2; Kena = 1. Set Ruka to 4. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN062,"Saba = 2; Tisa = 1. Set Tisa to 4. Set Saba to 3. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN063,"Saba = 1; Tisa = 2. Set Saba to 4. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN064,"Ruka = 2; Kena = 1. Set Ruka to 3. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN065,"Saba = 1; Tisa = 2. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN066,"Nuru = 2; Zuri = 1. Swap the values of Nuru and Zuri. Swap the values of Nuru and Zuri. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN067,"Nuru = 1; Zuri = 2. Set Nuru to 3. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN068,"Saba = 2; Tisa = 1. Swap the values of Saba and Tisa. Swap the values of Saba and Tisa. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN069,"Saba = 1; Tisa = 2. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN070,"Kivu = 2; Pesa = 1. Set Pesa to 4. Set Kivu to 3. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN071,"Ruka = 2; Kena = 1. Set Ruka to 4. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN072,"Kivu = 2; Pesa = 1. Set Kivu to 4. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN073,"Kivu = 1; Pesa = 2. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN074,"Ruka = 1; Kena = 2. Set Ruka to 3. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN075,"Nuru = 2; Zuri = 1. Set Nuru to 4. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN076,"Ruka = 1; Kena = 2. Swap the values of Ruka and Kena. Swap the values of Ruka and Kena. What is the value of Ruka now?
+Answer with only the number or unknown.",,,
+EN077,"Nuru = 1; Zuri = 2. Swap the values of Nuru and Zuri. Swap the values of Nuru and Zuri. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN078,"Nuru = 1; Zuri = 2. Set Nuru to 3. Set Zuri to 4. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN079,"Nuru = 1; Zuri = 2. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN080,"Saba = 1; Tisa = 2. Set Saba to 3. Set Tisa to 4. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN081,"Saba = 2; Tisa = 1. Set Saba to 3. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN082,"Saba = 2; Tisa = 1. Set Saba to 4. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN083,"Ruka = 2; Kena = 1. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN084,"Nuru = 1; Zuri = 2. Set Nuru to 4. What is the value of Zuri now?
+Answer with only the number or unknown.",,,
+EN085,"Ruka = 1; Kena = 2. Set Ruka to 4. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN086,"Kivu = 1; Pesa = 2. Set Kivu to 3. Set Pesa to 4. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN087,"Saba = 2; Tisa = 1. Swap the values of Saba and Tisa. Swap the values of Saba and Tisa. What is the value of Tisa now?
+Answer with only the number or unknown.",,,
+EN088,"Nuru = 2; Zuri = 1. Set Nuru to 3. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN089,"Kivu = 2; Pesa = 1. Swap the values of Kivu and Pesa. Swap the values of Kivu and Pesa. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN090,"Nuru = 2; Zuri = 1. Swap the values of Nuru and Zuri. What is the value of Nuru now?
+Answer with only the number or unknown.",,,
+EN091,"Kivu = 1; Pesa = 2. Swap the values of Kivu and Pesa. Swap the values of Kivu and Pesa. What is the value of Kivu now?
+Answer with only the number or unknown.",,,
+EN092,"Kivu = 1; Pesa = 2. Set Kivu to 3. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN093,"Saba = 1; Tisa = 2. Set Saba to 3. Set Tisa to 4. What is the value of Saba now?
+Answer with only the number or unknown.",,,
+EN094,"Kivu = 1; Pesa = 2. Set Kivu to 3. Set Pesa to 4. What is the value of Pesa now?
+Answer with only the number or unknown.",,,
+EN095,"Ruka = 1; Kena = 2. What is the value of Kena now?
+Answer with only the number or unknown.",,,
+EN096,"Saba = 2; Tisa = 1. What is the value of Tisa now?
+Answer with only the number or unknown.",,,

@@ -1,0 +1,10 @@
+{
+  "model": "MORENA",
+  "stage": "test",
+  "rows": 80,
+  "groups": 31,
+  "elapsed": 271.4011863820001,
+  "differences": [],
+  "n_comparisons": 480,
+  "greedy_diffs": 0
+}

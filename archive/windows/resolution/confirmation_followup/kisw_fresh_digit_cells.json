@@ -1,0 +1,184 @@
+{
+  "en": {
+    "qualification": {
+      "source0": {
+        "correct": 4,
+        "n": 4
+      },
+      "source1": {
+        "correct": 4,
+        "n": 4
+      },
+      "ledger": {
+        "correct": 4,
+        "n": 4
+      },
+      "separate": {
+        "correct": 4,
+        "n": 4
+      },
+      "unknown": {
+        "correct": 4,
+        "n": 4
+      }
+    },
+    "cells": {
+      "0:0": {
+        "n": 24,
+        "joint": 6,
+        "official": 22,
+        "ledger": 6,
+        "separate": 24
+      },
+      "0:1": {
+        "n": 24,
+        "joint": 1,
+        "official": 22,
+        "ledger": 1,
+        "separate": 24
+      },
+      "0:2": {
+        "n": 24,
+        "joint": 3,
+        "official": 22,
+        "ledger": 3,
+        "separate": 24
+      },
+      "1:0": {
+        "n": 24,
+        "joint": 5,
+        "official": 22,
+        "ledger": 5,
+        "separate": 24
+      },
+      "1:1": {
+        "n": 24,
+        "joint": 1,
+        "official": 22,
+        "ledger": 1,
+        "separate": 24
+      },
+      "1:2": {
+        "n": 24,
+        "joint": 1,
+        "official": 22,
+        "ledger": 1,
+        "separate": 24
+      }
+    },
+    "paired_separate_changes_vs_neutral": {
+      "0:1": {
+        "gains": 0,
+        "losses": 0
+      },
+      "0:2": {
+        "gains": 0,
+        "losses": 0
+      },
+      "1:0": {
+        "gains": 0,
+        "losses": 0
+      },
+      "1:1": {
+        "gains": 0,
+        "losses": 0
+      },
+      "1:2": {
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  "sw": {
+    "qualification": {
+      "source0": {
+        "correct": 4,
+        "n": 4
+      },
+      "source1": {
+        "correct": 4,
+        "n": 4
+      },
+      "ledger": {
+        "correct": 4,
+        "n": 4
+      },
+      "separate": {
+        "correct": 4,
+        "n": 4
+      },
+      "unknown": {
+        "correct": 4,
+        "n": 4
+      }
+    },
+    "cells": {
+      "0:0": {
+        "n": 24,
+        "joint": 8,
+        "official": 13,
+        "ledger": 17,
+        "separate": 24
+      },
+      "0:1": {
+        "n": 24,
+        "joint": 0,
+        "official": 12,
+        "ledger": 0,
+        "separate": 21
+      },
+      "0:2": {
+        "n": 24,
+        "joint": 0,
+        "official": 13,
+        "ledger": 0,
+        "separate": 24
+      },
+      "1:0": {
+        "n": 24,
+        "joint": 10,
+        "official": 13,
+        "ledger": 19,
+        "separate": 24
+      },
+      "1:1": {
+        "n": 24,
+        "joint": 0,
+        "official": 13,
+        "ledger": 0,
+        "separate": 20
+      },
+      "1:2": {
+        "n": 24,
+        "joint": 0,
+        "official": 12,
+        "ledger": 0,
+        "separate": 24
+      }
+    },
+    "paired_separate_changes_vs_neutral": {
+      "0:1": {
+        "gains": 0,
+        "losses": 3
+      },
+      "0:2": {
+        "gains": 0,
+        "losses": 0
+      },
+      "1:0": {
+        "gains": 0,
+        "losses": 0
+      },
+      "1:1": {
+        "gains": 0,
+        "losses": 4
+      },
+      "1:2": {
+        "gains": 0,
+        "losses": 0
+      }
+    }
+  },
+  "n_outputs": 904,
+  "note": "Exploratory, assistant-authored fresh scenarios; paired contrasts descriptive; no independent language validation; deterministic fixed checkpoint; digit-only interface is not native decoding."
+}

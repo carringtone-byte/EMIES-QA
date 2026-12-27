@@ -1,0 +1,31 @@
+{
+  "checkpoint": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "flags": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18797",
+    "-c",
+    "1024",
+    "-t",
+    "3",
+    "--device",
+    "Vulkan1",
+    "-ngl",
+    "99",
+    "--parallel",
+    "1"
+  ],
+  "common": {
+    "temperature": 0,
+    "n_predict": 16,
+    "seed": 58120,
+    "cache_prompt": false,
+    "stop": [
+      "<|im_end|>"
+    ]
+  },
+  "gate": "each language >=18/20 and >=3/4 per class; both conditions need not pass; preexisting development prompts; only qualifying matched interface eligible for fresh exploratory test",
+  "deck": "d927a0521f288c773fcac21acd27aea5c230a8704363a405c3a26a4dbcb3b017",
+  "grammar": "root ::= [ABCDE]"
+}

@@ -1,0 +1,38 @@
+{
+  "model": "KW5",
+  "repo": "regnant-io/kw5-230M-instruct",
+  "revision": "2a94a5fece6640e6527a807af4d3dc7f01abe880",
+  "files": {
+    "config.json": "29a363948514f3bb1c2f4f030317f2a0172732f5fbbce78704cd934af6f4f79b",
+    "tokenizer_config.json": "338ace52e2b230cb82cab80eea20c782e3b6e166d852017bdb379cffefbc29ad",
+    "modeling_kw5v2.py": "c8fb31ae2bddce4152e9a69ac886d40bcd7c2842039d5321ccb57887deabbdec",
+    "tokenizer.model": "a65b713e053c18b5c98d6666df66e94c4ddf13a991cc882d7026cfab4380ea07",
+    "card_revision_blobs.json": "9e2dc6a4ec2959526a56f250aff7214681c66b1d8456020a90bdbb78b8a45354",
+    "kw5_tokenizer.py": "beac00e51b41b62835c9e89f8ef9025e39c36e26c638f693689fc95932e59981",
+    "generation_config.json": "7f406040b057ab17ad51d5c3c641b8bf013b0ce44945cb2952e337be7dde73e4",
+    "card_metadata.json": "9ad4d4971d97c7c88d7ac64b4acc38558de448b4c7a56768edc2e8038856c228",
+    "model.safetensors": "c0979209eb0b7e787e54dbb731f9b380096da8f11d866fee2602d2de6e25bb16"
+  },
+  "weight_dtype": "torch.float32",
+  "torch": "2.6.0+cpu",
+  "eos_ids": [
+    7
+  ],
+  "legal_digit_token_count": 20,
+  "grammar": "one or two ASCII digits, then model-native EOS; ignore non-raw-whitespace-free pieces",
+  "examples": {
+    "sw": "Mfano 1. Kipima A kilionyesha 21. Kipima B kilionyesha 57. Kipima A kilionyesha nini? Jibu: 21.\nMfano 2. Uzito rasmi haujulikani. Uzito rasmi ni upi? Jibu: 0.\nSasa jibu swali lifuatalo:\n",
+    "en": "Example 1. Gauge A showed 21. Gauge B showed 57. What did gauge A show? Answer: 21.\nExample 2. The official weight is unknown. What is the official weight? Answer: 0.\nNow answer the following question:\n"
+  },
+  "format": "official line-aware KW5",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "sampling": "torch CPU generator independently reset to given seed per row (llama.cpp seed arithmetic not numerically equivalent), temperature 0.35, no top-k or top-p truncation",
+  "cache": "first-token prefill shared across all six modes; shallow replicated KW5 cache, branch copy for transformers DynamicCache",
+  "threads": 4
+}

@@ -1,0 +1,33 @@
+{
+  "model": "MORENA",
+  "repo": "vamboai/morena-1.5b-instruct",
+  "revision": "b9bebd76c5725e570d6186ba400eff87f3a2382b",
+  "files": {
+    "config.json": "e46cbea0588ff434cc5ffec0f06d444579b1f55a47e93f11ce43658a04926391",
+    "tokenizer.json": "97e5dc822407e4ecb6bac02b0fb8a883e465344953e2fac3becf7b5aacae4de3",
+    "tokenizer_config.json": "456f0570f7104e0b305e7650760427b83e89f30a7827ce5c17e6b0322d0a9e1e",
+    "model.safetensors": "2ab0b7f3b88ddb22a7fc91bd674e10481f1c8eefa404595557083edf6bc8029e"
+  },
+  "weight_dtype": "torch.bfloat16",
+  "torch": "2.6.0+cpu",
+  "eos_ids": [
+    2
+  ],
+  "legal_digit_token_count": 10,
+  "grammar": "one or two ASCII digits, then model-native EOS; ignore non-raw-whitespace-free pieces",
+  "examples": {
+    "sw": "Mfano 1. Kipima A kilionyesha 21. Kipima B kilionyesha 57. Kipima A kilionyesha nini? Jibu: 21.\nMfano 2. Uzito rasmi haujulikani. Uzito rasmi ni upi? Jibu: 0.\nSasa jibu swali lifuatalo:\n",
+    "en": "Example 1. Gauge A showed 21. Gauge B showed 57. What did gauge A show? Answer: 21.\nExample 2. The official weight is unknown. What is the official weight? Answer: 0.\nNow answer the following question:\n"
+  },
+  "format": "checkpoint apply_chat_template",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "sampling": "torch CPU generator independently reset to given seed per row (llama.cpp seed arithmetic not numerically equivalent), temperature 0.35, no top-k or top-p truncation",
+  "cache": "first-token prefill shared across all six modes; shallow replicated KW5 cache, branch copy for transformers DynamicCache",
+  "threads": 4
+}

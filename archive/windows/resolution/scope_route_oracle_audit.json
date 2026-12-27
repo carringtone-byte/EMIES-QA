@@ -1,0 +1,11 @@
+{
+  "deck_hash": "ce185e94ae253e5ffb223ca1cc00e774f4deb621adc863587c54f878c0b8f61c",
+  "checked": 384,
+  "by_task": {
+    "ledger": 96,
+    "stock": 96,
+    "routed": 96,
+    "spectator": 96
+  },
+  "qualification": "Computational check of explicit English prompts; not a second human author or independent inference run."
+}

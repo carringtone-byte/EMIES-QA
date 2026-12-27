@@ -1,0 +1,14 @@
+{
+  "scope": "development-only; four assistant-authored scenarios, one checkpoint, no author inference",
+  "deck_sha256": "c73e3ee470fd6a00b78391a5d3ef52eb316dce7e23dca674a2770d491287c3ce",
+  "legacy_sha256": "d0f9bf9b86d6adc2f93d70e64a6cbb1b44053e3aca8bb7d457dd7a0b5b8fe0de",
+  "fixture_seed": 50192,
+  "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "planned": [
+    "legacy cap64 same harness",
+    "pilot cap96 same weights",
+    "strict separate scope within cue",
+    "paired losses and joint correctness",
+    "no mechanism unless independent qualification"
+  ]
+}

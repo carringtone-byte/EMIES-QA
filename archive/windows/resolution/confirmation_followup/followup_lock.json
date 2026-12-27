@@ -1,0 +1,14 @@
+{
+  "synthetic_seed_data_sha": "7ba001c3da62590f467995a6032ed1fa301235d80ef2ea2816e445ddd15a4870",
+  "aya_deck_sha": "851a8fb3b3322210eb43e042cbe0d04f8741375827f580d11063e9fa67bcc09a",
+  "train_seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "hidden_readout": "Qwen4B final pooled hidden vector; frozen checkpoint; independently initialized low-rank candidate-role classifier; fixed 140 Adam steps, np float32; no language-model training",
+  "aya": "CPU Tiny Aya Global; deterministic dev-only, cap 16, explicit qualification, early futility only if >5% cap or named-source direct failure in entire first 20, then perform a fixed unrelated-fact screen instead of route/mechanism inference",
+  "scope": "Narrow English-only development; no substitute for author/lineage confirmation or true base-training seeds"
+}

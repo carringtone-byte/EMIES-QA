@@ -1,0 +1,3892 @@
+{
+  "Qwen3-1.7B-native.m32.cuda.fp16.eps0.015625": {
+    "en_development": {
+      "intended": 4,
+      "adjudicated": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "native_strict_pairs": {
+        "00": 4
+      },
+      "native_digit_only_or_period_pairs": {
+        "00": 2,
+        "11": 2
+      },
+      "endpoint_change": {
+        "n": 4,
+        "mean": -6.2265625,
+        "median": -5.21875,
+        "min": -10.40625,
+        "max": -4.0625
+      },
+      "controls": {
+        "passed": 20,
+        "total": 20
+      },
+      "cuts": {
+        "0": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 1.0150570132194616,
+            "median": 1.1960997261464854,
+            "min": 0.2204738973377971,
+            "max": 1.4475547032470786
+          },
+          "closure_within_tolerance": 2,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.20703125,
+                "median": 2.1875,
+                "min": 1.59375,
+                "max": 2.859375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.5859375,
+                "median": 3.59375,
+                "min": 2.34375,
+                "max": 4.8125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.37890625,
+                "median": -1.390625,
+                "min": -2.734375,
+                "max": 0.0
+              },
+              "signed_wins": 3,
+              "signed_ties": 1
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.30078125,
+                "median": 2.3203125,
+                "min": 1.703125,
+                "max": 2.859375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.09375,
+                "median": -0.0546875,
+                "min": -0.265625,
+                "max": 0.0
+              },
+              "signed_wins": 2,
+              "signed_ties": 2
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.7578125,
+                "median": 2.6484375,
+                "min": 0.640625,
+                "max": 9.09375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.55078125,
+                "median": -0.5625,
+                "min": -6.796875,
+                "max": 1.71875
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.03515625,
+                "median": 5.4453125,
+                "min": 4.140625,
+                "max": 9.109375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.828125,
+                "median": -2.9765625,
+                "min": -6.8125,
+                "max": -2.546875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.2265625,
+                "median": 5.21875,
+                "min": 4.0625,
+                "max": 10.40625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -4.01953125,
+                "median": -3.3828125,
+                "min": -8.109375,
+                "max": -1.203125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "9": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.7127215264774804,
+            "median": 0.7045176296346654,
+            "min": 0.33329346518530656,
+            "max": 1.1085573814552845
+          },
+          "closure_within_tolerance": 1,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.609375,
+                "median": 2.6328125,
+                "min": 1.65625,
+                "max": 3.515625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 4.125,
+                "median": 3.765625,
+                "min": 2.703125,
+                "max": 6.265625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.515625,
+                "median": -1.0078125,
+                "min": -4.609375,
+                "max": 0.5625
+              },
+              "signed_wins": 3,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.93359375,
+                "median": 5.859375,
+                "min": 5.078125,
+                "max": 10.9375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -4.32421875,
+                "median": -2.875,
+                "min": -9.28125,
+                "max": -2.265625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.50390625,
+                "median": 4.078125,
+                "min": 2.84375,
+                "max": 11.015625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.89453125,
+                "median": -1.203125,
+                "min": -9.359375,
+                "max": 0.1875
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.6875,
+                "median": 4.8125,
+                "min": 3.5625,
+                "max": 9.5625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.078125,
+                "median": -1.9375,
+                "min": -7.90625,
+                "max": -0.53125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.9140625,
+                "median": 4.84375,
+                "min": 3.8125,
+                "max": 10.15625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.3046875,
+                "median": -1.96875,
+                "min": -8.5,
+                "max": -0.78125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "14": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.7863009242016687,
+            "median": 0.7114055651458102,
+            "min": 0.1534587855881,
+            "max": 1.5689337809269546
+          },
+          "closure_within_tolerance": 2,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 1.4921875,
+                "median": 1.296875,
+                "min": 0.3125,
+                "max": 3.0625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.1171875,
+                "median": 1.484375,
+                "min": 0.453125,
+                "max": 5.046875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.625,
+                "median": -0.40625,
+                "min": -1.984375,
+                "max": 0.296875
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.62109375,
+                "median": 4.8046875,
+                "min": 3.953125,
+                "max": 8.921875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -4.12890625,
+                "median": -3.9765625,
+                "min": -5.859375,
+                "max": -2.703125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.125,
+                "median": 3.2890625,
+                "min": 1.265625,
+                "max": 4.65625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.6328125,
+                "median": -1.515625,
+                "min": -2.984375,
+                "max": -0.515625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.01953125,
+                "median": 4.4609375,
+                "min": 4.125,
+                "max": 7.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.52734375,
+                "median": -3.640625,
+                "min": -3.96875,
+                "max": -2.859375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.484375,
+                "median": 3.171875,
+                "min": 1.21875,
+                "max": 6.375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.9921875,
+                "median": -2.09375,
+                "min": -3.3125,
+                "max": -0.46875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "18": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.23650408637201892,
+            "median": 0.23389862421805674,
+            "min": 0.04469365772972367,
+            "max": 0.4335254393222385
+          },
+          "closure_within_tolerance": 4,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.28515625,
+                "median": 0.2265625,
+                "min": 0.078125,
+                "max": 0.609375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.31640625,
+                "median": 0.2265625,
+                "min": 0.078125,
+                "max": 0.734375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.03125,
+                "median": -0.0546875,
+                "min": -0.125,
+                "max": 0.109375
+              },
+              "signed_wins": 2,
+              "signed_ties": 1
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.2109375,
+                "median": 5.3046875,
+                "min": 4.3125,
+                "max": 9.921875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.92578125,
+                "median": -5.125,
+                "min": -9.3125,
+                "max": -4.140625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.61328125,
+                "median": 0.4296875,
+                "min": 0.21875,
+                "max": 1.375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.328125,
+                "median": -0.3046875,
+                "min": -0.765625,
+                "max": 0.0625
+              },
+              "signed_wins": 3,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.2265625,
+                "median": 5.2109375,
+                "min": 4.078125,
+                "max": 10.40625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.94140625,
+                "median": -5.03125,
+                "min": -9.796875,
+                "max": -3.90625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 1.875,
+                "median": 1.484375,
+                "min": 0.25,
+                "max": 4.28125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.58984375,
+                "median": -1.359375,
+                "min": -3.671875,
+                "max": 0.03125
+              },
+              "signed_wins": 3,
+              "signed_ties": 0
+            }
+          }
+        },
+        "27": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.10860504328823595,
+            "median": 0.10463513408120662,
+            "min": 0.029593524641995828,
+            "max": 0.19555638034853473
+          },
+          "closure_within_tolerance": 4,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.015625,
+                "median": 0.015625,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.015625,
+                "median": 0.015625,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.21875,
+                "median": 5.21875,
+                "min": 4.0625,
+                "max": 10.375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -6.203125,
+                "median": -5.21875,
+                "min": -10.34375,
+                "max": -4.03125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.015625,
+                "median": 0.015625,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": -0.015625,
+                "max": 0.015625
+              },
+              "signed_wins": 1,
+              "signed_ties": 2
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.22265625,
+                "median": 5.21875,
+                "min": 4.0625,
+                "max": 10.390625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -6.20703125,
+                "median": -5.21875,
+                "min": -10.359375,
+                "max": -4.03125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.3125,
+                "median": 0.2109375,
+                "min": 0.046875,
+                "max": 0.78125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.296875,
+                "median": -0.2109375,
+                "min": -0.75,
+                "max": -0.015625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        }
+      }
+    },
+    "en_heldout": {
+      "intended": 4,
+      "adjudicated": 0,
+      "statuses": {},
+      "native_strict_pairs": {},
+      "native_digit_only_or_period_pairs": {},
+      "endpoint_change": {
+        "n": 0
+      }
+    },
+    "sw_development": {
+      "intended": 4,
+      "adjudicated": 0,
+      "statuses": {},
+      "native_strict_pairs": {},
+      "native_digit_only_or_period_pairs": {},
+      "endpoint_change": {
+        "n": 0
+      }
+    },
+    "sw_heldout": {
+      "intended": 4,
+      "adjudicated": 0,
+      "statuses": {},
+      "native_strict_pairs": {},
+      "native_digit_only_or_period_pairs": {},
+      "endpoint_change": {
+        "n": 0
+      }
+    }
+  },
+  "Qwen3-1.7B-native.m8.cuda.fp16.eps0.015625": {
+    "en_development": {
+      "intended": 4,
+      "adjudicated": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "native_strict_pairs": {
+        "00": 4
+      },
+      "native_digit_only_or_period_pairs": {
+        "00": 2,
+        "11": 2
+      },
+      "endpoint_change": {
+        "n": 4,
+        "mean": -6.2265625,
+        "median": -5.21875,
+        "min": -10.40625,
+        "max": -4.0625
+      },
+      "controls": {
+        "passed": 20,
+        "total": 20
+      },
+      "cuts": {
+        "0": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 5.110072919440427,
+            "median": 5.875407512925449,
+            "min": 1.048759832578071,
+            "max": 7.640716819332738
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.1796875,
+                "median": 2.1875,
+                "min": 1.703125,
+                "max": 2.640625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.5859375,
+                "median": 3.59375,
+                "min": 2.34375,
+                "max": 4.8125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.40625,
+                "median": -1.390625,
+                "min": -2.625,
+                "max": -0.21875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.30078125,
+                "median": 2.3203125,
+                "min": 1.703125,
+                "max": 2.859375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.12109375,
+                "median": -0.109375,
+                "min": -0.265625,
+                "max": 0.0
+              },
+              "signed_wins": 2,
+              "signed_ties": 2
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.7578125,
+                "median": 2.6484375,
+                "min": 0.640625,
+                "max": 9.09375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.578125,
+                "median": -0.5078125,
+                "min": -6.796875,
+                "max": 1.5
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.03515625,
+                "median": 5.4453125,
+                "min": 4.140625,
+                "max": 9.109375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.85546875,
+                "median": -3.0859375,
+                "min": -6.8125,
+                "max": -2.4375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.2265625,
+                "median": 5.21875,
+                "min": 4.0625,
+                "max": 10.40625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -4.046875,
+                "median": -3.328125,
+                "min": -8.109375,
+                "max": -1.421875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "9": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 5.3046141904892465,
+            "median": 5.537718166855484,
+            "min": 1.0930644627460424,
+            "max": 9.049955965499976
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.02734375,
+                "median": 2.2421875,
+                "min": 0.109375,
+                "max": 3.515625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 4.125,
+                "median": 3.765625,
+                "min": 2.703125,
+                "max": 6.265625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.09765625,
+                "median": -2.0703125,
+                "min": -4.8125,
+                "max": 0.5625
+              },
+              "signed_wins": 3,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.93359375,
+                "median": 5.859375,
+                "min": 5.078125,
+                "max": 10.9375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -4.90625,
+                "median": -3.9375,
+                "min": -9.484375,
+                "max": -2.265625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.50390625,
+                "median": 4.078125,
+                "min": 2.84375,
+                "max": 11.015625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.4765625,
+                "median": -2.265625,
+                "min": -9.5625,
+                "max": 0.1875
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.6875,
+                "median": 4.8125,
+                "min": 3.5625,
+                "max": 9.5625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.66015625,
+                "median": -3.0,
+                "min": -8.109375,
+                "max": -0.53125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.9140625,
+                "median": 4.84375,
+                "min": 3.8125,
+                "max": 10.15625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.88671875,
+                "median": -3.03125,
+                "min": -8.703125,
+                "max": -0.78125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "14": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 4.904277556939178,
+            "median": 5.923593743475067,
+            "min": 0.391875051349416,
+            "max": 7.378047689457162
+          },
+          "closure_within_tolerance": 1,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.38671875,
+                "median": 2.515625,
+                "min": 0.15625,
+                "max": 4.359375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.1171875,
+                "median": 1.484375,
+                "min": 0.453125,
+                "max": 5.046875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.26953125,
+                "median": 0.125,
+                "min": -0.6875,
+                "max": 1.515625
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.62109375,
+                "median": 4.8046875,
+                "min": 3.953125,
+                "max": 8.921875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.234375,
+                "median": -3.046875,
+                "min": -4.5625,
+                "max": -2.28125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.125,
+                "median": 3.2890625,
+                "min": 1.265625,
+                "max": 4.65625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.73828125,
+                "median": -0.7734375,
+                "min": -1.109375,
+                "max": -0.296875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.01953125,
+                "median": 4.4609375,
+                "min": 4.125,
+                "max": 7.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.6328125,
+                "median": -2.5546875,
+                "min": -4.0625,
+                "max": -1.359375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.484375,
+                "median": 3.171875,
+                "min": 1.21875,
+                "max": 6.375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.09765625,
+                "median": -0.96875,
+                "min": -2.015625,
+                "max": -0.4375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "18": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 5.678520738684483,
+            "median": 7.1582233795297725,
+            "min": 0.057422705640419736,
+            "max": 8.340213490037968
+          },
+          "closure_within_tolerance": 1,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.34765625,
+                "median": 0.3515625,
+                "min": 0.078125,
+                "max": 0.609375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.31640625,
+                "median": 0.2265625,
+                "min": 0.078125,
+                "max": 0.734375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.03125,
+                "median": 0.046875,
+                "min": -0.125,
+                "max": 0.15625
+              },
+              "signed_wins": 1,
+              "signed_ties": 1
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.2109375,
+                "median": 5.3046875,
+                "min": 4.3125,
+                "max": 9.921875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.86328125,
+                "median": -5.1015625,
+                "min": -9.3125,
+                "max": -3.9375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.61328125,
+                "median": 0.4296875,
+                "min": 0.21875,
+                "max": 1.375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.265625,
+                "median": -0.203125,
+                "min": -0.765625,
+                "max": 0.109375
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.2265625,
+                "median": 5.2109375,
+                "min": 4.078125,
+                "max": 10.40625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.87890625,
+                "median": -5.0078125,
+                "min": -9.796875,
+                "max": -3.703125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 1.875,
+                "median": 1.484375,
+                "min": 0.25,
+                "max": 4.28125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.52734375,
+                "median": -1.2578125,
+                "min": -3.671875,
+                "max": 0.078125
+              },
+              "signed_wins": 3,
+              "signed_ties": 0
+            }
+          }
+        },
+        "27": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 5.667384048832901,
+            "median": 7.239126691552883,
+            "min": 0.3554007494894904,
+            "max": 7.835882062736346
+          },
+          "closure_within_tolerance": 1,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.0078125,
+                "median": 0.0078125,
+                "min": 0.0,
+                "max": 0.015625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.015625,
+                "median": 0.015625,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.0078125,
+                "median": -0.0078125,
+                "min": -0.03125,
+                "max": 0.015625
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.21875,
+                "median": 5.21875,
+                "min": 4.0625,
+                "max": 10.375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -6.2109375,
+                "median": -5.203125,
+                "min": -10.375,
+                "max": -4.0625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.015625,
+                "median": 0.015625,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.0078125,
+                "median": -0.0078125,
+                "min": -0.03125,
+                "max": 0.015625
+              },
+              "signed_wins": 2,
+              "signed_ties": 1
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.22265625,
+                "median": 5.21875,
+                "min": 4.0625,
+                "max": 10.390625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -6.21484375,
+                "median": -5.203125,
+                "min": -10.390625,
+                "max": -4.0625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.3125,
+                "median": 0.2109375,
+                "min": 0.046875,
+                "max": 0.78125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.3046875,
+                "median": -0.1953125,
+                "min": -0.78125,
+                "max": -0.046875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        }
+      }
+    },
+    "en_heldout": {
+      "intended": 4,
+      "adjudicated": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "native_strict_pairs": {
+        "00": 4
+      },
+      "native_digit_only_or_period_pairs": {
+        "01": 1,
+        "11": 2,
+        "00": 1
+      },
+      "endpoint_change": {
+        "n": 4,
+        "mean": -2.96875,
+        "median": -2.578125,
+        "min": -6.0625,
+        "max": -0.65625
+      },
+      "controls": {
+        "passed": 20,
+        "total": 20
+      },
+      "cuts": {
+        "0": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 7.212383284782845,
+            "median": 8.84849019941612,
+            "min": 1.2698632768006064,
+            "max": 9.882689463498536
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.51953125,
+                "median": 3.21875,
+                "min": 0.671875,
+                "max": 6.96875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.251953125,
+                "median": 2.46875,
+                "min": 1.03125,
+                "max": 15.0390625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.732421875,
+                "median": -0.5625,
+                "min": -8.0703125,
+                "max": 2.265625
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 4.685546875,
+                "median": 1.515625,
+                "min": 0.671875,
+                "max": 15.0390625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.166015625,
+                "median": -0.3671875,
+                "min": -8.0703125,
+                "max": 4.140625
+              },
+              "signed_wins": 2,
+              "signed_ties": 1
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.169921875,
+                "median": 1.25,
+                "min": 0.5,
+                "max": 9.6796875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.349609375,
+                "median": 0.4765625,
+                "min": -2.7109375,
+                "max": 3.15625
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 6.859375,
+                "median": 5.9375,
+                "min": 4.0625,
+                "max": 11.5
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.33984375,
+                "median": -3.8359375,
+                "min": -4.53125,
+                "max": -1.15625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.96875,
+                "median": 2.578125,
+                "min": 0.65625,
+                "max": 6.0625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.55078125,
+                "median": 0.6953125,
+                "min": -3.578125,
+                "max": 4.390625
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            }
+          }
+        },
+        "9": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 6.010340153534344,
+            "median": 7.349987420559046,
+            "min": 1.2005538487865124,
+            "max": 8.14083192423277
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 1.6328125,
+                "median": 1.3515625,
+                "min": 0.84375,
+                "max": 2.984375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.75390625,
+                "median": 4.1171875,
+                "min": 1.109375,
+                "max": 5.671875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.12109375,
+                "median": -2.4609375,
+                "min": -3.53125,
+                "max": -0.03125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 4.4609375,
+                "median": 4.640625,
+                "min": 2.4375,
+                "max": 6.125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.828125,
+                "median": -3.046875,
+                "min": -4.796875,
+                "max": -0.421875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.53125,
+                "median": 1.84375,
+                "min": 0.234375,
+                "max": 10.203125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.8984375,
+                "median": -0.8828125,
+                "min": -8.578125,
+                "max": 2.75
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.234375,
+                "median": 2.15625,
+                "min": 0.125,
+                "max": 4.5
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.6015625,
+                "median": -1.1953125,
+                "min": -2.875,
+                "max": 2.859375
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.92578125,
+                "median": 3.8671875,
+                "min": 0.390625,
+                "max": 7.578125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.29296875,
+                "median": -1.8359375,
+                "min": -5.953125,
+                "max": 0.453125
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            }
+          }
+        },
+        "14": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 4.76315579109405,
+            "median": 5.146653253853401,
+            "min": 1.137303165773119,
+            "max": 7.622013490896279
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 1.921875,
+                "median": 1.0703125,
+                "min": 0.375,
+                "max": 5.171875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 1.53515625,
+                "median": 1.046875,
+                "min": 0.078125,
+                "max": 3.96875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.38671875,
+                "median": 0.5703125,
+                "min": -1.15625,
+                "max": 1.5625
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.125,
+                "median": 3.578125,
+                "min": 0.859375,
+                "max": 4.484375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.203125,
+                "median": -0.8515625,
+                "min": -3.984375,
+                "max": 0.875
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.05078125,
+                "median": 1.546875,
+                "min": 0.625,
+                "max": 8.484375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.12890625,
+                "median": -0.7109375,
+                "min": -3.3125,
+                "max": 0.21875
+              },
+              "signed_wins": 3,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.28515625,
+                "median": 4.3984375,
+                "min": 2.46875,
+                "max": 9.875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.36328125,
+                "median": -3.9609375,
+                "min": -4.703125,
+                "max": -0.828125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.60546875,
+                "median": 1.0234375,
+                "min": 0.296875,
+                "max": 8.078125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.68359375,
+                "median": -0.015625,
+                "min": -2.90625,
+                "max": 0.203125
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            }
+          }
+        },
+        "18": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 4.650018377383049,
+            "median": 5.775285555583196,
+            "min": 0.39262558208065457,
+            "max": 6.656876816285148
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.37109375,
+                "median": 0.3515625,
+                "min": 0.328125,
+                "max": 0.453125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.21875,
+                "median": 0.203125,
+                "min": 0.109375,
+                "max": 0.359375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.15234375,
+                "median": 0.1953125,
+                "min": 0.0,
+                "max": 0.21875
+              },
+              "signed_wins": 0,
+              "signed_ties": 1
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.93359375,
+                "median": 2.515625,
+                "min": 0.59375,
+                "max": 6.109375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.5625,
+                "median": -2.125,
+                "min": -5.75,
+                "max": -0.25
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.53515625,
+                "median": 0.5234375,
+                "min": 0.390625,
+                "max": 0.703125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.1640625,
+                "median": -0.1875,
+                "min": -0.34375,
+                "max": 0.0625
+              },
+              "signed_wins": 3,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.99609375,
+                "median": 2.5859375,
+                "min": 0.671875,
+                "max": 6.140625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.625,
+                "median": -2.1953125,
+                "min": -5.78125,
+                "max": -0.328125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.8828125,
+                "median": 0.6640625,
+                "min": 0.1875,
+                "max": 2.015625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.51171875,
+                "median": -0.265625,
+                "min": -1.65625,
+                "max": 0.140625
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            }
+          }
+        },
+        "27": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 5.074421061079192,
+            "median": 6.39073488422946,
+            "min": 0.5038262144735199,
+            "max": 7.012388261384331
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.015625,
+                "median": 0.015625,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.00390625,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.015625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.01171875,
+                "median": 0.0078125,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_wins": 0,
+              "signed_ties": 2
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.96875,
+                "median": 2.578125,
+                "min": 0.65625,
+                "max": 6.0625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.953125,
+                "median": -2.5546875,
+                "min": -6.046875,
+                "max": -0.65625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.015625,
+                "median": 0.015625,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": -0.015625,
+                "max": 0.015625
+              },
+              "signed_wins": 1,
+              "signed_ties": 2
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.96875,
+                "median": 2.578125,
+                "min": 0.65625,
+                "max": 6.0625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.953125,
+                "median": -2.5546875,
+                "min": -6.046875,
+                "max": -0.65625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.109375,
+                "median": 0.09375,
+                "min": 0.046875,
+                "max": 0.203125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.09375,
+                "median": -0.0859375,
+                "min": -0.1875,
+                "max": -0.015625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        }
+      }
+    },
+    "sw_development": {
+      "intended": 4,
+      "adjudicated": 4,
+      "statuses": {
+        "measured": 4
+      },
+      "native_strict_pairs": {
+        "00": 4
+      },
+      "native_digit_only_or_period_pairs": {
+        "00": 4
+      },
+      "endpoint_change": {
+        "n": 4,
+        "mean": -8.28515625,
+        "median": -8.3515625,
+        "min": -9.125,
+        "max": -7.3125
+      },
+      "controls": {
+        "passed": 20,
+        "total": 20
+      },
+      "cuts": {
+        "0": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.5657918707804583,
+            "median": 0.5361861062087883,
+            "min": 0.05537542595266132,
+            "max": 1.1354198447515955
+          },
+          "closure_within_tolerance": 2,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 3.78125,
+                "median": 3.38671875,
+                "min": 1.34375,
+                "max": 7.0078125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.826171875,
+                "median": 2.70703125,
+                "min": 1.7734375,
+                "max": 4.1171875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.955078125,
+                "median": 0.51953125,
+                "min": -2.453125,
+                "max": 5.234375
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 7.40234375,
+                "median": 7.2109375,
+                "min": 6.640625,
+                "max": 8.546875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -3.62109375,
+                "median": -4.359375,
+                "min": -5.296875,
+                "max": -0.46875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 1.5703125,
+                "median": 1.46875,
+                "min": 0.875,
+                "max": 2.46875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 2.2109375,
+                "median": 2.24609375,
+                "min": -0.1875,
+                "max": 4.5390625
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.525390625,
+                "median": 5.67578125,
+                "min": 4.2265625,
+                "max": 6.5234375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.744140625,
+                "median": -1.43359375,
+                "min": -4.859375,
+                "max": 0.75
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 8.28515625,
+                "median": 8.3515625,
+                "min": 7.3125,
+                "max": 9.125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -4.50390625,
+                "median": -4.9921875,
+                "min": -6.4453125,
+                "max": -1.5859375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "9": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.634240996038443,
+            "median": 0.6582887768031469,
+            "min": 0.13455580245317833,
+            "max": 1.0858306280942998
+          },
+          "closure_within_tolerance": 3,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.712890625,
+                "median": 2.75,
+                "min": 1.8984375,
+                "max": 3.453125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 4.453125,
+                "median": 4.4765625,
+                "min": 3.46875,
+                "max": 5.390625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.740234375,
+                "median": -1.9140625,
+                "min": -3.1171875,
+                "max": -0.015625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 8.296875,
+                "median": 8.2265625,
+                "min": 7.2578125,
+                "max": 9.4765625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.583984375,
+                "median": -5.2421875,
+                "min": -7.203125,
+                "max": -4.6484375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 5.470703125,
+                "median": 5.68359375,
+                "min": 4.53125,
+                "max": 5.984375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -2.7578125,
+                "median": -2.58203125,
+                "min": -3.4921875,
+                "max": -2.375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 7.962890625,
+                "median": 8.0390625,
+                "min": 7.109375,
+                "max": 8.6640625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.25,
+                "median": -4.96484375,
+                "min": -6.390625,
+                "max": -4.6796875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 8.201171875,
+                "median": 8.23046875,
+                "min": 7.3203125,
+                "max": 9.0234375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.48828125,
+                "median": -5.23828125,
+                "min": -6.75,
+                "max": -4.7265625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "14": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.9868594082584821,
+            "median": 0.9168708484896797,
+            "min": 0.36432245367382166,
+            "max": 1.7493734823807472
+          },
+          "closure_within_tolerance": 2,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.609375,
+                "median": 2.7578125,
+                "min": 1.6875,
+                "max": 3.234375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.46875,
+                "median": 2.3671875,
+                "min": 1.78125,
+                "max": 3.359375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.140625,
+                "median": 0.078125,
+                "min": -0.1796875,
+                "max": 0.5859375
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 8.1875,
+                "median": 8.1796875,
+                "min": 7.2578125,
+                "max": 9.1328125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.578125,
+                "median": -5.390625,
+                "min": -6.765625,
+                "max": -4.765625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 2.80859375,
+                "median": 2.7890625,
+                "min": 2.2421875,
+                "max": 3.4140625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.19921875,
+                "median": -0.1875,
+                "min": -1.4140625,
+                "max": 0.9921875
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 7.94140625,
+                "median": 8.08984375,
+                "min": 6.9609375,
+                "max": 8.625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.33203125,
+                "median": -5.16015625,
+                "min": -6.2578125,
+                "max": -4.75
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 7.650390625,
+                "median": 7.76171875,
+                "min": 6.9921875,
+                "max": 8.0859375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -5.041015625,
+                "median": -5.078125,
+                "min": -5.5859375,
+                "max": -4.421875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "18": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.8902279761302907,
+            "median": 0.7975252597304916,
+            "min": 0.05116793389333907,
+            "max": 1.9146934511668405
+          },
+          "closure_within_tolerance": 2,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.39453125,
+                "median": 0.39453125,
+                "min": 0.1796875,
+                "max": 0.609375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.380859375,
+                "median": 0.421875,
+                "min": 0.2109375,
+                "max": 0.46875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.013671875,
+                "median": -0.015625,
+                "min": -0.0625,
+                "max": 0.1484375
+              },
+              "signed_wins": 2,
+              "signed_ties": 1
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 8.21875,
+                "median": 8.2734375,
+                "min": 7.2578125,
+                "max": 9.0703125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -7.82421875,
+                "median": -8.0234375,
+                "min": -8.4609375,
+                "max": -6.7890625
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.49609375,
+                "median": 0.55859375,
+                "min": 0.3046875,
+                "max": 0.5625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.1015625,
+                "median": -0.109375,
+                "min": -0.234375,
+                "max": 0.046875
+              },
+              "signed_wins": 3,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 8.271484375,
+                "median": 8.33984375,
+                "min": 7.3125,
+                "max": 9.09375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -7.876953125,
+                "median": -8.08984375,
+                "min": -8.484375,
+                "max": -6.84375
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 1.62109375,
+                "median": 1.5859375,
+                "min": 1.2734375,
+                "max": 2.0390625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -1.2265625,
+                "median": -1.19140625,
+                "min": -1.71875,
+                "max": -0.8046875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            }
+          }
+        },
+        "27": {
+          "rows": 4,
+          "valid_controls": 4,
+          "closure_absolute": {
+            "n": 4,
+            "mean": 0.8511906680517995,
+            "median": 0.3625948340920786,
+            "min": 0.2602591497507092,
+            "max": 2.419313854272332
+          },
+          "closure_within_tolerance": 3,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.01953125,
+                "median": 0.0234375,
+                "min": 0.0,
+                "max": 0.03125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 4
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.01171875,
+                "median": 0.01171875,
+                "min": 0.0,
+                "max": 0.0234375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.0078125,
+                "median": 0.00390625,
+                "min": -0.0078125,
+                "max": 0.03125
+              },
+              "signed_wins": 1,
+              "signed_ties": 1
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 8.279296875,
+                "median": 8.3515625,
+                "min": 7.3046875,
+                "max": 9.109375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -8.259765625,
+                "median": -8.328125,
+                "min": -9.078125,
+                "max": -7.3046875
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.017578125,
+                "median": 0.01953125,
+                "min": 0.0078125,
+                "max": 0.0234375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": 0.001953125,
+                "median": 0.00390625,
+                "min": -0.0234375,
+                "max": 0.0234375
+              },
+              "signed_wins": 1,
+              "signed_ties": 1
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 8.28515625,
+                "median": 8.3515625,
+                "min": 7.3125,
+                "max": 9.125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -8.265625,
+                "median": -8.328125,
+                "min": -9.09375,
+                "max": -7.3125
+              },
+              "signed_wins": 4,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 4,
+                "mean": 0.052734375,
+                "median": 0.046875,
+                "min": 0.0234375,
+                "max": 0.09375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 4,
+                "mean": -0.033203125,
+                "median": -0.03125,
+                "min": -0.0703125,
+                "max": 0.0
+              },
+              "signed_wins": 3,
+              "signed_ties": 1
+            }
+          }
+        }
+      }
+    },
+    "sw_heldout": {
+      "intended": 4,
+      "adjudicated": 4,
+      "statuses": {
+        "unaligned_lengths": 4
+      },
+      "native_strict_pairs": {},
+      "native_digit_only_or_period_pairs": {},
+      "endpoint_change": {
+        "n": 0
+      }
+    }
+  },
+  "Tiny-Aya-Global-native.m8.cpu.fp32.eps0.002": {
+    "en_development": {
+      "intended": 4,
+      "adjudicated": 4,
+      "statuses": {
+        "measured": 2,
+        "unaligned_lengths": 2
+      },
+      "native_strict_pairs": {
+        "00": 2
+      },
+      "native_digit_only_or_period_pairs": {
+        "00": 1,
+        "11": 1
+      },
+      "endpoint_change": {
+        "n": 2,
+        "mean": 0.399350643157959,
+        "median": 0.399350643157959,
+        "min": 0.2889747619628906,
+        "max": 0.5097265243530273
+      },
+      "controls": {
+        "passed": 10,
+        "total": 10
+      },
+      "cuts": {
+        "0": {
+          "rows": 2,
+          "valid_controls": 2,
+          "closure_absolute": {
+            "n": 2,
+            "mean": 1.763764014886426,
+            "median": 1.763764014886426,
+            "min": 1.5395706663042845,
+            "max": 1.9879573634685674
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.2865102291107178,
+                "median": 0.2865102291107178,
+                "min": 0.27295780181884766,
+                "max": 0.3000626564025879
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 2
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.527390718460083,
+                "median": 0.527390718460083,
+                "min": 0.37958335876464844,
+                "max": 0.6751980781555176
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.24088048934936523,
+                "median": -0.24088048934936523,
+                "min": -0.3751354217529297,
+                "max": -0.10662555694580078
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.27913475036621094,
+                "median": 0.27913475036621094,
+                "min": 0.22276592254638672,
+                "max": 0.33550357818603516
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.007375478744506836,
+                "median": 0.007375478744506836,
+                "min": -0.035440921783447266,
+                "max": 0.05019187927246094
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.2865102291107178,
+                "median": 0.2865102291107178,
+                "min": 0.27295780181884766,
+                "max": 0.3000626564025879
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 2
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.4793117046356201,
+                "median": 0.4793117046356201,
+                "min": 0.4674873352050781,
+                "max": 0.4911360740661621
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.19280147552490234,
+                "median": -0.19280147552490234,
+                "min": -0.19452953338623047,
+                "max": -0.19107341766357422
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.399350643157959,
+                "median": 0.399350643157959,
+                "min": 0.2889747619628906,
+                "max": 0.5097265243530273
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.11284041404724121,
+                "median": -0.11284041404724121,
+                "min": -0.20966386795043945,
+                "max": -0.01601696014404297
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            }
+          }
+        },
+        "12": {
+          "rows": 2,
+          "valid_controls": 2,
+          "closure_absolute": {
+            "n": 2,
+            "mean": 1.7641138093460673,
+            "median": 1.7641138093460673,
+            "min": 1.54007838746015,
+            "max": 1.9881492312319846
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.38423919677734375,
+                "median": 0.38423919677734375,
+                "min": 0.2511920928955078,
+                "max": 0.5172863006591797
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 2
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.3582141399383545,
+                "median": 0.3582141399383545,
+                "min": 0.1649613380432129,
+                "max": 0.5514669418334961
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.026025056838989258,
+                "median": 0.026025056838989258,
+                "min": -0.034180641174316406,
+                "max": 0.08623075485229492
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.9137499332427979,
+                "median": 0.9137499332427979,
+                "min": 0.9049263000488281,
+                "max": 0.9225735664367676
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.5295107364654541,
+                "median": -0.5295107364654541,
+                "min": -0.6713814735412598,
+                "max": -0.38763999938964844
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.8938119411468506,
+                "median": 0.8938119411468506,
+                "min": 0.7782573699951172,
+                "max": 1.009366512298584
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.5095727443695068,
+                "median": -0.5095727443695068,
+                "min": -0.7581744194030762,
+                "max": -0.2609710693359375
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.459885835647583,
+                "median": 0.459885835647583,
+                "min": 0.39875316619873047,
+                "max": 0.5210185050964355
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.07564663887023926,
+                "median": -0.07564663887023926,
+                "min": -0.26982641220092773,
+                "max": 0.11853313446044922
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.3580501079559326,
+                "median": 0.3580501079559326,
+                "min": 0.23035144805908203,
+                "max": 0.4857487678527832
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.026189088821411133,
+                "median": 0.026189088821411133,
+                "min": -0.2345566749572754,
+                "max": 0.28693485260009766
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            }
+          }
+        },
+        "18": {
+          "rows": 2,
+          "valid_controls": 2,
+          "closure_absolute": {
+            "n": 2,
+            "mean": 1.7633764893873236,
+            "median": 1.7633764893873236,
+            "min": 1.5394660276230996,
+            "max": 1.9872869511515474
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.13422179222106934,
+                "median": 0.13422179222106934,
+                "min": 0.07488346099853516,
+                "max": 0.19356012344360352
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 2
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.1355884075164795,
+                "median": 0.1355884075164795,
+                "min": 0.12140083312988281,
+                "max": 0.14977598190307617
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.0013666152954101562,
+                "median": -0.0013666152954101562,
+                "min": -0.046517372131347656,
+                "max": 0.043784141540527344
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.27489447593688965,
+                "median": 0.27489447593688965,
+                "min": 0.18335247039794922,
+                "max": 0.3664364814758301
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.1406726837158203,
+                "median": -0.1406726837158203,
+                "min": -0.17287635803222656,
+                "max": -0.10846900939941406
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.5833401679992676,
+                "median": 0.5833401679992676,
+                "min": 0.4220314025878906,
+                "max": 0.7446489334106445
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.44911837577819824,
+                "median": -0.44911837577819824,
+                "min": -0.551088809967041,
+                "max": -0.34714794158935547
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.5831172466278076,
+                "median": 0.5831172466278076,
+                "min": 0.4114570617675781,
+                "max": 0.7547774314880371
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.4488954544067383,
+                "median": -0.4488954544067383,
+                "min": -0.5612173080444336,
+                "max": -0.33657360076904297
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.1707172393798828,
+                "median": 0.1707172393798828,
+                "min": 0.15207862854003906,
+                "max": 0.18935585021972656
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.03649544715881348,
+                "median": -0.03649544715881348,
+                "min": -0.0771951675415039,
+                "max": 0.004204273223876953
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            }
+          }
+        },
+        "24": {
+          "rows": 2,
+          "valid_controls": 2,
+          "closure_absolute": {
+            "n": 2,
+            "mean": 1.763411925059184,
+            "median": 1.763411925059184,
+            "min": 1.5399718670487865,
+            "max": 1.9868519830695812
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.07360458374023438,
+                "median": 0.07360458374023438,
+                "min": 0.05217266082763672,
+                "max": 0.09503650665283203
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 2
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.046288251876831055,
+                "median": 0.046288251876831055,
+                "min": 0.015778541564941406,
+                "max": 0.0767979621887207
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.02731633186340332,
+                "median": 0.02731633186340332,
+                "min": 0.018238544464111328,
+                "max": 0.03639411926269531
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.45154738426208496,
+                "median": 0.45154738426208496,
+                "min": 0.3192777633666992,
+                "max": 0.5838170051574707
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.3779428005218506,
+                "median": -0.3779428005218506,
+                "min": -0.48878049850463867,
+                "max": -0.2671051025390625
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.07360458374023438,
+                "median": 0.07360458374023438,
+                "min": 0.05217266082763672,
+                "max": 0.09503650665283203
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 2
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.38782525062561035,
+                "median": 0.38782525062561035,
+                "min": 0.27343177795410156,
+                "max": 0.5022187232971191
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.314220666885376,
+                "median": -0.314220666885376,
+                "min": -0.4071822166442871,
+                "max": -0.22125911712646484
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.14670181274414062,
+                "median": 0.14670181274414062,
+                "min": 0.1246175765991211,
+                "max": 0.16878604888916016
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.07309722900390625,
+                "median": -0.07309722900390625,
+                "min": -0.07374954223632812,
+                "max": -0.07244491577148438
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            }
+          }
+        },
+        "35": {
+          "rows": 2,
+          "valid_controls": 2,
+          "closure_absolute": {
+            "n": 2,
+            "mean": 1.7635034130191642,
+            "median": 1.7635034130191642,
+            "min": 1.5398475061692478,
+            "max": 1.9871593198690807
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.0008082389831542969,
+                "median": 0.0008082389831542969,
+                "min": 0.00078582763671875,
+                "max": 0.0008306503295898438
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 2
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.0005948543548583984,
+                "median": 0.0005948543548583984,
+                "min": 0.0004830360412597656,
+                "max": 0.0007066726684570312
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.00021338462829589844,
+                "median": 0.00021338462829589844,
+                "min": 7.915496826171875e-05,
+                "max": 0.0003476142883300781
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.39893674850463867,
+                "median": 0.39893674850463867,
+                "min": 0.2884054183959961,
+                "max": 0.5094680786132812
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.3981285095214844,
+                "median": -0.3981285095214844,
+                "min": -0.5086374282836914,
+                "max": -0.28761959075927734
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.0005083084106445312,
+                "median": 0.0005083084106445312,
+                "min": 2.765655517578125e-05,
+                "max": 0.0009889602661132812
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": 0.0002999305725097656,
+                "median": 0.0002999305725097656,
+                "min": -0.00020313262939453125,
+                "max": 0.0008029937744140625
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.39957761764526367,
+                "median": 0.39957761764526367,
+                "min": 0.2888145446777344,
+                "max": 0.510340690612793
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.3987693786621094,
+                "median": -0.3987693786621094,
+                "min": -0.5095100402832031,
+                "max": -0.2880287170410156
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 2,
+                "mean": 0.0015110969543457031,
+                "median": 0.0015110969543457031,
+                "min": 0.0014791488647460938,
+                "max": 0.0015430450439453125
+              },
+              "signed_minus_comparator_mae": {
+                "n": 2,
+                "mean": -0.0007028579711914062,
+                "median": -0.0007028579711914062,
+                "min": -0.0007123947143554688,
+                "max": -0.0006933212280273438
+              },
+              "signed_wins": 2,
+              "signed_ties": 0
+            }
+          }
+        }
+      }
+    },
+    "en_heldout": {
+      "intended": 4,
+      "adjudicated": 1,
+      "statuses": {
+        "measured": 1
+      },
+      "native_strict_pairs": {
+        "00": 1
+      },
+      "native_digit_only_or_period_pairs": {
+        "11": 1
+      },
+      "endpoint_change": {
+        "n": 1,
+        "mean": 0.28626441955566406,
+        "median": 0.28626441955566406,
+        "min": 0.28626441955566406,
+        "max": 0.28626441955566406
+      },
+      "controls": {
+        "passed": 5,
+        "total": 5
+      },
+      "cuts": {
+        "0": {
+          "rows": 1,
+          "valid_controls": 1,
+          "closure_absolute": {
+            "n": 1,
+            "mean": 1.18153035742646,
+            "median": 1.18153035742646,
+            "min": 1.18153035742646,
+            "max": 1.18153035742646
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.5805244445800781,
+                "median": 0.5805244445800781,
+                "min": 0.5805244445800781,
+                "max": 0.5805244445800781
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 1
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.1512317657470703,
+                "median": 0.1512317657470703,
+                "min": 0.1512317657470703,
+                "max": 0.1512317657470703
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.4292926788330078,
+                "median": 0.4292926788330078,
+                "min": 0.4292926788330078,
+                "max": 0.4292926788330078
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.4928932189941406,
+                "median": 0.4928932189941406,
+                "min": 0.4928932189941406,
+                "max": 0.4928932189941406
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.0876312255859375,
+                "median": 0.0876312255859375,
+                "min": 0.0876312255859375,
+                "max": 0.0876312255859375
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.1512317657470703,
+                "median": 0.1512317657470703,
+                "min": 0.1512317657470703,
+                "max": 0.1512317657470703
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.4292926788330078,
+                "median": 0.4292926788330078,
+                "min": 0.4292926788330078,
+                "max": 0.4292926788330078
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.23905277252197266,
+                "median": 0.23905277252197266,
+                "min": 0.23905277252197266,
+                "max": 0.23905277252197266
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.34147167205810547,
+                "median": 0.34147167205810547,
+                "min": 0.34147167205810547,
+                "max": 0.34147167205810547
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.28626441955566406,
+                "median": 0.28626441955566406,
+                "min": 0.28626441955566406,
+                "max": 0.28626441955566406
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.29426002502441406,
+                "median": 0.29426002502441406,
+                "min": 0.29426002502441406,
+                "max": 0.29426002502441406
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            }
+          }
+        },
+        "12": {
+          "rows": 1,
+          "valid_controls": 1,
+          "closure_absolute": {
+            "n": 1,
+            "mean": 1.1507454215262838,
+            "median": 1.1507454215262838,
+            "min": 1.1507454215262838,
+            "max": 1.1507454215262838
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.0633401870727539,
+                "median": 0.0633401870727539,
+                "min": 0.0633401870727539,
+                "max": 0.0633401870727539
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 1
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.46794891357421875,
+                "median": 0.46794891357421875,
+                "min": 0.46794891357421875,
+                "max": 0.46794891357421875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.40460872650146484,
+                "median": -0.40460872650146484,
+                "min": -0.40460872650146484,
+                "max": -0.40460872650146484
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.571070671081543,
+                "median": 0.571070671081543,
+                "min": 0.571070671081543,
+                "max": 0.571070671081543
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.5077304840087891,
+                "median": -0.5077304840087891,
+                "min": -0.5077304840087891,
+                "max": -0.5077304840087891
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.7391138076782227,
+                "median": 0.7391138076782227,
+                "min": 0.7391138076782227,
+                "max": 0.7391138076782227
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.6757736206054688,
+                "median": -0.6757736206054688,
+                "min": -0.6757736206054688,
+                "max": -0.6757736206054688
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.3928718566894531,
+                "median": 0.3928718566894531,
+                "min": 0.3928718566894531,
+                "max": 0.3928718566894531
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.3295316696166992,
+                "median": -0.3295316696166992,
+                "min": -0.3295316696166992,
+                "max": -0.3295316696166992
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.2710580825805664,
+                "median": 0.2710580825805664,
+                "min": 0.2710580825805664,
+                "max": 0.2710580825805664
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.2077178955078125,
+                "median": -0.2077178955078125,
+                "min": -0.2077178955078125,
+                "max": -0.2077178955078125
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            }
+          }
+        },
+        "18": {
+          "rows": 1,
+          "valid_controls": 1,
+          "closure_absolute": {
+            "n": 1,
+            "mean": 1.0622873712239305,
+            "median": 1.0622873712239305,
+            "min": 1.0622873712239305,
+            "max": 1.0622873712239305
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.02280712127685547,
+                "median": 0.02280712127685547,
+                "min": 0.02280712127685547,
+                "max": 0.02280712127685547
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 1
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.12547016143798828,
+                "median": 0.12547016143798828,
+                "min": 0.12547016143798828,
+                "max": 0.12547016143798828
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.10266304016113281,
+                "median": -0.10266304016113281,
+                "min": -0.10266304016113281,
+                "max": -0.10266304016113281
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.22017383575439453,
+                "median": 0.22017383575439453,
+                "min": 0.22017383575439453,
+                "max": 0.22017383575439453
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.19736671447753906,
+                "median": -0.19736671447753906,
+                "min": -0.19736671447753906,
+                "max": -0.19736671447753906
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.035961151123046875,
+                "median": 0.035961151123046875,
+                "min": 0.035961151123046875,
+                "max": 0.035961151123046875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.013154029846191406,
+                "median": -0.013154029846191406,
+                "min": -0.013154029846191406,
+                "max": -0.013154029846191406
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.4707651138305664,
+                "median": 0.4707651138305664,
+                "min": 0.4707651138305664,
+                "max": 0.4707651138305664
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.44795799255371094,
+                "median": -0.44795799255371094,
+                "min": -0.44795799255371094,
+                "max": -0.44795799255371094
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.15917491912841797,
+                "median": 0.15917491912841797,
+                "min": 0.15917491912841797,
+                "max": 0.15917491912841797
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.1363677978515625,
+                "median": -0.1363677978515625,
+                "min": -0.1363677978515625,
+                "max": -0.1363677978515625
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            }
+          }
+        },
+        "24": {
+          "rows": 1,
+          "valid_controls": 1,
+          "closure_absolute": {
+            "n": 1,
+            "mean": 1.0913540076869994,
+            "median": 1.0913540076869994,
+            "min": 1.0913540076869994,
+            "max": 1.0913540076869994
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.007978439331054688,
+                "median": 0.007978439331054688,
+                "min": 0.007978439331054688,
+                "max": 0.007978439331054688
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 1
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.007546424865722656,
+                "median": 0.007546424865722656,
+                "min": 0.007546424865722656,
+                "max": 0.007546424865722656
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.00043201446533203125,
+                "median": 0.00043201446533203125,
+                "min": 0.00043201446533203125,
+                "max": 0.00043201446533203125
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.2942228317260742,
+                "median": 0.2942228317260742,
+                "min": 0.2942228317260742,
+                "max": 0.2942228317260742
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.28624439239501953,
+                "median": -0.28624439239501953,
+                "min": -0.28624439239501953,
+                "max": -0.28624439239501953
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.007546424865722656,
+                "median": 0.007546424865722656,
+                "min": 0.007546424865722656,
+                "max": 0.007546424865722656
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.00043201446533203125,
+                "median": 0.00043201446533203125,
+                "min": 0.00043201446533203125,
+                "max": 0.00043201446533203125
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.2743387222290039,
+                "median": 0.2743387222290039,
+                "min": 0.2743387222290039,
+                "max": 0.2743387222290039
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.2663602828979492,
+                "median": -0.2663602828979492,
+                "min": -0.2663602828979492,
+                "max": -0.2663602828979492
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.09099197387695312,
+                "median": 0.09099197387695312,
+                "min": 0.09099197387695312,
+                "max": 0.09099197387695312
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.08301353454589844,
+                "median": -0.08301353454589844,
+                "min": -0.08301353454589844,
+                "max": -0.08301353454589844
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            }
+          }
+        },
+        "35": {
+          "rows": 1,
+          "valid_controls": 1,
+          "closure_absolute": {
+            "n": 1,
+            "mean": 1.0935904528393778,
+            "median": 1.0935904528393778,
+            "min": 1.0935904528393778,
+            "max": 1.0935904528393778
+          },
+          "closure_within_tolerance": 0,
+          "methods": {
+            "signed": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.0010433197021484375,
+                "median": 0.0010433197021484375,
+                "min": 0.0010433197021484375,
+                "max": 0.0010433197021484375
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.0,
+                "median": 0.0,
+                "min": 0.0,
+                "max": 0.0
+              },
+              "signed_wins": 0,
+              "signed_ties": 1
+            },
+            "linear": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.00028324127197265625,
+                "median": 0.00028324127197265625,
+                "min": 0.00028324127197265625,
+                "max": 0.00028324127197265625
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": 0.0007600784301757812,
+                "median": 0.0007600784301757812,
+                "min": 0.0007600784301757812,
+                "max": 0.0007600784301757812
+              },
+              "signed_wins": 0,
+              "signed_ties": 0
+            },
+            "norm": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.28633785247802734,
+                "median": 0.28633785247802734,
+                "min": 0.28633785247802734,
+                "max": 0.28633785247802734
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.2852945327758789,
+                "median": -0.2852945327758789,
+                "min": -0.2852945327758789,
+                "max": -0.2852945327758789
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "rollout": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.0013561248779296875,
+                "median": 0.0013561248779296875,
+                "min": 0.0013561248779296875,
+                "max": 0.0013561248779296875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.00031280517578125,
+                "median": -0.00031280517578125,
+                "min": -0.00031280517578125,
+                "max": -0.00031280517578125
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "random": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.2850799560546875,
+                "median": 0.2850799560546875,
+                "min": 0.2850799560546875,
+                "max": 0.2850799560546875
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.28403663635253906,
+                "median": -0.28403663635253906,
+                "min": -0.28403663635253906,
+                "max": -0.28403663635253906
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            },
+            "query_only": {
+              "raw_replay_mae": {
+                "n": 1,
+                "mean": 0.0023050308227539062,
+                "median": 0.0023050308227539062,
+                "min": 0.0023050308227539062,
+                "max": 0.0023050308227539062
+              },
+              "signed_minus_comparator_mae": {
+                "n": 1,
+                "mean": -0.0012617111206054688,
+                "median": -0.0012617111206054688,
+                "min": -0.0012617111206054688,
+                "max": -0.0012617111206054688
+              },
+              "signed_wins": 1,
+              "signed_ties": 0
+            }
+          }
+        }
+      }
+    },
+    "sw_development": {
+      "intended": 4,
+      "adjudicated": 0,
+      "statuses": {},
+      "native_strict_pairs": {},
+      "native_digit_only_or_period_pairs": {},
+      "endpoint_change": {
+        "n": 0
+      }
+    },
+    "sw_heldout": {
+      "intended": 4,
+      "adjudicated": 0,
+      "statuses": {},
+      "native_strict_pairs": {},
+      "native_digit_only_or_period_pairs": {},
+      "endpoint_change": {
+        "n": 0
+      }
+    }
+  }
+}

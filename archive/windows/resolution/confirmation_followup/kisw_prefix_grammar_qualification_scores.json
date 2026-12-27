@@ -1,0 +1,56 @@
+{
+  "digit_grammar": {
+    "en": {
+      "all": [
+        20,
+        20
+      ],
+      "source0": [
+        4,
+        4
+      ],
+      "source1": [
+        4,
+        4
+      ],
+      "ledger": [
+        4,
+        4
+      ],
+      "separate": [
+        4,
+        4
+      ],
+      "unknown": [
+        4,
+        4
+      ]
+    },
+    "sw": {
+      "all": [
+        19,
+        20
+      ],
+      "source0": [
+        4,
+        4
+      ],
+      "source1": [
+        4,
+        4
+      ],
+      "ledger": [
+        4,
+        4
+      ],
+      "separate": [
+        3,
+        4
+      ],
+      "unknown": [
+        4,
+        4
+      ]
+    }
+  }
+}

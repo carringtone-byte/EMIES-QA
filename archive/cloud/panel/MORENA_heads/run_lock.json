@@ -1,0 +1,13 @@
+{
+  "seed_deck_sha256": "7ba001c3da62590f467995a6032ed1fa301235d80ef2ea2816e445ddd15a4870",
+  "tuning": "none; existing frozen splits; 140 steps 48/case class-balanced per-step draws; rank-four tanh bottleneck; fixed Adam plus L2 recipe",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "training_target": "five role indices; external head above frozen final-token normalized states; not LM training, not Kiswahili data",
+  "controls": "same seeds with labels shuffled on train only; retain task type baseline"
+}

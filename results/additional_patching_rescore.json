@@ -1,0 +1,85 @@
+{
+  "quantized_4B": {
+    "Qwen3-4B": {
+      "measured": 4,
+      "excluded": 4,
+      "endpoint_correct": 2,
+      "full_correct": 2,
+      "methods": {
+        "cue_all": {
+          "correct": 2,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 5.86649656296125
+        },
+        "cue_first3": {
+          "correct": 2,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 7.892149448407499
+        },
+        "final3": {
+          "correct": 3,
+          "changed": 2,
+          "mean_first_token_margin_abs_error": 7.98230385779425
+        },
+        "norm_top3": {
+          "correct": 2,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 5.6016011238187495
+        },
+        "preceding_span": {
+          "correct": 2,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 8.1946735382175
+        }
+      }
+    },
+    "AfriqueQwen3_5-4B-Instruct-v2": {
+      "measured": 4,
+      "excluded": 4,
+      "endpoint_correct": 8,
+      "full_correct": 8,
+      "methods": {
+        "cue_all": {
+          "correct": 8,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 1.38481283188
+        },
+        "cue_first3": {
+          "correct": 8,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 1.35402679443375
+        },
+        "final3": {
+          "correct": 8,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 1.01499724388125
+        },
+        "norm_top3": {
+          "correct": 8,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 1.4337983131425
+        },
+        "preceding_span": {
+          "correct": 8,
+          "changed": 0,
+          "mean_first_token_margin_abs_error": 1.3859167099
+        }
+      }
+    }
+  },
+  "tiny_aya_native": {
+    "adjudicated": 16,
+    "measured": 6,
+    "excluded": 10,
+    "heldout_en": 4,
+    "heldout_mae": {
+      "signed_patchspace": 0.016634217799171402,
+      "local_gradient": 0.01618553191726746,
+      "activation_norm": 0.213884326175241,
+      "random": 0.05898867757808013,
+      "local_gradient_compute_challenge": 0.012672139233435686
+    },
+    "correct_endpoint_pairs": 2,
+    "repair_pairs": 0
+  }
+}

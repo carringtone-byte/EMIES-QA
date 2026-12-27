@@ -1,0 +1,38 @@
+{
+  "0:0": {
+    "n": 8,
+    "exact": 0,
+    "unknown": 8,
+    "parseable": 8,
+    "stop": {
+      "eos": 8
+    }
+  },
+  "0:1": {
+    "n": 8,
+    "exact": 8,
+    "unknown": 0,
+    "parseable": 8,
+    "stop": {
+      "eos": 8
+    }
+  },
+  "1:0": {
+    "n": 8,
+    "exact": 6,
+    "unknown": 2,
+    "parseable": 8,
+    "stop": {
+      "eos": 8
+    }
+  },
+  "1:1": {
+    "n": 8,
+    "exact": 8,
+    "unknown": 0,
+    "parseable": 8,
+    "stop": {
+      "eos": 8
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "weight_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "deck_sha256": "851a8fb3b3322210eb43e042cbe0d04f8741375827f580d11063e9fa67bcc09a",
+  "flags": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18795",
+    "-c",
+    "1024",
+    "-t",
+    "3",
+    "--device",
+    "Vulkan1",
+    "-ngl",
+    "99",
+    "--parallel",
+    "1"
+  ],
+  "completion": {
+    "n_predict": 96,
+    "seed": 58120,
+    "temperature": 0,
+    "cache_prompt": false,
+    "stop": [
+      "<|im_end|>"
+    ]
+  },
+  "template": "native Qwen ChatML user/assistant, no think tags",
+  "status": "Additional within-Qwen checkpoint, development, not independently trained seed or a replacement for prespecified Gemma"
+}

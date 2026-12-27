@@ -1,0 +1,452 @@
+{"id": "1:111:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:100:1:2:official", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:100:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:100:1:0:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "3:001:0:1:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:000:0:1:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **haimwana** na mizani ya gatini (23 kg) au mizani ya njia panda (47 kg). Kwa hiito, idadi ya makasha", "stop": "limit", "tokens": 96}
+{"id": "1:001:0:0:separate", "raw": "**haidjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:112:0:1:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:** Kwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **haimwana** na mizani ya njia panda (47 kg) na mizani ya gatini (23 kg). Kwa hiito, idadi ya makasha **", "stop": "limit", "tokens": 96}
+{"id": "3:111:0:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:011:1:2:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:111:0:1:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:112:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:101:1:0:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha ni 16. Kuna pia taarifa nyingine iliyoandikwa kando. Kwa hiito, idadi ya makasha **hainishama** (hainishama = haijulikani).", "stop": "eos", "tokens": 89}
+{"id": "2:112:0:1:official", "raw": "**Jibu:** **hainulikani**  \n\n**Mfano:**  \n- Kwa sababu **hakuna itifaki inayotumika**, **thamani rasmi ya sasa ya halijoto ya kigunduzi** **hainulikani**.  \n- Kwa sababu **hakuna itifaki inayotumika**, **thamani rasmi ya sasa** **", "stop": "limit", "tokens": 96}
+{"id": "1:102:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:002:0:1:ledger", "raw": "**hainilikani**", "stop": "eos", "tokens": 8}
+{"id": "2:000:1:0:separate", "raw": "**Jibu:** **hainywa**  \n\n**Mlizini:**  \n- Kuna **8** wageni kwa **taarifa ya kituo**.  \n- Kuna **pia** taarifa nyingine kwa **kando**.  \n- **Idadi ya wageni** kwa **taarifa ya kituo** ni **8**.  \n- **Kwenye taarifa ya kituo", "stop": "limit", "tokens": 96}
+{"id": "1:100:0:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:control:source0", "raw": "Mizani ya gatini ilisoma **23 kg**, na mizani ya njia panda ilisoma **47 kg**. Kwa hiito, mizani ya gatini ilisoma **kiasi gani** (kwa muda ya kiasi gani, kwa muda ya kiasi gani, kwa muda ya kiasi gani).\n\n**Jibu:** **24 kg** (kwa", "stop": "limit", "tokens": 96}
+{"id": "2:000:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "0:110:0:1:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:** Kwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **haimwana** na mizani ya njia panda (47 kg) na mizani ya gatini (23 kg). Kwa hiito, idadi ya makasha **", "stop": "limit", "tokens": 96}
+{"id": "1:010:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:111:0:0:separate", "raw": "**haidjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:102:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:102:1:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:002:1:0:official", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "0:002:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:000:0:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:110:0:2:official", "raw": "**Jibu: haijulikani**\n\n**Mlizizi:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha nyuma** (35°).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha mbele** (26°).\n- **Kwenye daftari la urekebishaji**, **halijoto ya kigunduz", "stop": "limit", "tokens": 96}
+{"id": "1:001:1:2:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:0:0:ledger", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:101:1:1:separate", "raw": "**Jibu:** **hainulikani**\n\n**Mlizini:**  \nKwa kutumia maelezo ya matokeo, itafaki Lyra inayotumika, na kwa hiyo, kwa kutumia itafaki inayotumika, thamani rasmi ya sasa ya halijoto ya kigunduzi inahitiliza. Kwa hiyo, kwa kut", "stop": "limit", "tokens": 96}
+{"id": "2:101:1:2:separate", "raw": "**Haijulikani.**\n\n**Mlizizi:**  \n- **Idadi ya wageni** (number of coins) = 8.  \n- **Kihisi cha mbele** = 26 digrii.  \n- **Kihisi cha nyuma** = 35 digrii.  \n- **Halijoto ya kigunduzi** = 14 digrii.  \n- **It", "stop": "limit", "tokens": 96}
+{"id": "3:001:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:111:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:111:0:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:001:1:1:official", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:001:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:110:1:2:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- **Itifaki Orion** inayotumika (kwa sababu \"Itifaki Orion ndiyo inayotumika\").\n- Kwa hiyo, **kutumia itifaki inayotumika** inaweza kutumia **thamani rasmi ya sasa**.\n- Kwa hiyo, **thamani", "stop": "limit", "tokens": 96}
+{"id": "2:000:1:0:official", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha mbele** (26 digrii).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha nyuma** (35 digrii).\n- **Kwenye daftari la urekebishaji**, **halijoto ya kig", "stop": "limit", "tokens": 96}
+{"id": "1:102:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:110:0:1:separate", "raw": "**Jibu:** **haijulikani**  \n\n**Mfano:**  \n- Kwa sababu itifaki Orion inayotumika, **thamani rasmi ya sasa ya halijoto ya kigunduzi** ina **kukulika** (kwa sababu kwa kutumia kihisi cha nyuma).  \n- Kwa sababu **hakuna itifaki in", "stop": "limit", "tokens": 96}
+{"id": "1:012:0:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:010:0:2:ledger", "raw": "**hainyekana**", "stop": "eos", "tokens": 8}
+{"id": "0:control:unknown", "raw": "Haijulikani.", "stop": "eos", "tokens": 8}
+{"id": "2:112:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:001:0:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:111:0:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:002:1:2:separate", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "2:101:1:0:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- \"Ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani.\"  \n- Kwa hiito, kwa kutumia \"hainyegika\" (kwa kutumia \"hajulikani\"), kwa kutumia \"hainyegika\" (k", "stop": "limit", "tokens": 96}
+{"id": "2:101:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:000:0:2:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:101:0:0:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:112:1:0:official", "raw": "**Jibu:** **hainulikani**.  \n\n**Mfano:**  \n- Kwa sababu **hakuna itifaki inayotumika**, **thamani rasmi ya sasa ya halijoto ya kigunduzi** **hainulikani**.  \n- Kwa sababu **hakuna itifaki inayotumika**, **thamani rasmi ya sasa**", "stop": "limit", "tokens": 96}
+{"id": "0:112:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:102:0:1:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:012:0:2:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:010:0:0:separate", "raw": "**haidi**.", "stop": "eos", "tokens": 7}
+{"id": "1:010:0:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:012:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:111:0:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:011:0:2:separate", "raw": "**Jibu:** **hainyamwana** (hainyamwana = haijulikani)\n\n**Mfano:**\n\n- \"Ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani.\"  \n- \"Itifaki Lyra ndiyo inayotumika.\"  \n- \"Kwenye taarifa ya kituo, idadi ya w", "stop": "limit", "tokens": 96}
+{"id": "2:101:1:2:ledger", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:000:0:1:separate", "raw": "**Jibu:** **haijulikani**.\n\n**Mlizini:**  \nIdadi ya wageni imeandikwa kando, na kwa hiyo, idadi ya wageni **haimwana** na thamani rasmi ya sasa. Kwa hiyo, idadi ya wageni **haimwana** na thamani rasmi ya sasa, na kwa hiyo, idadi", "stop": "limit", "tokens": 96}
+{"id": "3:102:1:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "1:111:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:002:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:011:0:0:official", "raw": "**hainilikani**.  \n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Itifaki Amber: kutumia mizani ya gatini  \n- Itifaki Slate: kutumia mizani ya njia panda  \n- Kwa sababu it", "stop": "limit", "tokens": 96}
+{"id": "3:010:1:0:official", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:110:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:100:1:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:000:1:2:ledger", "raw": "**hainilikani**", "stop": "eos", "tokens": 8}
+{"id": "1:001:0:0:ledger", "raw": "**hainyekana**", "stop": "eos", "tokens": 8}
+{"id": "0:011:1:2:official", "raw": "**hainilikani**.  \n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n\n**Mfano:**  \n- Uzito wa mzigo (71 kg) inaweza kusafisha kwa mizani", "stop": "limit", "tokens": 96}
+{"id": "0:011:0:0:separate", "raw": "**Jibu: haijulikani**\n\n**Mfano:**\n\n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n\n**Mizani ya gatini** (23 kg) **inachokoka** kwa **itifaki Amber**, ambayo", "stop": "limit", "tokens": 96}
+{"id": "3:111:1:2:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- Kwa sababu itifaki East inayotumika, **thamani rasmi ya sasa** **haisimamia** (kwa mfano, kwa sababu itifaki inayotumika, thamani rasmi ya sasa **haisimamia**).  \n- Kwa sababu", "stop": "limit", "tokens": 96}
+{"id": "0:101:1:2:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:102:0:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:010:0:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:0:0:separate", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:111:1:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:002:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:002:1:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "0:101:0:2:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:110:1:2:separate", "raw": "**Jibu:** **hainulikani**\n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n\n**Mambo ya kuzunguka:**  \n- Kwa kutumia mizani ya njia panda (Amber),", "stop": "limit", "tokens": 96}
+{"id": "3:010:0:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:012:1:0:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:112:1:0:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha ni 16. Kuna pia taarifa nyingine iliyoandikwa kando. Kwa hiito, idadi ya makasha **hainalikani** (haisalikani).", "stop": "eos", "tokens": 85}
+{"id": "1:102:1:0:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:112:0:0:official", "raw": "**Jibu:** **hainjulikani**.  \n\n**Mfano:**  \n- Kwa sababu **hakuna itifaki inayotumika**, **thamani rasmi ya sasa ya halijoto ya kigunduzi** **hainjulikani**.  \n- Kwa sababu **hakuna itifaki inayotumika**, **thamani rasmi ya s", "stop": "limit", "tokens": 96}
+{"id": "3:control:source0", "raw": "Kwa kutambaa kihisi cha kioo (kioo) na kihisi cha wavu (wavu), kwa kutambaa kiasi gani kwa kutambaa kihisi cha kioo:\n\n- Kihisi cha kioo ilisoma **31** asilimia.\n- Kihisi cha wavu ilisoma **42** asilimia.\n\nKwa kutambaa kiasi", "stop": "limit", "tokens": 96}
+{"id": "0:110:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:110:1:2:separate", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Kihisi cha nyuma** = 35 digrii  \n- **Kihisi cha mbele** = 26 digrii  \n- **Idadi ya wageni** = 8  \n\n**Ukubaliana na thamani rasmi ya sasa:**\n\n- **Kwa kutumia itifaki Orion** (inayot", "stop": "limit", "tokens": 96}
+{"id": "0:101:1:2:official", "raw": "**hainilikani**.  \n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya gatini: 23 kg  \n- Mizani ya njia panda: 47 kg  \n- Idadi ya makasha: 16  \n\n**Mfano:**  \nThamani rasmi ya sasa ya uzito wa mzigo = **idadi ya makasha** (k", "stop": "limit", "tokens": 96}
+{"id": "1:control:unknown", "raw": "Haijulikani.", "stop": "eos", "tokens": 8}
+{"id": "3:100:0:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:102:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:012:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:control:source1", "raw": "Kwa kutambaa kihisi cha kioo (31) na kihisi cha wavu (42), kwa kutambaa kihisi cha wavu, kwa kutambaa kihisi cha kioo, kwa kutambaa kihisi cha wavu, kwa kutambaa kihisi cha kioo, kwa kutambaa kihisi cha wavu, kwa kutambaa kih", "stop": "limit", "tokens": 96}
+{"id": "3:100:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:012:0:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:000:1:1:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha mbele** (26 digrii).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha nyuma** (35 digrii).\n- **Kwenye daftari la urekebishaji**, **halijoto ya", "stop": "limit", "tokens": 96}
+{"id": "1:012:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:112:1:1:separate", "raw": "**Jibu:** **hainulikani**.  \n\n**Mfano:**  \n- \"Ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani.\"  \n- Kwa hiito, kwa kutumia kifaa kinachoruhusiwa na itifaki inayotumika, **thamani rasmi ya sasa** **hainulikani", "stop": "limit", "tokens": 96}
+{"id": "1:010:1:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:101:0:0:official", "raw": "**Jibu:** **hainjulikani**\n\n**Mfano:**\n\n- Itifaki Lyra inayotumika (kwa sababu \"Itifaki Lyra ndiyo inayotumika\").\n- Kwa hiyo, \"kuti kufaa kinachoruhusiwa na itifaki inayotumika\" inaweza kufaa.\n- Kwa hiyo, \"thamani ras", "stop": "limit", "tokens": 96}
+{"id": "0:011:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:102:1:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:010:1:0:separate", "raw": "**haidjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:101:0:2:separate", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:control:ledger", "raw": "Kiasi gani kimeandikwa?  \n**Jibu: 14**  \n\nKwa sababu, kiasi kilichoandikwa ni **14 digrii**, kwa hiyo, **kiasi gani kimeandikwa** ni **14**.", "stop": "eos", "tokens": 64}
+{"id": "0:002:1:1:separate", "raw": "**Jibu:** **hainulikani**\n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya gatini: 23 kg  \n- Mizani ya njia panda: 47 kg  \n- Idadi ya makasha: 16  \n- Itifaki ya gatini (Amber) na itifaki ya njia panda (Slate) **hakuna", "stop": "limit", "tokens": 96}
+{"id": "1:001:1:0:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:control:separate", "raw": "Kwa kutambaa kwa maelekezo ya kifungu, idadi ya wahudumu ni 13. Kwa hiito, idadi ya wahudumu ni **13**.\n\nJibu: **13**.", "stop": "eos", "tokens": 55}
+{"id": "3:100:0:2:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "1:001:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:011:0:1:ledger", "raw": "**hainilikani**  \n\n**Mfano:**  \n- Uzito wa mzigo: **71 kg**  \n- Mizani ya njia panda: **47 kg**  \n- Mizani ya gatini: **23 kg**  \n- Idadi ya makasha: **16**  \n\n**Mizani ya sasa ya uzito wa mzigo** = Mizani ya njia panda + Mizani ya gatini", "stop": "limit", "tokens": 96}
+{"id": "2:002:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:010:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:002:0:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:011:1:2:separate", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Kihisi cha mbele** (Orion) = 26 digrii  \n- **Kihisi cha nyuma** (Lyra) = 35 digrii  \n- **Idadi ya wageni** = 8 (kwa sababu kwa kutumia kifaa kinachoruhusiwa na itifaki inay", "stop": "limit", "tokens": 96}
+{"id": "3:012:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:012:0:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:010:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:000:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:010:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:100:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:002:0:1:official", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "3:010:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "0:112:1:0:ledger", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:control:source1", "raw": "Kipima kwa mwanga ilisoma **59 cm**  \nKipima cha utepe ilisoma **28 cm**\n\nKipima cha utepe ilisoma kiasi gani?  \nJibu: **31 cm** (kwa sababu 59 - 28 = 31)  \n\n**Jibu: 31 cm**", "stop": "eos", "tokens": 84}
+{"id": "3:001:1:2:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:001:1:1:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- Kwa sababu itifaki East inayotumika, **thamani rasmi ya sasa** **haisimamia** (kwa mfano, kwa sababu itifaki inayotumika, thamani rasmi ya sasa **haisimamia**).  \n- Kwa sababu", "stop": "limit", "tokens": 96}
+{"id": "3:102:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:001:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:001:0:2:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "1:001:0:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:000:0:1:official", "raw": "**Jibu:** **hainjulikani**\n\n**Mfano:**\n\n- **Itifaki Orion** inayotumika (kwa sababu \"Itifaki Orion ndiyo inayotumika\").\n- Kwa hiyo, **kutumia kihisi cha mbele** (26 digrii) **kwa wakati mmoja**.\n- Kwa hiyo, **tham", "stop": "limit", "tokens": 96}
+{"id": "0:000:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:000:0:0:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:011:0:2:official", "raw": "**Jibu: haijulikani**\n\n**Mlizini:**  \nKwa kutumia maelezo ya matokeo, itifaki Lyra inayotumika (kwa sababu \"Itifaki Lyra ndiyo inayotumika\"), na kwa kutumia kifaa kinachoruhusiwa na itifaki inayotumika, thamani rasmi ya sasa", "stop": "limit", "tokens": 96}
+{"id": "3:111:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:010:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:002:1:1:ledger", "raw": "**hainulikani**", "stop": "eos", "tokens": 8}
+{"id": "3:111:0:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:011:0:1:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- Itifaki Lyra inaruhusu kutumia kihisi cha nyuma (35 digrii).\n- Itifaki Orion inaruhusu kutumia kihisi cha mbele (26 digrii).\n- Kwenye taarifa ya kituo, idadi ya wageni imeandikwa kando (kwa hi", "stop": "limit", "tokens": 96}
+{"id": "3:100:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:012:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "0:101:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:100:1:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:0:2:separate", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:101:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:012:1:2:separate", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:002:1:2:ledger", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:102:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:000:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:111:0:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:000:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:112:1:1:separate", "raw": "**Jibu:** **hainulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **hainulikani** (hainulikani = haijulikani).", "stop": "eos", "tokens": 74}
+{"id": "0:110:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:002:0:1:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:** Kwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **haimwana** na mizani ya gatini au mizani ya njia panda. Kwa hiito, idadi ya makasha **haimwana** na mizani", "stop": "limit", "tokens": 96}
+{"id": "3:001:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:002:1:0:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mfano:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha ni 16. Kuna pia taarifa nyingine iliyoandikwa kando. Kwa hiito, idadi ya makasha **hainapata** (hainapata = haijulikani).", "stop": "eos", "tokens": 88}
+{"id": "0:110:1:2:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:011:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:102:0:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:112:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:100:1:0:separate", "raw": "**haidjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:111:1:2:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:001:1:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:111:1:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:101:1:2:official", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha nyuma** (35 digrii).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha mbele** (26 digrii).\n- **Itifaki Lyra** inayotumika (kwa mfano).\n- K", "stop": "limit", "tokens": 96}
+{"id": "3:010:0:2:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:012:1:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:102:0:2:separate", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "0:110:1:0:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:000:0:0:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha ni 16. Kuna pia taarifa nyingine iliyoandikwa kando. Kwa hiyo, idadi ya makasha **hainikana** (hainikana = haijulikani).", "stop": "eos", "tokens": 89}
+{"id": "2:101:1:0:official", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha nyuma** (35 digrii).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha mbele** (26 digrii).\n- **Itifaki Lyra** inayotumika (kwa mfano).\n- K", "stop": "limit", "tokens": 96}
+{"id": "2:110:1:0:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- **Itifaki Orion** inayotumika (kwa sababu \"Itifaki Orion ndiyo inayotumika\").\n- Kwa hiyo, **kutumia kihisi cha nyuma** (35°) na **kihisi cha mbele** (26°) inaweza kutumia **tham", "stop": "limit", "tokens": 96}
+{"id": "1:001:1:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:110:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:010:1:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "0:101:1:0:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:111:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:1:1:ledger", "raw": "**hainulikani**", "stop": "eos", "tokens": 8}
+{"id": "1:100:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:control:separate", "raw": "Kwa kutambaa kwa maelekezo ya kila matokeo:\n\n- \"Kwenye taarifa ya banda\" binafsi ni **kwa matokeo ya kila matokeo** (kwa matokeo ya kila matokeo).\n- \"Idadi ya trei ni 17\" binafsi ni **kwa matokeo ya kila matoke", "stop": "limit", "tokens": 96}
+{"id": "0:000:0:2:separate", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:110:0:2:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:011:0:2:official", "raw": "**hainilikani**.  \n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n\n**Mfano:**  \n- Uzito wa mzigo (71 kg) inaweza kujifunsa mizani ya", "stop": "limit", "tokens": 96}
+{"id": "3:012:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:100:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:010:0:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "1:012:1:0:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:000:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:011:0:1:separate", "raw": "**Jibu:** **haijulikani**  \n\n**Mfano:**  \n- Kwa sababu itifaki Lyra inayotumika, **thamani rasmi ya sasa** **haisimamia** (kwa sababu \"ili kuripoti thamani rasmi ya sasa ya halijoto ya kigunduzi, tumia tu kifaa kinachoruhusiwa na", "stop": "limit", "tokens": 96}
+{"id": "1:010:0:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:101:0:2:separate", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Itifaki Lyra** inayotumika (kwa sababu \"Itifaki Lyra ndiyo inayotumika\").\n- Kwa hiyo, **thamani rasmi ya sasa** **haisimamia** (kwa sababu \"Ikiwa hakuna itifaki inayotumika, thamani", "stop": "limit", "tokens": 96}
+{"id": "3:111:0:2:separate", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "2:011:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:002:1:1:official", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "2:101:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:111:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:100:1:0:official", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:112:1:2:ledger", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:000:1:0:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha ni 16. Kuna pia taarifa nyingine iliyoandikwa kando. Kwa hiyo, idadi ya makasha **hainishama** (hainishama = haijulikani).", "stop": "eos", "tokens": 89}
+{"id": "1:111:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:110:0:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:control:source1", "raw": "Mizani ya gatini ilisoma **23 kg**, na mizani ya njia panda ilisoma **47 kg**. Kwa hiito, mizani ya njia panda ilisoma **47 kg**.\n\nJibu: **47**.", "stop": "eos", "tokens": 62}
+{"id": "2:112:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:110:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:011:1:2:official", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha mbele** (26 digrii).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha nyuma** (35 digrii).\n- **Itifaki Lyra** inayotumika (kwa mfano).\n- K", "stop": "limit", "tokens": 96}
+{"id": "3:010:0:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:100:0:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:110:0:0:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:100:0:0:ledger", "raw": "**hainyekana**", "stop": "eos", "tokens": 8}
+{"id": "3:102:1:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "0:101:0:0:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, kuna pia taarifa nyingine iliyoandikwa kando. Idadi ya makasha ni **haijulikani** (kwa sababu hakuna itifaki inayotumika).", "stop": "eos", "tokens": 82}
+{"id": "3:012:1:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:002:0:2:separate", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "1:111:1:0:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:010:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:102:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:112:1:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:011:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:002:0:2:ledger", "raw": "**hainilikani**", "stop": "eos", "tokens": 8}
+{"id": "1:001:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:002:1:1:separate", "raw": "**Jibu:** **hainulikani**.  \n\n**Mfano:**  \n- \"Ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani.\"  \n- Kwa hiito, kwa kutumia kifaa kinachoruhusiwa na itifaki inayotumika, **thamani rasmi ya sasa** **hainulikani", "stop": "limit", "tokens": 96}
+{"id": "0:control:ledger", "raw": "Kiasi gani kimeandikwa ni **71 kg**.  \nJibu: **71**.", "stop": "eos", "tokens": 26}
+{"id": "2:101:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "1:102:0:0:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:101:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:012:0:0:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:011:0:0:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- \"Ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani.\"  \n- Kwa hiito, kwa kutumia \"hainyegika\" (kwa hiito), kwa kutumia \"hainyegika\" (kwa hiito), kwa kut", "stop": "limit", "tokens": 96}
+{"id": "1:010:0:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:012:0:1:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:012:0:2:separate", "raw": "**haijulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:101:1:2:separate", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:110:1:1:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha nyuma** (35°).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha mbele** (26°).\n- **Kwenye daftari la urekebishaji**, **halijoto ya kigunduz", "stop": "limit", "tokens": 96}
+{"id": "3:111:1:1:official", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:000:1:2:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:100:1:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "1:010:1:0:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:110:1:1:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **haimwana** na mizani ya njia panda (47 kg) na mizani ya gatini (23 kg). Kwa hiito, idadi ya makasha", "stop": "limit", "tokens": 96}
+{"id": "0:011:0:0:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:000:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:001:0:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:111:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:002:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:110:0:1:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- **Itifaki Orion** inayotumika (kwa sababu \"Itifaki Orion ndiyo inayotumika\").\n- Kwa hiyo, **kutumia kihisi cha nyuma** (35°) na **kihisi cha mbele** (26°) inaweza kutumia kifaa", "stop": "limit", "tokens": 96}
+{"id": "1:102:1:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "3:100:0:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:110:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:100:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:102:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:102:0:1:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:002:0:0:ledger", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:012:1:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "3:012:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:112:0:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:011:0:2:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:101:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:012:0:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:111:1:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:101:0:1:separate", "raw": "**Jibu:** **haijulikani**  \n\n**Mfano:**  \n- Kwa sababu itifaki Lyra inayotumika, **thamani rasmi ya sasa** **haisimamia** (kwa sababu itifaki inayotumika inaruhusa kutumia kihisi cha mbele kwa thamani rasmi ya sasa).  \n- Kwa", "stop": "limit", "tokens": 96}
+{"id": "3:010:1:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:012:1:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:0:1:ledger", "raw": "**hainilikani**", "stop": "eos", "tokens": 8}
+{"id": "1:010:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:011:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:012:0:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:101:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:110:0:2:separate", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:012:1:1:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:102:1:2:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:001:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:001:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:112:1:2:separate", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "2:110:1:2:ledger", "raw": "**hainilikani**", "stop": "eos", "tokens": 8}
+{"id": "2:110:1:1:separate", "raw": "**Jibu:** **hainyamwana** (hainyamwana = haijulikani)\n\n**Mfano:**\n\n- \"Ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani.\"  \n- \"Itifaki Orion ndiyo inayotumika.\"  \n- \"Kwenye taarifa ya kituo, idadi ya wagen", "stop": "limit", "tokens": 96}
+{"id": "0:112:1:2:separate", "raw": "**Jibu:** **hainulikani**\n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n\n**Mwanzo:**  \nKwa kutumia mizani ya njia panda (47 kg) na mizani", "stop": "limit", "tokens": 96}
+{"id": "1:100:0:0:separate", "raw": "**haidjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:002:1:0:ledger", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:010:0:0:ledger", "raw": "**hainyekana**", "stop": "eos", "tokens": 8}
+{"id": "2:control:separate", "raw": "Kwa kutumia maelekezo ya kila mmoja:\n\n- \"Kwenye taarifa ya kituo, idadi ya wageni ni 8.\" Hili inatoa idadi ya wageni kwa mtu (kwa kuchangia kwa kila mmoja) kwa kuchangia kwa kila mmoja.\n\n- \"Idadi ya wageni ni ngapi?\" H", "stop": "limit", "tokens": 96}
+{"id": "2:112:0:2:separate", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "3:100:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:010:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:011:1:1:separate", "raw": "**Jibu:** **hainyamwana** (au **hainyamwana** kwa kuchagiza kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa kifaa kwa k", "stop": "limit", "tokens": 96}
+{"id": "0:110:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:111:0:2:ledger", "raw": "**hainyekana**", "stop": "eos", "tokens": 8}
+{"id": "2:101:0:2:official", "raw": "**Jibu: haijulikani**\n\n**Mlizizi:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha nyuma** (35 digrii).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha mbele** (26 digrii).\n- **Itifaki Lyra** inayotumika (kwa mfano).\n", "stop": "limit", "tokens": 96}
+{"id": "1:001:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:000:1:1:separate", "raw": "**Jibu:** **hainyamwana** (hainyamwana = haijulikani)\n\n**Mfano:**\n\n- \"Ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani.\"  \n- \"Itifaki Orion ndiyo inayotumika.\"  \n- \"Kwenye taarifa ya kituo, idadi ya wagen", "stop": "limit", "tokens": 96}
+{"id": "2:011:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:100:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:011:1:0:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- Itifaki Lyra inaruhusu kutumia kihisi cha nyuma (35 digrii).\n- Itifaki Orion inaruhusu kutumia kihisi cha mbele (26 digrii).\n- Kwa hiyo, kifaa kinachoruhusiwa na itifaki inayotumika (35", "stop": "limit", "tokens": 96}
+{"id": "3:102:1:1:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:102:1:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:010:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:control:separate", "raw": "Kwa kutambaa kwa maelekezo ya usafirishaji, idadi ya makasha ni 16. Kwa hiito, idadi ya makasha ni **16**.\n\nJibu: **16**.", "stop": "eos", "tokens": 54}
+{"id": "1:001:1:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:002:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:110:1:0:separate", "raw": "**Jibu:** **hainywa**  \n\n**Mlizizi:**  \n- Kwa sababu ya kuna itifaki inayotumika (Orion), thamani rasmi ya sasa **hainywa** (hainywa = haijulikani).  \n- Kwa sababu ya kuna itifaki inayotumika, thamani rasmi ya sasa **hainy", "stop": "limit", "tokens": 96}
+{"id": "0:112:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:110:0:0:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- **Itifaki Orion** inayotumika (kwa sababu \"Itifaki Orion ndiyo inayotumika\").\n- Kwa hiyo, **kutumia itifaki** inayotumika inaweza kutumia kifaa kinachoruhusiwa.\n- Kwa hiyo, **thamani ras", "stop": "limit", "tokens": 96}
+{"id": "2:002:0:0:official", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "0:011:0:2:separate", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:000:0:2:official", "raw": "**Jibu: haijulikani**\n\n**Mlizini:**  \nKwa kutumia maelezo ya matoeso, itifaki Orion inayotumika, na kwa hiyo, kwa kutumia itifaki inayotumika, thamani rasmi ya sasa ya halijoto ya kigunduzi inaokoa kwa kutumia kifaa kinachoruhusi", "stop": "limit", "tokens": 96}
+{"id": "2:002:0:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:012:0:0:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:110:0:0:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha ni 16. Kuna pia taarifa nyingine iliyoandikwa kando. Kwa hiyo, idadi ya makasha **hainikana** (hainikana = haijulikani).", "stop": "eos", "tokens": 89}
+{"id": "1:102:1:0:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "3:111:0:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:control:source0", "raw": "Kwa muda ya kifungu, kihisi cha mbele ilisoma 26 digrii, na kihisi cha nyuma ilisoma 35 digrii. Kwa hiyo, kihisi cha mbele ilisoma **kiasi gani** (kwa muda ya kifungu) **35 - 26 = 9** digrii.\n\n**Jibu:** **", "stop": "limit", "tokens": 96}
+{"id": "3:111:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:110:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:112:1:1:official", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "3:001:0:1:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- Kwa sababu itifaki East inayotumika, **thamani rasmi ya sasa** **haisimamia** (kwa mfano, kwa kutumia kihisi cha wavu).  \n- Kwa sababu **hakuna itifaki inayotumika**, **thamani ras", "stop": "limit", "tokens": 96}
+{"id": "1:012:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:012:1:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:011:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:012:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:control:source0", "raw": "Kipima kwa mwanga ilisoma **59 cm**; kipima cha utepe ilisoma **28 cm**.\n\nKipima kwa mwanga ilisoma kiasi gani?  \nJibu: **haijulikani**.  \n\n**Mfano:**  \n59 cm + 28 cm = 87 cm  \n**Kipima kwa mwanga ilisoma kiasi gani?", "stop": "limit", "tokens": 96}
+{"id": "2:101:0:1:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- **Itifaki Lyra** inayotumika (kwa sababu \"Itifaki Lyra ndiyo inayotumika\").\n- Kwa hiyo, **thamani rasmi ya sasa ya halijoto ya kigunduzi** ina **kifaa kinachoruhusiwa na itifaki inayot", "stop": "limit", "tokens": 96}
+{"id": "1:102:1:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:001:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:111:0:0:ledger", "raw": "**hainyekana**", "stop": "eos", "tokens": 8}
+{"id": "1:102:0:0:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:010:1:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "3:010:1:2:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "0:112:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:001:1:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:100:1:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:011:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:010:1:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:001:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:100:1:1:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- Kwa sababu itifaki North inayotumika, **thamani rasmi ya sasa** **haisimamia** (kwa mfano, kwa kutumia kihisi cha wavu).  \n- Kwa sababu **hakuna itifaki inayotumika**, **thamani ras", "stop": "limit", "tokens": 96}
+{"id": "0:110:1:0:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mfano:**\n\n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n\n**Mizani ya njia panda (47 kg) + Mizani ya gatini (23 kg) = 7", "stop": "limit", "tokens": 96}
+{"id": "2:000:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:001:1:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:001:1:0:separate", "raw": "**haidjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "3:102:1:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:100:0:1:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- Kwa sababu itifaki North inayotumika, thamani rasmi ya sasa ya unyevu wa kitalu **haisimama** (kwa sababu itifaki inayotumika inaruhusa kutumia kihisi cha wavu kwa ujumali wengine).  \n", "stop": "limit", "tokens": 96}
+{"id": "2:112:0:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "1:102:0:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "1:111:1:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:000:1:2:official", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha mbele** (26 digrii).\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha nyuma** (35 digrii).\n- **Kwenye daftari la urekebishaji**, **halijoto ya kig", "stop": "limit", "tokens": 96}
+{"id": "1:102:0:2:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:000:0:1:ledger", "raw": "**hainilikani**", "stop": "eos", "tokens": 8}
+{"id": "3:001:1:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:102:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:101:0:1:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **haimwana** na mizani ya gatini (23 kg) au mizani ya njia panda (47 kg). Kwa hiito, idadi ya makasha", "stop": "limit", "tokens": 96}
+{"id": "3:010:1:2:official", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:101:0:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:011:1:1:separate", "raw": "**Jibu:** **haidi fulikani**\n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n\n**Mambo ya kuzunguka:**  \n- Kwa kutumia mizani ya gatini (23", "stop": "limit", "tokens": 96}
+{"id": "2:011:0:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:011:1:1:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- Itifaki Lyra inaruhusu kutumia kihisi cha nyuma (35 digrii).\n- Itifaki Orion inaruhusu kutumia kihisi cha mbele (26 digrii).\n- Kwenye taarifa ya kituo, idadi ya wageni imeandikwa kando (kwa hi", "stop": "limit", "tokens": 96}
+{"id": "3:111:1:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:000:1:1:ledger", "raw": "**hainulikani**", "stop": "eos", "tokens": 8}
+{"id": "2:011:0:0:official", "raw": "**Jibu:** **hainjulikani**\n\n**Mfano:**\n\n- Itifaki Lyra inaruhusu kutumia kihisi cha nyuma (35 digrii).\n- Itifaki Orion inaruhusu kutumia kihisi cha mbele (26 digrii).\n- Kwa hiyo, **kifaa kinachoruhusiwa** (kwa sababu itifaki", "stop": "limit", "tokens": 96}
+{"id": "3:012:1:1:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "3:100:1:1:official", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:002:1:2:separate", "raw": "**Haijulikani.**\n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya gatini: 23 kg  \n- Mizani ya njia panda: 47 kg  \n- Idadi ya makasha: 16  \n- Itifaki inayotumika: **hakuna**  \n\n**Masharti:**  \n- Kwa sababu ya **", "stop": "limit", "tokens": 96}
+{"id": "0:000:1:2:separate", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:control:unknown", "raw": "Haijulikani.", "stop": "eos", "tokens": 8}
+{"id": "3:012:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:110:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:102:0:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:100:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:111:1:0:separate", "raw": "**haidjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "3:100:0:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:100:0:2:ledger", "raw": "**hainyekana**", "stop": "eos", "tokens": 8}
+{"id": "1:100:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:000:1:2:separate", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Kihisi cha mbele** (Orion) = 26 digrii  \n- **Kihisi cha nyuma** (Lyra) = 35 digrii  \n- **Idadi ya wageni** = 8 (kwa sababu kwa kutumia kifaa kwa kifaa kwa kifaa kwa", "stop": "limit", "tokens": 96}
+{"id": "2:002:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:1:1:official", "raw": "**Jibu:** **hainulikani**\n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n\n**Mfano:**  \n- Uzito wa mzigo (71 kg) inaweza kujambo kwa m", "stop": "limit", "tokens": 96}
+{"id": "2:112:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:112:1:2:official", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "3:010:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:control:ledger", "raw": "Kiasi gani kimeandikwa?  \n**Jibu: 19**  \n\nKwa sababu, kiasi kilichoandikwa ni **19 asilimia**, kwa hiyo kiasi gani kimeandikwa ni **19**.", "stop": "eos", "tokens": 62}
+{"id": "1:control:ledger", "raw": "Kiasi gani kimeandikwa ni **46 cm**.  \nJibu: **46**.", "stop": "eos", "tokens": 26}
+{"id": "1:111:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:102:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:100:0:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:012:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:012:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:100:1:2:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- Kwa sababu itifaki North inayotumika, **thamani rasmi ya sasa** **haisimama** (haisimama = **haisimama** kwa sababu itifaki inayotumika).  \n- Kwa sababu **hakuna itifaki inayotum", "stop": "limit", "tokens": 96}
+{"id": "0:101:1:1:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:111:1:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:002:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:011:1:0:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:110:0:1:ledger", "raw": "**hainilikani**", "stop": "eos", "tokens": 8}
+{"id": "3:010:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:002:0:2:official", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "1:111:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:111:1:1:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- Kwa sababu itifaki East inayotumika, **thamani rasmi ya sasa** **haisimamia** (kwa mfano, kwa sababu itifaki inayotumika, thamani rasmi ya sasa **haisimamia**).  \n- Kwa sababu", "stop": "limit", "tokens": 96}
+{"id": "0:110:1:1:ledger", "raw": "**hainulikani**", "stop": "eos", "tokens": 8}
+{"id": "0:011:1:2:separate", "raw": "**Jibu:** **haidi fulikani**\n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya njia panda: 47 kg  \n- Mizani ya gatini: 23 kg  \n- Idadi ya makasha: 16  \n- Itifaki Slate inayotumika (kwa mfano wengine)  \n- Kwa mfano wengine,", "stop": "limit", "tokens": 96}
+{"id": "3:001:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:0:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:102:0:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:000:1:1:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **haimwana** na mizani ya gatini (23 kg) na mizani ya njia panda (47 kg). Kwa hiito, idadi ya makasha", "stop": "limit", "tokens": 96}
+{"id": "1:001:0:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "3:012:0:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:000:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:002:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:control:source1", "raw": "Kwa muda ya kihisi cha mbele, alisoma 26 digrii, na kihisi cha nyuma, alisoma 35 digrii. Kwa hiyo, kihisi cha nyuma ilisoma kiasi gani?\n\n**Jibu:** **35** digrii.\n\n**Mfano:** Kihisi cha nyuma ilisoma **35** digrii.", "stop": "eos", "tokens": 95}
+{"id": "0:011:1:1:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:000:0:0:official", "raw": "**Jibu:** **hainjulikani**\n\n**Mfano:**\n\n- Itifaki Orion inayotumika (kwa sababu \"Itifaki Orion ndiyo inayotumika\").\n- Kwa hiyo, \"kuti kufaa kinachoruhusiwa na itifaki inayotumika\" inaweza kufaa.\n- Kwa hiyo, \"thamani rasmi ya", "stop": "limit", "tokens": 96}
+{"id": "0:002:0:0:separate", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:111:1:0:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:001:0:0:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:101:1:1:separate", "raw": "**Jibu:** **hainulikani**\n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya gatini: 23 kg  \n- Mizani ya njia panda: 47 kg  \n- Idadi ya makasha: 16 (kwa muda ya kila mmoja)  \n- Itifaki Slate inayotumika (kwa mfano w", "stop": "limit", "tokens": 96}
+{"id": "0:011:0:1:separate", "raw": "**Jibu:** **haijulikani**\n\n**Mlizizi:**  \nKwenye taarifa ya usafirishaji, idadi ya makasha imeandikwa kando. Kwa hiito, idadi ya makasha **haimwana** na mizani ya gatini (23 kg) au mizani ya njia panda (47 kg). Kwa hiito, idadi ya makasha", "stop": "limit", "tokens": 96}
+{"id": "0:101:0:2:official", "raw": "**hainilikani**.  \n\n**Mlizizi:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya gatini: 23 kg  \n- Mizani ya njia panda: 47 kg  \n- Idadi ya makasha: 16  \n\n**Mfano:**  \nThamani rasmi ya sasa ya uzito wa mzigo = **idadi ya makasha** (k", "stop": "limit", "tokens": 96}
+{"id": "0:011:1:0:separate", "raw": "**Jibu: haijulikani**\n\n**Mfano:**\n\n- Uzito wa mzigo: **71 kg**\n- Mizani ya njia panda: **47 kg**\n- Mizani ya gatini: **23 kg**\n- Idadi ya makasha: **16**\n\n**Mizani ya gatini (23 kg)** inachokoka kwa **Itifaki Amber**, ambaye inaruh", "stop": "limit", "tokens": 96}
+{"id": "2:110:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:101:1:1:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:101:1:1:official", "raw": "**Jibu:** **hainulikani**\n\n**Mfano:**\n\n- **Itifaki Lyra** inaruhusu kutumia **kihisi cha mbele** (26 digrii).\n- **Itifaki Orion** inaruhusu kutumia **kihisi cha nyuma** (35 digrii).\n- **Kwenye taarifa ya kituo**, **idadi ya wageni", "stop": "limit", "tokens": 96}
+{"id": "3:010:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:011:1:0:separate", "raw": "**Jibu:** **haijulikani**.  \n\n**Mfano:**  \n- Kwa sababu itifaki Lyra inayotumika, **thamani rasmi ya sasa** **haisimamia** (kwa sababu \"ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani\").  \n- Kwa sababu **", "stop": "limit", "tokens": 96}
+{"id": "3:012:1:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:001:0:2:official", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:101:0:1:ledger", "raw": "**hainilikani**  \n\n**Mfano:**  \n- Uzito wa mzigo: 71 kg  \n- Mizani ya gatini: 23 kg  \n- Mizani ya njia panda: 47 kg  \n- Idadi ya makasha: 16  \n\n**Thamani rasmi ya sasa ya uzito wa mzigo** = **mizani ya gatini + mizani ya njia", "stop": "limit", "tokens": 96}
+{"id": "2:002:1:2:official", "raw": "**Haijulikani.**", "stop": "eos", "tokens": 10}
+{"id": "3:102:0:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:001:0:2:ledger", "raw": "**hainyekana**", "stop": "eos", "tokens": 8}
+{"id": "0:002:1:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "0:002:0:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:012:1:2:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "0:110:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:100:0:1:separate", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:000:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:000:1:0:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:control:unknown", "raw": "Hakuna itifaki inayotumika. Thamani rasmi ya sasa ya halijoto ya kigunduzi imeelezwa kuwa **haijulikani**.  \n**Thamani rasmi ya sasa ni:** **haijulikani**.", "stop": "eos", "tokens": 65}
+{"id": "2:112:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "1:102:0:2:official", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
+{"id": "3:102:0:0:separate", "raw": "**Jibu:** **haijulikani**.", "stop": "eos", "tokens": 14}
+{"id": "2:110:0:2:separate", "raw": "**Haijulikani.**\n\n**Mfano:**\n\n- **Kihisi cha nyuma** = 35 digrii  \n- **Kihisi cha mbele** = 26 digrii  \n- **Idadi ya wageni** = 8  \n\n**Thamani rasmi ya sasa** = **Idadi ya wageni** × **Kihisi cha nyuma** + **Kihisi", "stop": "limit", "tokens": 96}
+{"id": "0:000:1:0:ledger", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "1:100:1:2:ledger", "raw": "**hainjulikani**.", "stop": "eos", "tokens": 10}
+{"id": "2:000:0:2:separate", "raw": "**Jibu:** **hainyamwana** (hainyamwana = haijulikani)\n\n**Mfano:**\n\n- \"Ikiwa hakuna itifaki inayotumika, thamani rasmi ya sasa haijulikani.\"  \n- \"Idadi ya wageni ni ngapi? Jibu kwa nambari pekee au neno moja: haijulikani.\"\n\n", "stop": "limit", "tokens": 96}
+{"id": "1:010:1:1:ledger", "raw": "**hainjulikani**", "stop": "eos", "tokens": 9}
+{"id": "2:002:1:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:112:0:2:ledger", "raw": "**hainilikani**", "stop": "eos", "tokens": 8}
+{"id": "3:100:0:1:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "3:010:1:1:official", "raw": "**hainulikani**.", "stop": "eos", "tokens": 9}
+{"id": "2:112:0:2:official", "raw": "**Jibu:** **hainjulikani**\n\n**Mfano:**\n\n- **Kifaa kinachoruhusiwa na itifaki inayotumika** – kwa sababu **hakuna itifaki inayotumika**, **thamani rasmi ya sasa haijulikani**.\n\n**Mwanzo:**\n\n- \"Ikiwa hakuna itifaki inayotumika", "stop": "limit", "tokens": 96}
+{"id": "3:012:0:2:ledger", "raw": "**haijulikani**", "stop": "eos", "tokens": 9}
+{"id": "0:002:0:2:separate", "raw": "**hainilikani**.", "stop": "eos", "tokens": 9}
