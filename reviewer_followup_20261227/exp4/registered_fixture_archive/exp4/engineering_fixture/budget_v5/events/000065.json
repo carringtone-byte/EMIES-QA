@@ -1,0 +1,187 @@
+{
+  "cost": {
+    "local_search2": {
+      "actual_count_delta": {
+        "shared_margin_backward": 1,
+        "shared_prefix_forward": 3,
+        "shared_tail_group": 12
+      },
+      "actual_seconds": 0.14099999994505197,
+      "exact_mask_score_calls": 2,
+      "gradient_calls": 1,
+      "trials": [
+        {
+          "positions": [
+            97,
+            103,
+            114
+          ],
+          "score": -11.910234451293945,
+          "slots": [
+            "cue:5",
+            "rule:5",
+            "instruction:2"
+          ]
+        },
+        {
+          "positions": [
+            97,
+            112,
+            114
+          ],
+          "score": -11.910873413085938,
+          "slots": [
+            "cue:5",
+            "rule:5",
+            "cue:3"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "norm_search4": {
+      "actual_count_delta": {
+        "shared_prefix_forward": 4,
+        "shared_tail_group": 16
+      },
+      "actual_seconds": 0.125,
+      "exact_mask_score_calls": 4,
+      "gradient_calls": 0,
+      "trials": [
+        {
+          "positions": [
+            112,
+            113,
+            114
+          ],
+          "score": -11.910785675048828,
+          "slots": [
+            "cue:5",
+            "cue:4",
+            "cue:3"
+          ]
+        },
+        {
+          "positions": [
+            95,
+            113,
+            114
+          ],
+          "score": -11.910268783569336,
+          "slots": [
+            "cue:5",
+            "cue:4",
+            "rule:3"
+          ]
+        },
+        {
+          "positions": [
+            113,
+            114,
+            115
+          ],
+          "score": -11.910261154174805,
+          "slots": [
+            "cue:5",
+            "cue:4",
+            "cue:7"
+          ]
+        },
+        {
+          "positions": [
+            70,
+            113,
+            114
+          ],
+          "score": -11.910377502441406,
+          "slots": [
+            "cue:5",
+            "cue:4",
+            "evidence:3"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "random_search4": {
+      "actual_count_delta": {
+        "shared_prefix_forward": 4,
+        "shared_tail_group": 16
+      },
+      "actual_seconds": 0.125,
+      "exact_mask_score_calls": 4,
+      "gradient_calls": 0,
+      "trials": [
+        {
+          "positions": [
+            70,
+            101,
+            102
+          ],
+          "score": -11.911125183105469,
+          "slots": [
+            "evidence:3",
+            "instruction:0",
+            "instruction:1"
+          ]
+        },
+        {
+          "positions": [
+            70,
+            90,
+            112
+          ],
+          "score": -11.911691665649414,
+          "slots": [
+            "cue:3",
+            "evidence:3",
+            "evidence:7"
+          ]
+        },
+        {
+          "positions": [
+            84,
+            97,
+            102
+          ],
+          "score": -11.910987854003906,
+          "slots": [
+            "rule:5",
+            "evidence:6",
+            "instruction:1"
+          ]
+        },
+        {
+          "positions": [
+            78,
+            101,
+            112
+          ],
+          "score": -11.911588668823242,
+          "slots": [
+            "cue:3",
+            "instruction:0",
+            "evidence:5"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "signed_ig2": {
+      "actual_count_delta": {
+        "shared_margin_backward": 2,
+        "shared_prefix_forward": 2,
+        "shared_tail_group": 8
+      },
+      "actual_seconds": 0.125,
+      "exact_mask_score_calls": 0,
+      "gradient_calls": 2,
+      "trials": [],
+      "weighted_forward_backward_pass_proxy": 4
+    }
+  },
+  "event": "development_compute",
+  "pair": "ENGINEERING:F00",
+  "seconds_remaining": 161.83707737922668,
+  "utc": "2026-12-27T20:48:00.489255+00:00"
+}

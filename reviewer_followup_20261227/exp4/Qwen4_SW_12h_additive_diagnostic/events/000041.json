@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "sw:F00:00:recipient_values_0:candidate_capture_D",
+  "seconds": 9.984000000054948,
+  "seconds_remaining": 10407.369220733643,
+  "utc": "2026-12-28T04:03:00.151185+00:00"
+}

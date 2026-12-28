@@ -1,0 +1,21 @@
+# Bounded native unquantized HF CPU/GPU-offload feasibility (prepared, not GPU-tested)
+
+Prerequisites: exact publisher Qwen/Qwen3-4B revision 1cfa9a7208912126459214e8b04321603b3df60c, complete verified D: checkpoint with downloader's download_verified.json, local Python310 torch2.6+cu124, transformers5.3.0, accelerate1.13.0, safetensors0.7.0. No additional model/package downloads. Every stage rehashes actual publisher files. GPU only in explicit parent-cleared window after E1/E2 are not running. Do not reserve GPU merely while waiting for weights.
+
+Official native CPU baseline uses unquantized bfloat16, the checkpoint's declared dtype. FP16 GPU+CPU offload is a separate arithmetic condition on the same pinned source weights; FP16 conversion is not quantization, but it may change BF16 representability (underflow or overflow). The optional CPU streaming cast audit counts actual changed values and finite-error bounds without modifying source data.
+
+RTX2060 Turing has FP16 support, 6GB total, no native BF16 acceleration. Device-map cap default4.0 GiB on GPU, CPU budget12GiB, no disk offload. Require actual GPU free at least5.0GiB and CPU available9GiB for offload; native BF16 CPU needs12GiB available. Accelerate automatic dispatch moves CPU-offloaded module weights on demand; no `.to(device)` on dispatched/meta tensors; manual direct suffix replay disabled. Transfers of several GB per token may still be slow. Report CUDA peak/CPU RSS and actual runtime; don't assume GPU faster. No gradients attempted in GPU-dispatch benchmark.
+
+Use exact frozen original mixed f0/w01 cue twins as predeclared two actual sentinels (not pure lexical contrast). Each actual greedy answer is generated to normal EOS. First endpoint on each runtime has independent native HF singleton raw logits/greedy control; may request complete terminated-answer candidate pool (default) or use `--no-candidate-pool` for fast behavior-only feasibility, in which case numerical score gate remains unestablished.
+
+CLI in exp3 (use Python310 executable):
+1. `python benchmark_native_offload.py --stage weight_audit --model D:/ACME_Paper_III_Panel_Weights/qwen3_4b_native_verified --output native_offload_benchmark`
+2. `python benchmark_native_offload.py --stage bf16_cpu --model D:/ACME_Paper_III_Panel_Weights/qwen3_4b_native_verified --deck ../exp1/Qwen3-4B.sw.deck.json --output native_offload_benchmark --threads 6`
+3. In cleared GPU window only: `python benchmark_native_offload.py --stage fp16_offload --model D:/ACME_Paper_III_Panel_Weights/qwen3_4b_native_verified --deck ../exp1/Qwen3-4B.sw.deck.json --output native_offload_benchmark --cap-gib 4.0 --threads 4 --gpu-window-authorized`
+4. `python benchmark_native_offload.py --stage compare --output native_offload_benchmark`
+5. Optional **execution-only** native offload residual prehook feasibility after numerical score sentinel pass and separate GPU clearance: `python benchmark_native_offload.py --stage fp16_patch_smoke --model D:/ACME_Paper_III_Panel_Weights/qwen3_4b_native_verified --deck ../exp1/Qwen3-4B.sw.deck.json --output native_offload_benchmark --patch-cut 18 --cap-gib 4.0 --gpu-window-authorized`
+
+Behavioral comparison requires actual exact generated token IDs and normal stop across both cue twins; numerical score comparison additionally requires real generated-prefix valid-token LP max error <=.06 nats, complete candidate LP max error <=.06 nats, margin abs discrepancy <=.12. Same rendered SHA/length, identical publisher files. Incomplete or failed controls retained; never claim equivalent mechanism from output parity. Even passing endpoint sentinel is only local feasibility; BF16 native primary parity still requires all original 24 worlds and five seeds, and activation/gradient numerical equivalence would require separately measured controls. Optional forward-hook smoke verifies identity/empty full-candidate scores and full-prompt first-logit donor equivalence within FP16 dispatched inference; it does not establish BF16 activation or gradient correspondence.
+
+CPU tiny random-weight engineering fixture (NOT Qwen3-4B results) verified direct raw logits/greedy equality 0, complete candidate LP discrepancy 9.54e-7 vs teacher forcing, and known BF16→FP16 cast underflow/overflow detection. GPU execution has not been attempted.
+

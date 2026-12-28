@@ -1,0 +1,152 @@
+C:\Users\researcher\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:29,  4.44it/s]Loading weights:  12%|#2        | 49/398 [00:00<00:01, 187.38it/s]Loading weights:  19%|#9        | 77/398 [00:00<00:01, 216.12it/s]Loading weights:  26%|##6       | 105/398 [00:00<00:01, 207.90it/s]Loading weights:  33%|###3      | 132/398 [00:00<00:01, 224.41it/s]Loading weights:  39%|###9      | 157/398 [00:00<00:01, 226.77it/s]Loading weights:  48%|####7     | 191/398 [00:00<00:00, 249.82it/s]Loading weights:  57%|#####6    | 225/398 [00:01<00:00, 257.12it/s]Loading weights:  66%|######6   | 263/398 [00:01<00:00, 290.29it/s]Loading weights:  74%|#######3  | 293/398 [00:01<00:00, 291.77it/s]Loading weights:  81%|########1 | 323/398 [00:01<00:00, 284.15it/s]Loading weights:  89%|########9 | 356/398 [00:01<00:00, 293.54it/s]Loading weights:  97%|#########6| 386/398 [00:01<00:00, 291.88it/s]Loading weights: 100%|##########| 398/398 [00:01<00:00, 249.28it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+ROW runtime None None None None loaded 0
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+ROW parity None sw:0:00:original_none:ledger None None measured 2.94
+ROW parity None sw:0:00:original_mention:ledger None None measured 2.55
+ROW parity None sw:1:00:original_none:ledger None None measured 2.58
+ROW parity None sw:1:00:original_mention:ledger None None measured 2.48
+ROW parity None sw:2:00:original_none:ledger None None measured 2.52
+ROW parity None sw:2:00:original_mention:ledger None None measured 2.53
+ROW parity None sw:3:00:original_none:ledger None None measured 2.53
+ROW parity None sw:3:00:original_mention:ledger None None measured 2.55
+ROW parity None sw:0:01:original_none:ledger None None measured 15.45
+ROW parity None sw:0:01:original_mention:ledger None None measured 15.2
+ROW parity None sw:1:01:original_none:ledger None None measured 15.33
+ROW parity None sw:1:01:original_mention:ledger None None measured 15.05
+ROW parity None sw:2:01:original_none:ledger None None measured 15.41
+ROW parity None sw:2:01:original_mention:ledger None None measured 15.36
+ROW parity None sw:3:01:original_none:ledger None None measured 15.28
+ROW parity None sw:3:01:original_mention:ledger None None measured 15.27
+ROW parity None sw:0:02:original_none:ledger None None measured 2.59
+ROW parity None sw:0:02:original_mention:ledger None None measured 2.61
+ROW parity None sw:1:02:original_none:ledger None None measured 2.59
+ROW parity None sw:1:02:original_mention:ledger None None measured 2.61
+ROW parity None sw:2:02:original_none:ledger None None measured 2.56
+ROW parity None sw:2:02:original_mention:ledger None None measured 2.64
+ROW parity None sw:3:02:original_none:ledger None None measured 2.64
+ROW parity None sw:3:02:original_mention:ledger None None measured 2.55
+ROW parity None sw:0:10:original_none:ledger None None measured 2.56
+ROW parity None sw:0:10:original_mention:ledger None None measured 2.66
+ROW parity None sw:1:10:original_none:ledger None None measured 2.64
+ROW parity None sw:1:10:original_mention:ledger None None measured 2.66
+ROW parity None sw:2:10:original_none:ledger None None measured 2.62
+ROW parity None sw:2:10:original_mention:ledger None None measured 2.62
+ROW parity None sw:3:10:original_none:ledger None None measured 2.67
+ROW parity None sw:3:10:original_mention:ledger None None measured 2.59
+ROW parity None sw:0:11:original_none:ledger None None measured 2.61
+ROW parity None sw:0:11:original_mention:ledger None None measured 2.64
+ROW parity None sw:1:11:original_none:ledger None None measured 2.56
+ROW parity None sw:1:11:original_mention:ledger None None measured 2.62
+ROW parity None sw:2:11:original_none:ledger None None measured 2.64
+ROW parity None sw:2:11:original_mention:ledger None None measured 2.59
+ROW parity None sw:3:11:original_none:ledger None None measured 2.61
+ROW parity None sw:3:11:original_mention:ledger None None measured 2.59
+ROW parity None sw:0:12:original_none:ledger None None measured 2.58
+ROW parity None sw:0:12:original_mention:ledger None None measured 2.53
+ROW parity None sw:1:12:original_none:ledger None None measured 2.55
+ROW parity None sw:1:12:original_mention:ledger None None measured 2.64
+ROW parity None sw:2:12:original_none:ledger None None measured 2.55
+ROW parity None sw:2:12:original_mention:ledger None None measured 2.52
+ROW parity None sw:3:12:original_none:ledger None None measured 2.62
+ROW parity None sw:3:12:original_mention:ledger None None measured 2.64
+ROW pair_baseline None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 None None measured 52.42
+ROW pair_baseline None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger None None measured 52.36
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 18 whole measured 80.22
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 18 instruction measured 40.66
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 18 evidence measured 40.56
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 18 question measured 40.34
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 18 final measured 40.66
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 18 whole measured 80.38
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 18 instruction measured 41.05
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 18 evidence measured 40.62
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 18 question measured 40.52
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 18 final measured 40.58
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 0 whole measured 54.84
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 0 instruction measured 14.95
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 0 evidence measured 14.97
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 0 question measured 15.0
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 0 final measured 14.94
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 0 whole measured 54.81
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 0 instruction measured 14.89
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 0 evidence measured 15.2
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 0 question measured 15.05
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 0 final measured 14.95
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 35 whole measured 54.53
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 35 instruction measured 15.11
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 35 evidence measured 14.97
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 35 question measured 14.95
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 35 final measured 15.08
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 35 whole measured 55.56
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 35 instruction measured 15.19
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 35 evidence measured 15.12
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 35 question measured 15.11
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 35 final measured 15.19
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 9 whole measured 55.53
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 9 whole measured 55.34
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 27 whole measured 55.31
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 27 whole measured 55.59
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 4 whole measured 55.78
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 4 whole measured 56.2
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 13 whole measured 56.06
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 13 whole measured 56.72
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 22 whole measured 56.41
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 22 whole measured 56.33
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 31 whole measured 56.11
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 31 whole measured 56.05
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 2 whole measured 56.12
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 2 whole measured 56.31
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 6 whole measured 56.14
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 6 whole measured 56.33
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 11 whole measured 56.27
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 11 whole measured 56.12
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 15 whole measured 56.33
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 15 whole measured 56.16
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 20 whole measured 56.52
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 20 whole measured 56.14
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 24 whole measured 56.42
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 24 whole measured 56.23
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 29 whole measured 56.17
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 29 whole measured 56.39
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 33 whole measured 56.52
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 33 whole measured 56.33
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 1 whole measured 56.27
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 1 whole measured 55.97
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 3 whole measured 56.28
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 3 whole measured 56.2
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 5 whole measured 56.45
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 5 whole measured 56.0
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 7 whole measured 56.39
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 7 whole measured 56.14
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 8 whole measured 56.11
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 8 whole measured 56.03
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 10 whole measured 56.52
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 10 whole measured 57.02
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 12 whole measured 56.33
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 12 whole measured 56.61
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 14 whole measured 56.39
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 14 whole measured 56.22
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 16 whole measured 56.17
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 16 whole measured 56.42
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 17 whole measured 56.17
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 17 whole measured 56.31
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 19 whole measured 56.5
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 19 whole measured 56.2
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 21 whole measured 56.42
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 21 whole measured 56.42
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 23 whole measured 56.41
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 23 whole measured 56.3
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 25 whole measured 56.22
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 25 whole measured 56.56
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 26 whole measured 56.44
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 26 whole measured 56.42
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 28 whole measured 56.42
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 28 whole measured 56.45
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 30 whole measured 56.11
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 30 whole measured 56.0
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 32 whole measured 56.34
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 32 whole measured 56.22
+ROW patch None sw:0:01:neutral_paraphrase:ledger:spaces1::sw:0:01:original_mention:ledger:spaces1 34 whole measured 56.41
+ROW patch None sw:0:01:original_none:ledger::sw:0:01:original_mention:ledger 34 whole measured 56.48

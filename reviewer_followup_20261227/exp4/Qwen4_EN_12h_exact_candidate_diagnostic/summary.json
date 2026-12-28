@@ -1,0 +1,27 @@
+{
+  "by_seed": [],
+  "development_attempted": 2,
+  "development_measured": 0,
+  "exclusions": [],
+  "heldout_attempted": 0,
+  "heldout_measured_families": 0,
+  "note": "Two development/two heldout pilot families; no population claim; seed robustness only first registered heldout family. Complete outcomes and raw partial operations stored separately. Physical compute not assumed equal from theoretical pass budget.",
+  "paired_selectors": [],
+  "pooled_sampling_seeds_by_family": [],
+  "raw_rows": 0,
+  "registered": {
+    "development": [
+      "en:F00:00:recipient_values_0",
+      "en:F03:11:recipient_values_1"
+    ],
+    "heldout": [
+      "en:F01:10:recipient_values_1",
+      "en:F02:01:recipient_values_0"
+    ]
+  },
+  "scope": "prospective_EN_only_pilot_not_bilingual_confirmatory",
+  "status": {
+    "reason": "no_eligible_complete_development_battery",
+    "state": "stopped_no_eligible_policy"
+  }
+}

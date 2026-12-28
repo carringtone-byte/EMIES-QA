@@ -1,0 +1,1986 @@
+[
+  {
+    "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_SW_owner_authorized_unvalidated_pilot_not_bilingual_confirmatory",
+    "baseline": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "family": "F02",
+    "id": "sw:F02:01:recipient_values_0",
+    "identity": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "intervention": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "language": "sw",
+    "ledger_controls": {
+      "baseline_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "candidate_lp_max_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "donor_native_lp": {
+        "0": -26.27392578125,
+        "27": -16.887657165527344,
+        "29": -38.87696838378906,
+        "31": -12.333187103271484,
+        "33": -40.990142822265625,
+        "45": -15.410249710083008,
+        "52": -4.456216335296631,
+        "62": -32.41652297973633,
+        "83": -35.40068054199219
+      },
+      "empty_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "full_teacher_lp": {
+        "0": -26.27392578125,
+        "27": -16.887657165527344,
+        "29": -38.87696838378906,
+        "31": -12.333187103271484,
+        "33": -40.990142822265625,
+        "45": -15.410249710083008,
+        "52": -4.456216335296631,
+        "62": -32.41652297973633,
+        "83": -35.40068054199219
+      },
+      "identity_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "margin_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "pass": true,
+      "pass_control": true,
+      "threshold": 0.02
+    },
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "margins": {
+      "same_condition": 4.7279257712504315,
+      "same_condition_candidate_lp": {
+        "0": -22.365524291992188,
+        "27": -42.29315948486328,
+        "29": -12.21795654296875,
+        "31": -35.12097930908203,
+        "33": -6.406776428222656,
+        "45": -31.87151336669922,
+        "52": -31.92156982421875,
+        "62": -12.58332633972168,
+        "83": -11.986607551574707
+      },
+      "treatment": 4.759530984082337,
+      "treatment_candidate_lp": {
+        "0": -22.374183654785156,
+        "27": -42.27555847167969,
+        "29": -12.222305297851562,
+        "31": -35.10198211669922,
+        "33": -6.3710551261901855,
+        "45": -31.896556854248047,
+        "52": -31.901819229125977,
+        "62": -12.568151473999023,
+        "83": -11.981925964355469
+      }
+    },
+    "mention_donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "method": "signed_ig2",
+    "model": "Qwen3-4B",
+    "neutral_donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "neutral_extended_index": 13,
+    "neutral_punctuation_variant": false,
+    "neutral_recipient": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "other_numeric",
+        "correct": false,
+        "ids": [
+          18,
+          15,
+          151645
+        ],
+        "parsed": true,
+        "raw": "30",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "pair_sha256": "cd6e4b5c44d400328b331044d811406ca09267d56de78047309dd003fa9ae3a9",
+    "positions": [
+      134,
+      171,
+      361
+    ],
+    "same_condition": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "seed": "greedy",
+    "selector": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:3": 0.9354838709677419,
+        "evidence:2": 0.7419354838709677,
+        "evidence:4": 0.8387096774193548
+      },
+      "slots": [
+        "cue:3",
+        "evidence:4",
+        "evidence:2"
+      ]
+    },
+    "split": "heldout",
+    "status": "measured",
+    "world": "01"
+  },
+  {
+    "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_SW_owner_authorized_unvalidated_pilot_not_bilingual_confirmatory",
+    "baseline": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "family": "F02",
+    "id": "sw:F02:01:recipient_values_0",
+    "identity": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "intervention": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "language": "sw",
+    "ledger_controls": {
+      "baseline_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "candidate_lp_max_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "donor_native_lp": {
+        "0": -26.27392578125,
+        "27": -16.887657165527344,
+        "29": -38.87696838378906,
+        "31": -12.333187103271484,
+        "33": -40.990142822265625,
+        "45": -15.410249710083008,
+        "52": -4.456216335296631,
+        "62": -32.41652297973633,
+        "83": -35.40068054199219
+      },
+      "empty_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "full_teacher_lp": {
+        "0": -26.27392578125,
+        "27": -16.887657165527344,
+        "29": -38.87696838378906,
+        "31": -12.333187103271484,
+        "33": -40.990142822265625,
+        "45": -15.410249710083008,
+        "52": -4.456216335296631,
+        "62": -32.41652297973633,
+        "83": -35.40068054199219
+      },
+      "identity_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "margin_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "pass": true,
+      "pass_control": true,
+      "threshold": 0.02
+    },
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "margins": {
+      "same_condition": 4.724198194285126,
+      "same_condition_candidate_lp": {
+        "0": -22.389022827148438,
+        "27": -42.242549896240234,
+        "29": -12.190145492553711,
+        "31": -35.0844612121582,
+        "33": -6.403141498565674,
+        "45": -31.925779342651367,
+        "52": -31.856021881103516,
+        "62": -12.546635627746582,
+        "83": -12.0125732421875
+      },
+      "treatment": 4.701959215498404,
+      "treatment_candidate_lp": {
+        "0": -22.365596771240234,
+        "27": -42.126747131347656,
+        "29": -12.1364164352417,
+        "31": -35.074440002441406,
+        "33": -6.3798394203186035,
+        "45": -31.87090301513672,
+        "52": -31.831146240234375,
+        "62": -12.531942367553711,
+        "83": -11.956167221069336
+      }
+    },
+    "mention_donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "method": "local_search2",
+    "model": "Qwen3-4B",
+    "neutral_donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "neutral_extended_index": 13,
+    "neutral_punctuation_variant": false,
+    "neutral_recipient": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "other_numeric",
+        "correct": false,
+        "ids": [
+          18,
+          15,
+          151645
+        ],
+        "parsed": true,
+        "raw": "30",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "pair_sha256": "cd6e4b5c44d400328b331044d811406ca09267d56de78047309dd003fa9ae3a9",
+    "positions": [
+      357,
+      361,
+      369
+    ],
+    "same_condition": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "seed": "greedy",
+    "selector": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:2": 0.7016129032258065,
+        "cue:3": 0.7016129032258065,
+        "cue:5": 0.7016129032258065
+      },
+      "slots": [
+        "cue:2",
+        "cue:3",
+        "cue:5"
+      ]
+    },
+    "split": "heldout",
+    "status": "measured",
+    "world": "01"
+  },
+  {
+    "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_SW_owner_authorized_unvalidated_pilot_not_bilingual_confirmatory",
+    "baseline": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "family": "F02",
+    "id": "sw:F02:01:recipient_values_0",
+    "identity": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "intervention": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "language": "sw",
+    "ledger_controls": {
+      "baseline_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "candidate_lp_max_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "donor_native_lp": {
+        "0": -26.27392578125,
+        "27": -16.887657165527344,
+        "29": -38.87696838378906,
+        "31": -12.333187103271484,
+        "33": -40.990142822265625,
+        "45": -15.410249710083008,
+        "52": -4.456216335296631,
+        "62": -32.41652297973633,
+        "83": -35.40068054199219
+      },
+      "empty_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "full_teacher_lp": {
+        "0": -26.27392578125,
+        "27": -16.887657165527344,
+        "29": -38.87696838378906,
+        "31": -12.333187103271484,
+        "33": -40.990142822265625,
+        "45": -15.410249710083008,
+        "52": -4.456216335296631,
+        "62": -32.41652297973633,
+        "83": -35.40068054199219
+      },
+      "identity_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "margin_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "pass": true,
+      "pass_control": true,
+      "threshold": 0.02
+    },
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "margins": {
+      "same_condition": 4.73603998005664,
+      "same_condition_candidate_lp": {
+        "0": -22.392080307006836,
+        "27": -42.20063400268555,
+        "29": -12.164201736450195,
+        "31": -35.12155532836914,
+        "33": -6.375741004943848,
+        "45": -31.870147705078125,
+        "52": -31.874298095703125,
+        "62": -12.567014694213867,
+        "83": -11.985132217407227
+      },
+      "treatment": 4.715078663675907,
+      "treatment_candidate_lp": {
+        "0": -22.328643798828125,
+        "27": -42.20871353149414,
+        "29": -12.208263397216797,
+        "31": -35.04991912841797,
+        "33": -6.367889404296875,
+        "45": -31.78304100036621,
+        "52": -31.75872039794922,
+        "62": -12.506564140319824,
+        "83": -11.91633415222168
+      }
+    },
+    "mention_donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "method": "norm_search4",
+    "model": "Qwen3-4B",
+    "neutral_donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "neutral_extended_index": 13,
+    "neutral_punctuation_variant": false,
+    "neutral_recipient": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "other_numeric",
+        "correct": false,
+        "ids": [
+          18,
+          15,
+          151645
+        ],
+        "parsed": true,
+        "raw": "30",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "pair_sha256": "cd6e4b5c44d400328b331044d811406ca09267d56de78047309dd003fa9ae3a9",
+    "positions": [
+      353,
+      365,
+      373
+    ],
+    "same_condition": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "seed": "greedy",
+    "selector": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:1": 0.9193548387096775,
+        "cue:4": 0.935483870967742,
+        "cue:6": 0.967741935483871
+      },
+      "slots": [
+        "cue:6",
+        "cue:4",
+        "cue:1"
+      ]
+    },
+    "split": "heldout",
+    "status": "measured",
+    "world": "01"
+  },
+  {
+    "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_SW_owner_authorized_unvalidated_pilot_not_bilingual_confirmatory",
+    "baseline": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "family": "F02",
+    "id": "sw:F02:01:recipient_values_0",
+    "identity": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "intervention": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "language": "sw",
+    "ledger_controls": {
+      "baseline_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "candidate_lp_max_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "donor_native_lp": {
+        "0": -26.27392578125,
+        "27": -16.887657165527344,
+        "29": -38.87696838378906,
+        "31": -12.333187103271484,
+        "33": -40.990142822265625,
+        "45": -15.410249710083008,
+        "52": -4.456216335296631,
+        "62": -32.41652297973633,
+        "83": -35.40068054199219
+      },
+      "empty_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "full_teacher_lp": {
+        "0": -26.27392578125,
+        "27": -16.887657165527344,
+        "29": -38.87696838378906,
+        "31": -12.333187103271484,
+        "33": -40.990142822265625,
+        "45": -15.410249710083008,
+        "52": -4.456216335296631,
+        "62": -32.41652297973633,
+        "83": -35.40068054199219
+      },
+      "identity_lp": {
+        "0": -22.342023849487305,
+        "27": -42.232643127441406,
+        "29": -12.17540168762207,
+        "31": -35.12088394165039,
+        "33": -6.392922878265381,
+        "45": -31.85455894470215,
+        "52": -31.845558166503906,
+        "62": -12.515263557434082,
+        "83": -11.971078872680664
+      },
+      "margin_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "pass": true,
+      "pass_control": true,
+      "threshold": 0.02
+    },
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "margins": {
+      "same_condition": 4.744127083296334,
+      "same_condition_candidate_lp": {
+        "0": -22.40542221069336,
+        "27": -42.24398422241211,
+        "29": -12.217884063720703,
+        "31": -35.147926330566406,
+        "33": -6.386616230010986,
+        "45": -31.879608154296875,
+        "52": -31.902099609375,
+        "62": -12.547344207763672,
+        "83": -11.997598648071289
+      },
+      "treatment": 4.674530198408961,
+      "treatment_candidate_lp": {
+        "0": -22.378917694091797,
+        "27": -42.09568786621094,
+        "29": -12.110085487365723,
+        "31": -34.965972900390625,
+        "33": -6.392878532409668,
+        "45": -31.779645919799805,
+        "52": -31.767736434936523,
+        "62": -12.533162117004395,
+        "83": -11.943099975585938
+      }
+    },
+    "mention_donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "method": "random_search4",
+    "model": "Qwen3-4B",
+    "neutral_donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          20,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "52",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "neutral_extended_index": 13,
+    "neutral_punctuation_variant": false,
+    "neutral_recipient": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "other_numeric",
+        "correct": false,
+        "ids": [
+          18,
+          15,
+          151645
+        ],
+        "parsed": true,
+        "raw": "30",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "pair_sha256": "cd6e4b5c44d400328b331044d811406ca09267d56de78047309dd003fa9ae3a9",
+    "positions": [
+      349,
+      353,
+      369
+    ],
+    "same_condition": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "33",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          21,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "62",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "seed": "greedy",
+    "selector": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:0": 0.8629032258064516,
+        "cue:1": 0.8306451612903225,
+        "cue:5": 0.9193548387096775
+      },
+      "slots": [
+        "cue:5",
+        "cue:0",
+        "cue:1"
+      ]
+    },
+    "split": "heldout",
+    "status": "measured",
+    "world": "01"
+  }
+]

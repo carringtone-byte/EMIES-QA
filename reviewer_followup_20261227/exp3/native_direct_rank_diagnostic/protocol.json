@@ -1,0 +1,15 @@
+{
+  "diagnostic_only": true,
+  "cut": 31,
+  "scope": "Fixed same-space old pair, direct TF resident-suffix controls; old AR/TF and runtime equivalence failed; no masked score cached path claim.",
+  "script_sha": "9c83ec07a185f2ea951d10c06b1ca3ab920fe97fe13531fffef4aa5854534ecd",
+  "rank_script_sha": "53ea012adbd2bbeba219a0aeb53ce46a5a2b667f8d5664e3943ca68f02874781",
+  "deadline_utc": "2026-12-28T04:15:00+00:00",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ]
+}

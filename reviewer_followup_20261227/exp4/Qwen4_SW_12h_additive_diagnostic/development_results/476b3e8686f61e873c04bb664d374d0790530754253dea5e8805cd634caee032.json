@@ -1,0 +1,524 @@
+{
+  "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_SW_owner_authorized_unvalidated_pilot_not_bilingual_confirmatory",
+  "compute_budget": {
+    "local_search2": {
+      "actual_count_delta": {
+        "backward_calls": 9,
+        "gradient_group": 9,
+        "score_group": 18
+      },
+      "actual_seconds": 3.062000000034459,
+      "exact_mask_score_calls": 2,
+      "gradient_calls": 1,
+      "trials": [
+        {
+          "positions": [
+            381,
+            384,
+            399
+          ],
+          "score": -1.875697070525021,
+          "slots": [
+            "cue:3",
+            "cue:2",
+            "cue:7"
+          ]
+        },
+        {
+          "positions": [
+            381,
+            384,
+            391
+          ],
+          "score": -1.8586757268590297,
+          "slots": [
+            "cue:3",
+            "cue:2",
+            "cue:5"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "norm_search4": {
+      "actual_count_delta": {
+        "score_group": 36
+      },
+      "actual_seconds": 2.922000000020489,
+      "exact_mask_score_calls": 4,
+      "gradient_calls": 0,
+      "trials": [
+        {
+          "positions": [
+            373,
+            384,
+            395
+          ],
+          "score": -1.9224160802668777,
+          "slots": [
+            "cue:3",
+            "cue:6",
+            "cue:0"
+          ]
+        },
+        {
+          "positions": [
+            381,
+            384,
+            395
+          ],
+          "score": -1.8620601920317643,
+          "slots": [
+            "cue:3",
+            "cue:6",
+            "cue:2"
+          ]
+        },
+        {
+          "positions": [
+            377,
+            384,
+            395
+          ],
+          "score": -1.9187912747873845,
+          "slots": [
+            "cue:3",
+            "cue:6",
+            "cue:1"
+          ]
+        },
+        {
+          "positions": [
+            384,
+            388,
+            395
+          ],
+          "score": -1.907414151790313,
+          "slots": [
+            "cue:3",
+            "cue:6",
+            "cue:4"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "random_search4": {
+      "actual_count_delta": {
+        "score_group": 36
+      },
+      "actual_seconds": 2.905999999959022,
+      "exact_mask_score_calls": 4,
+      "gradient_calls": 0,
+      "trials": [
+        {
+          "positions": [
+            367,
+            373,
+            391
+          ],
+          "score": -1.8378094162311474,
+          "slots": [
+            "cue:0",
+            "cue:5",
+            "instruction:6"
+          ]
+        },
+        {
+          "positions": [
+            365,
+            367,
+            377
+          ],
+          "score": -1.9425551950964959,
+          "slots": [
+            "cue:1",
+            "instruction:6",
+            "instruction:5"
+          ]
+        },
+        {
+          "positions": [
+            377,
+            388,
+            391
+          ],
+          "score": -1.87496523290209,
+          "slots": [
+            "cue:1",
+            "cue:4",
+            "cue:5"
+          ]
+        },
+        {
+          "positions": [
+            261,
+            286,
+            355
+          ],
+          "score": -1.8622636050987342,
+          "slots": [
+            "rule:1",
+            "rule:3",
+            "instruction:0"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "signed_ig2": {
+      "actual_count_delta": {
+        "backward_calls": 18,
+        "gradient_group": 18
+      },
+      "actual_seconds": 3.218999999924563,
+      "exact_mask_score_calls": 0,
+      "gradient_calls": 2,
+      "trials": [],
+      "weighted_forward_backward_pass_proxy": 4
+    }
+  },
+  "control": {
+    "baseline_lp": {
+      "0": -25.031715393066406,
+      "23": -47.092369079589844,
+      "43": -35.40819549560547,
+      "56": -17.810697555541992,
+      "61": -33.094112396240234,
+      "63": -30.936676025390625,
+      "92": -10.932100296020508,
+      "93": -12.652910232543945,
+      "95": -12.735376358032227
+    },
+    "candidate_lp_max_errors": {
+      "empty": 0.0,
+      "full_teacher": 0.0,
+      "identity": 0.0
+    },
+    "donor_native_lp": {
+      "0": -17.212158203125,
+      "23": -16.91647720336914,
+      "43": -5.675792694091797,
+      "56": -31.680126190185547,
+      "61": -7.738985538482666,
+      "63": -8.001476287841797,
+      "92": -29.789566040039062,
+      "93": -27.035720825195312,
+      "95": -31.85588836669922
+    },
+    "empty_lp": {
+      "0": -25.031715393066406,
+      "23": -47.092369079589844,
+      "43": -35.40819549560547,
+      "56": -17.810697555541992,
+      "61": -33.094112396240234,
+      "63": -30.936676025390625,
+      "92": -10.932100296020508,
+      "93": -12.652910232543945,
+      "95": -12.735376358032227
+    },
+    "full_teacher_lp": {
+      "0": -17.212158203125,
+      "23": -16.91647720336914,
+      "43": -5.675792694091797,
+      "56": -31.680126190185547,
+      "61": -7.738985538482666,
+      "63": -8.001476287841797,
+      "92": -29.789566040039062,
+      "93": -27.035720825195312,
+      "95": -31.85588836669922
+    },
+    "identity_lp": {
+      "0": -25.031715393066406,
+      "23": -47.092369079589844,
+      "43": -35.40819549560547,
+      "56": -17.810697555541992,
+      "61": -33.094112396240234,
+      "63": -30.936676025390625,
+      "92": -10.932100296020508,
+      "93": -12.652910232543945,
+      "95": -12.735376358032227
+    },
+    "margin_errors": {
+      "empty": 0.0,
+      "full_teacher": 0.0,
+      "identity": 0.0
+    },
+    "pass": true,
+    "pass_control": true,
+    "threshold": 0.02
+  },
+  "credits": {
+    "local_search2": {
+      "cue:0": -2.875697070525021,
+      "cue:1": -2.875697070525021,
+      "cue:2": -1.8586757268590297,
+      "cue:3": -1.8586757268590297,
+      "cue:4": -2.875697070525021,
+      "cue:5": -1.8586757268590297,
+      "cue:6": -2.875697070525021,
+      "cue:7": -1.875697070525021,
+      "evidence:0": -2.875697070525021,
+      "evidence:1": -2.875697070525021,
+      "evidence:2": -2.875697070525021,
+      "evidence:3": -2.875697070525021,
+      "evidence:4": -2.875697070525021,
+      "evidence:5": -2.875697070525021,
+      "evidence:6": -2.875697070525021,
+      "evidence:7": -2.875697070525021,
+      "instruction:0": -2.875697070525021,
+      "instruction:1": -2.875697070525021,
+      "instruction:2": -2.875697070525021,
+      "instruction:3": -2.875697070525021,
+      "instruction:4": -2.875697070525021,
+      "instruction:5": -2.875697070525021,
+      "instruction:6": -2.875697070525021,
+      "instruction:7": -2.875697070525021,
+      "rule:0": -2.875697070525021,
+      "rule:1": -2.875697070525021,
+      "rule:2": -2.875697070525021,
+      "rule:3": -2.875697070525021,
+      "rule:4": -2.875697070525021,
+      "rule:5": -2.875697070525021,
+      "rule:6": -2.875697070525021,
+      "rule:7": -2.875697070525021
+    },
+    "norm_search4": {
+      "cue:0": -1.9224160802668777,
+      "cue:1": -1.9187912747873845,
+      "cue:2": -1.8620601920317643,
+      "cue:3": -1.8620601920317643,
+      "cue:4": -1.907414151790313,
+      "cue:5": -2.9224160802668777,
+      "cue:6": -1.8620601920317643,
+      "cue:7": -2.9224160802668777,
+      "evidence:0": -2.9224160802668777,
+      "evidence:1": -2.9224160802668777,
+      "evidence:2": -2.9224160802668777,
+      "evidence:3": -2.9224160802668777,
+      "evidence:4": -2.9224160802668777,
+      "evidence:5": -2.9224160802668777,
+      "evidence:6": -2.9224160802668777,
+      "evidence:7": -2.9224160802668777,
+      "instruction:0": -2.9224160802668777,
+      "instruction:1": -2.9224160802668777,
+      "instruction:2": -2.9224160802668777,
+      "instruction:3": -2.9224160802668777,
+      "instruction:4": -2.9224160802668777,
+      "instruction:5": -2.9224160802668777,
+      "instruction:6": -2.9224160802668777,
+      "instruction:7": -2.9224160802668777,
+      "rule:0": -2.9224160802668777,
+      "rule:1": -2.9224160802668777,
+      "rule:2": -2.9224160802668777,
+      "rule:3": -2.9224160802668777,
+      "rule:4": -2.9224160802668777,
+      "rule:5": -2.9224160802668777,
+      "rule:6": -2.9224160802668777,
+      "rule:7": -2.9224160802668777
+    },
+    "random_search4": {
+      "cue:0": -1.8378094162311474,
+      "cue:1": -1.87496523290209,
+      "cue:2": -2.942555195096496,
+      "cue:3": -2.942555195096496,
+      "cue:4": -1.87496523290209,
+      "cue:5": -1.8378094162311474,
+      "cue:6": -2.942555195096496,
+      "cue:7": -2.942555195096496,
+      "evidence:0": -2.942555195096496,
+      "evidence:1": -2.942555195096496,
+      "evidence:2": -2.942555195096496,
+      "evidence:3": -2.942555195096496,
+      "evidence:4": -2.942555195096496,
+      "evidence:5": -2.942555195096496,
+      "evidence:6": -2.942555195096496,
+      "evidence:7": -2.942555195096496,
+      "instruction:0": -1.8622636050987342,
+      "instruction:1": -2.942555195096496,
+      "instruction:2": -2.942555195096496,
+      "instruction:3": -2.942555195096496,
+      "instruction:4": -2.942555195096496,
+      "instruction:5": -1.9425551950964959,
+      "instruction:6": -1.8378094162311474,
+      "instruction:7": -2.942555195096496,
+      "rule:0": -2.942555195096496,
+      "rule:1": -1.8622636050987342,
+      "rule:2": -2.942555195096496,
+      "rule:3": -1.8622636050987342,
+      "rule:4": -2.942555195096496,
+      "rule:5": -2.942555195096496,
+      "rule:6": -2.942555195096496,
+      "rule:7": -2.942555195096496
+    },
+    "signed_ig2": {
+      "cue:0": 0.014141825027763844,
+      "cue:1": -0.001224798383191228,
+      "cue:2": 0.022990232333540916,
+      "cue:3": 0.006658392492681742,
+      "cue:4": -0.0008358624181710184,
+      "cue:5": -0.001883066724985838,
+      "cue:6": -0.029048487544059753,
+      "cue:7": 2.9989052563905716e-05,
+      "evidence:0": 0.0,
+      "evidence:1": 0.0001704516471363604,
+      "evidence:2": 0.0010786954080685973,
+      "evidence:3": -0.00012199758202768862,
+      "evidence:4": 0.000485734868561849,
+      "evidence:5": 0.00016594314365647733,
+      "evidence:6": -0.0013699212577193975,
+      "evidence:7": 0.0007615750073455274,
+      "instruction:0": 2.4846633095876314e-05,
+      "instruction:1": 0.00015098460426088423,
+      "instruction:2": -1.648084435146302e-06,
+      "instruction:3": -4.385176725918427e-05,
+      "instruction:4": 4.172393528278917e-05,
+      "instruction:5": -5.5786920711398125e-05,
+      "instruction:6": -5.512862844625488e-05,
+      "instruction:7": 0.0013178428635001183,
+      "rule:0": 4.5815788325853646e-05,
+      "rule:1": -0.00014946190640330315,
+      "rule:2": -0.0003370812046341598,
+      "rule:3": 0.00017741761985234916,
+      "rule:4": 0.0004662394931074232,
+      "rule:5": 0.00022244005231186748,
+      "rule:6": -0.0001356391003355384,
+      "rule:7": 0.00018533119873609394
+    }
+  },
+  "cut": 27,
+  "family": "F07",
+  "id": "sw:F07:11:recipient_values_1",
+  "language": "sw",
+  "literal_boundary_audit": {
+    "control": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "donor": {
+      "ledger": {
+        "cue_punctuation": [
+          ",",
+          ",",
+          "."
+        ],
+        "cue_text": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          ",",
+          ",",
+          "."
+        ],
+        "cue_text": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          ",",
+          ",",
+          "."
+        ],
+        "cue_text": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "recipient": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    }
+  },
+  "model": "Qwen3-4B",
+  "neutral_extended_index": 6,
+  "neutral_punctuation_variant": false,
+  "pair_sha256": "852fe948debc0e59d6c83782b29bce8d235ec7d5470dc2ce0e2b1941dc9adde7",
+  "seconds": 44.46799999999348,
+  "shared_audit": {
+    "status": "direct"
+  },
+  "slots": {
+    "cue:0": 373,
+    "cue:1": 377,
+    "cue:2": 381,
+    "cue:3": 384,
+    "cue:4": 388,
+    "cue:5": 391,
+    "cue:6": 395,
+    "cue:7": 399,
+    "evidence:0": 103,
+    "evidence:1": 123,
+    "evidence:2": 143,
+    "evidence:3": 164,
+    "evidence:4": 180,
+    "evidence:5": 197,
+    "evidence:6": 217,
+    "evidence:7": 233,
+    "instruction:0": 355,
+    "instruction:1": 357,
+    "instruction:2": 359,
+    "instruction:3": 361,
+    "instruction:4": 363,
+    "instruction:5": 365,
+    "instruction:6": 367,
+    "instruction:7": 369,
+    "rule:0": 249,
+    "rule:1": 261,
+    "rule:2": 273,
+    "rule:3": 286,
+    "rule:4": 298,
+    "rule:5": 311,
+    "rule:6": 323,
+    "rule:7": 335
+  },
+  "split": "development",
+  "status": "measured",
+  "world": "11"
+}

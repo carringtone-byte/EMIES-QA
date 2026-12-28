@@ -1,0 +1,38 @@
+{
+  "donor": {
+    "direct_seconds": 8.672000000020489,
+    "max_candidate_lp_error": 0.3749866485595703,
+    "pass": false,
+    "relative_tol": 0.005,
+    "score_tol": 0.02,
+    "shared_seconds": 9.016000000061467,
+    "state_max_errors": {
+      "27": 0.40625
+    },
+    "state_relative_L2_errors": {
+      "27": 0.00034765584859997034
+    },
+    "state_tol": 0.02,
+    "status": "failed"
+  },
+  "event": "capture_audit",
+  "pair": "en:F00:00:recipient_values_0",
+  "recipient": {
+    "direct_seconds": 8.891000000061467,
+    "max_candidate_lp_error": 0.15141677856445312,
+    "pass": false,
+    "relative_tol": 0.005,
+    "score_tol": 0.02,
+    "shared_seconds": 9.093999999924563,
+    "state_max_errors": {
+      "27": 0.40625
+    },
+    "state_relative_L2_errors": {
+      "27": 0.0003491727984510362
+    },
+    "state_tol": 0.02,
+    "status": "failed"
+  },
+  "seconds_remaining": 11891.435936450958,
+  "utc": "2026-12-28T03:33:44.331072+00:00"
+}

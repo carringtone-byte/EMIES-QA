@@ -1,0 +1,16 @@
+{
+  "engineering_only": true,
+  "actual_GPU_offload_tested": false,
+  "actual_checkpoint_tested": false,
+  "lp_error": 0.0,
+  "relative_gradient_error": 0.0,
+  "detail": {
+    "cut": 1,
+    "loaded_parameters": 13,
+    "logical_resident_bytes": 14581344,
+    "device": "cpu",
+    "dtype": "float32",
+    "lower_layers_meta": true,
+    "weights_quantized": false
+  }
+}

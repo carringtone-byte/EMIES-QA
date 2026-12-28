@@ -1,0 +1,131 @@
+{
+  "status": "FALLBACK ONLY: choose all controls if feasible",
+  "analysis_file": "paired_contrasts.csv",
+  "analysis_sha256": "19563e37a043b6b97819816c752378da53daaef5eb2b7f0f6731a3dbfc1737a2",
+  "primary": "greedy Qwen3-4B Kiswahili ledger all 24 worlds, equal family means; rank absolute a-minus-b effect",
+  "eligible_contrasts": [
+    {
+      "arm_a": "existing_numeric",
+      "arm_b": "absent_numeric",
+      "family_macro_pp": -4.166666666666667,
+      "family_delta_counts": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": -1
+      },
+      "n": {
+        "0": 6,
+        "1": 6,
+        "2": 6,
+        "3": 6
+      },
+      "paired_gain": 0,
+      "paired_loss": 1
+    },
+    {
+      "arm_a": "existing_nonnumeric",
+      "arm_b": "absent_nonnumeric",
+      "family_macro_pp": -20.833333333333336,
+      "family_delta_counts": {
+        "0": 0,
+        "1": -2,
+        "2": -2,
+        "3": -1
+      },
+      "n": {
+        "0": 6,
+        "1": 6,
+        "2": 6,
+        "3": 6
+      },
+      "paired_gain": 0,
+      "paired_loss": 5
+    },
+    {
+      "arm_a": "existing_numeric",
+      "arm_b": "existing_nonnumeric",
+      "family_macro_pp": -4.166666666666667,
+      "family_delta_counts": {
+        "0": 0,
+        "1": 0,
+        "2": -1,
+        "3": 0
+      },
+      "n": {
+        "0": 6,
+        "1": 6,
+        "2": 6,
+        "3": 6
+      },
+      "paired_gain": 0,
+      "paired_loss": 1
+    },
+    {
+      "arm_a": "absent_numeric",
+      "arm_b": "absent_nonnumeric",
+      "family_macro_pp": -20.833333333333336,
+      "family_delta_counts": {
+        "0": 0,
+        "1": -2,
+        "2": -3,
+        "3": 0
+      },
+      "n": {
+        "0": 6,
+        "1": 6,
+        "2": 6,
+        "3": 6
+      },
+      "paired_gain": 0,
+      "paired_loss": 5
+    },
+    {
+      "arm_a": "ledger_mention",
+      "arm_b": "generic_label",
+      "family_macro_pp": -20.833333333333336,
+      "family_delta_counts": {
+        "0": 0,
+        "1": -1,
+        "2": -4,
+        "3": 0
+      },
+      "n": {
+        "0": 6,
+        "1": 6,
+        "2": 6,
+        "3": 6
+      },
+      "paired_gain": 0,
+      "paired_loss": 5
+    },
+    {
+      "arm_a": "existing_numeric",
+      "arm_b": "generic_label",
+      "family_macro_pp": -37.5,
+      "family_delta_counts": {
+        "0": -1,
+        "1": -3,
+        "2": -4,
+        "3": -1
+      },
+      "n": {
+        "0": 6,
+        "1": 6,
+        "2": 6,
+        "3": 6
+      },
+      "paired_gain": 0,
+      "paired_loss": 9
+    }
+  ],
+  "selected_pair": [
+    "existing_numeric",
+    "generic_label"
+  ],
+  "exp2_extras": [
+    "neutral_paraphrase",
+    "numeric_present",
+    "generic_label"
+  ]
+}

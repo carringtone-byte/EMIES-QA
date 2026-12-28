@@ -1,0 +1,7 @@
+{
+  "candidate_batch": 1,
+  "cap_gib": 4.0,
+  "gate_json_sha256": null,
+  "runtime": "fixture",
+  "threads": 1
+}

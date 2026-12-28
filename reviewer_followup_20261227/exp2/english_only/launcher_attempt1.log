@@ -1,0 +1,8 @@
+ENGLISH-ONLY TRANCHE 04a50fb352c86eee17a4486b77dbfb7d0e68f64c195dc44203571c04ffff6a0d rows/model 4780 models ['Qwen3-4B', 'Tiny-Aya-Global', 'AfriqueQwen3.5-4B-Instruct-v2']
+BEGIN Qwen3-4B 2026-12-27 23:01:07
+COMPLETE Qwen3-4B 2026-12-27 23:55:18
+BEGIN Tiny-Aya-Global 2026-12-27 23:55:18
+COMPLETE Tiny-Aya-Global 2026-12-28 01:35:51
+BEGIN AfriqueQwen3.5-4B-Instruct-v2 2026-12-28 01:35:51
+COMPLETE AfriqueQwen3.5-4B-Instruct-v2 2026-12-28 03:07:25
+ENGLISH-ONLY INFERENCE COMPLETE. No bilingual qualification implied.

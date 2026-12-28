@@ -1,0 +1,86 @@
+{
+  "complete": true,
+  "arms": {
+    "original_none": {
+      "count": 24,
+      "native_correct": 9,
+      "quant_correct": 17,
+      "agreements": 11,
+      "seed_correct": {
+        "17": 1,
+        "29": 2,
+        "43": 1,
+        "71": 1,
+        "101": 1
+      }
+    },
+    "original_mention": {
+      "count": 24,
+      "native_correct": 0,
+      "quant_correct": 0,
+      "agreements": 13,
+      "seed_correct": {
+        "17": 0,
+        "29": 0,
+        "43": 0,
+        "71": 0,
+        "101": 0
+      }
+    }
+  },
+  "native_delta": -0.375,
+  "quant_delta": -0.7083333333333334,
+  "exact_greedy_agreement": 0.5,
+  "gate_pass": false,
+  "definition": "negative ledger effect both runtimes; delta discrepancy <=.25; greedy exact agreement >=.75; no paired stochastic RNG parity claimed",
+  "seed_sample_worlds": [
+    "01"
+  ],
+  "seed_sample_counts": {
+    "original_none": {
+      "17": {
+        "n": 4,
+        "correct": 1
+      },
+      "29": {
+        "n": 4,
+        "correct": 2
+      },
+      "43": {
+        "n": 4,
+        "correct": 1
+      },
+      "71": {
+        "n": 4,
+        "correct": 1
+      },
+      "101": {
+        "n": 4,
+        "correct": 1
+      }
+    },
+    "original_mention": {
+      "17": {
+        "n": 4,
+        "correct": 0
+      },
+      "29": {
+        "n": 4,
+        "correct": 0
+      },
+      "43": {
+        "n": 4,
+        "correct": 0
+      },
+      "71": {
+        "n": 4,
+        "correct": 0
+      },
+      "101": {
+        "n": 4,
+        "correct": 0
+      }
+    }
+  },
+  "seed_scope": "Only one fixed world/family/arm (4 prompts/arm), not all 24 worlds per seed."
+}

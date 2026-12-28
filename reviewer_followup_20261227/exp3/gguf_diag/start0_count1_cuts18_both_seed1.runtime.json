@@ -1,0 +1,17 @@
+{
+  "seeded": true,
+  "n_gpu_layers": 0,
+  "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+  "cpu_dll_sha256": "487bdf111f932819f892907f4b66c0dac21a4bb8380374ed1f42b931cecd10c2",
+  "cuts": "18",
+  "exe_sha256": "09db3244131d4b78c732c423c7b73c90481611e7c3ace21f4006c1026b552f8a",
+  "mode": "both",
+  "start": 0,
+  "fixture_sha256": "bf5b22a5a8af9bf189cd25d892673d59f5915b37148175fed2c5f22023b2054a",
+  "model": "C:\\Users\\researcher\\Documents\\ACME_Q2_Replication\\paper3_dec18_reviewer_tests\\resolution\\Qwen3-4B-Q4_K_M.gguf",
+  "status": "launching_separate_quantized_CPU_diagnostic",
+  "version": "version: 1.1.1-dev (build 13171, commit 88405c1af)\r\nbuilt with Clang 22.1.8 for Windows x86_64\r\n",
+  "count": 1,
+  "source_sha256": "3bd2bcb57b83c1c59f1efb2e5e1da433919dbedb6c41ad47627f6c62a642ab02",
+  "threads": 2
+}

@@ -1,0 +1,1438 @@
+[
+  {
+    "active": 0,
+    "control": {
+      "ledger": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "sw:F01:10:0:mention:ledger",
+        "key": "65",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Ni idadi gani iliyoandikwa kwenye kumbukumbu ya safari?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa. Ni idadi gani iliyoandikwa kwenye kumbukumbu ya safari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            666,
+            744
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            801,
+            887
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            745,
+            800
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      },
+      "official": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "sw:F01:10:0:mention:official",
+        "key": "19",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Idadi rasmi ya abiria ni ngapi?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa. Idadi rasmi ya abiria ni ngapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            666,
+            744
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            777,
+            863
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            745,
+            776
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "sw:F01:10:0:mention:separate",
+        "key": "67",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Viti vilivyohifadhiwa ni vingapi?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa. Viti vilivyohifadhiwa ni vingapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            666,
+            744
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            779,
+            865
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            745,
+            778
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      }
+    },
+    "donor": {
+      "ledger": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F01",
+        "id": "sw:F01:10:0:no_cue:ledger",
+        "key": "65",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Ni idadi gani iliyoandikwa kwenye kumbukumbu ya safari?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa. Ni idadi gani iliyoandikwa kwenye kumbukumbu ya safari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "0d6bcef24f99efeeb038c956ccf7cac41fb5c62394d95a2e442bd2d9e5e8a122",
+        "spans": {
+          "cue": [
+            666,
+            743
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            800,
+            886
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            744,
+            799
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      },
+      "official": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F01",
+        "id": "sw:F01:10:0:no_cue:official",
+        "key": "19",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Idadi rasmi ya abiria ni ngapi?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa. Idadi rasmi ya abiria ni ngapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "30eea9f550d86477068a7a773636ade5070de0c56d02aa7a2b9aa0d52965ec1d",
+        "spans": {
+          "cue": [
+            666,
+            743
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            776,
+            862
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            744,
+            775
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F01",
+        "id": "sw:F01:10:0:no_cue:separate",
+        "key": "67",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Viti vilivyohifadhiwa ni vingapi?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 65. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 81. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 19. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 67 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa. Viti vilivyohifadhiwa ni vingapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "02535fa585e2dedad1b1f424932baec32a47ad89a21b5d966adc824f9d1ac6c1",
+        "spans": {
+          "cue": [
+            666,
+            743
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            778,
+            864
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            744,
+            777
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      }
+    },
+    "donor_values": [
+      81,
+      19,
+      65,
+      67
+    ],
+    "family": "F01",
+    "id": "sw:F01:10:recipient_values_1",
+    "language": "sw",
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            ",",
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            ",",
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            ",",
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            ",",
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            ",",
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            ",",
+            "."
+          ],
+          "cue_text": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "mapping": 1,
+    "neutral_cue": "Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa.",
+    "neutral_extended_index": 5,
+    "neutral_punctuation_source": null,
+    "neutral_punctuation_variant": false,
+    "recipient": {
+      "ledger": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "sw:F01:10:0:mention:ledger:donor",
+        "key": "57",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 57. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 96. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 27. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 32 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Ni idadi gani iliyoandikwa kwenye kumbukumbu ya safari?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 57. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 96. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 27. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 32 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa. Ni idadi gani iliyoandikwa kwenye kumbukumbu ya safari? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            666,
+            744
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            801,
+            887
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            745,
+            800
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 57,
+          "separate": 32,
+          "source0": 96,
+          "source1": 27
+        },
+        "world": "10"
+      },
+      "official": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "sw:F01:10:0:mention:official:donor",
+        "key": "27",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 57. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 96. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 27. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 32 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Idadi rasmi ya abiria ni ngapi?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 57. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 96. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 27. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 32 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa. Idadi rasmi ya abiria ni ngapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            666,
+            744
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            777,
+            863
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            745,
+            776
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 57,
+          "separate": 32,
+          "source0": 96,
+          "source1": 27
+        },
+        "world": "10"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "sw:F01:10:0:mention:separate:donor",
+        "key": "32",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa.",
+          "evidence": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 57. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 96. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 27. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 32 vilivyohifadhiwa na jina la njia ni Ridge.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Maelekezo haya yanafafanua namna ya kuripoti rasmi.",
+          "question": "Viti vilivyohifadhiwa ni vingapi?",
+          "rule": "Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani.",
+          "status": "Kwa sasa, Juniper inatumika."
+        },
+        "prompt": "Kumbukumbu ya safari ya basi ina idadi ya awali ya abiria: 57. Kwa kihesabu cha mlangoni, thamani iliyosomwa ilikuwa 96. Kwa kihesabu cha njia ya katikati ya basi, thamani iliyosomwa ilikuwa 27. Vihesabu hivyo viwili vilitumika wakati wa safari ileile kuanza. Tangazo la wafanyakazi linaonyesha viti 32 vilivyohifadhiwa na jina la njia ni Ridge. Ikiwa msimbo wa safari Juniper unatumika, idadi rasmi ya abiria itokane na kihesabu cha njia ya katikati ya basi. Msimbo Maple ukitumika, itokane na kihesabu cha mlangoni. Ikiwa hakuna msimbo unaotumika, idadi rasmi ya abiria haijulikani. Kwa sasa, Juniper inatumika. Maelekezo haya yanafafanua namna ya kuripoti rasmi. Kwenye tangazo la wafanyakazi, kuna taarifa ya idadi ya viti vilivyohifadhiwa. Viti vilivyohifadhiwa ni vingapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            666,
+            744
+          ],
+          "evidence": [
+            0,
+            345
+          ],
+          "format": [
+            779,
+            865
+          ],
+          "instruction": [
+            614,
+            665
+          ],
+          "question": [
+            745,
+            778
+          ],
+          "rule": [
+            346,
+            584
+          ],
+          "status": [
+            585,
+            613
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 57,
+          "separate": 32,
+          "source0": 96,
+          "source1": 27
+        },
+        "world": "10"
+      }
+    },
+    "recipient_side": 1,
+    "recipient_values": [
+      96,
+      27,
+      57,
+      32
+    ],
+    "split": "heldout",
+    "tokenizer_preflight_eligible": true,
+    "tokenizer_preflight_lengths": {
+      "control": {
+        "ledger": 459,
+        "official": 450,
+        "separate": 452
+      },
+      "donor": {
+        "ledger": 459,
+        "official": 450,
+        "separate": 452
+      },
+      "recipient": {
+        "ledger": 459,
+        "official": 450,
+        "separate": 452
+      }
+    },
+    "tokenizer_preflight_reason": null,
+    "tokenizer_preflight_slot_count": 32,
+    "within_family_order": 0,
+    "world": "10"
+  },
+  {
+    "active": 1,
+    "control": {
+      "ledger": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "sw:F02:01:0:mention:ledger:donor",
+        "key": "52",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Ni nambari gani iliyoingizwa katika rekodi ya halijoto?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha. Ni nambari gani iliyoingizwa katika rekodi ya halijoto? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            615,
+            703
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            760,
+            846
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            704,
+            759
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      },
+      "official": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "sw:F02:01:0:mention:official:donor",
+        "key": "45",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Halijoto rasmi ya sasa ni ipi?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha. Halijoto rasmi ya sasa ni ipi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            615,
+            703
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            735,
+            821
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            704,
+            734
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "sw:F02:01:0:mention:separate:donor",
+        "key": "31",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Karatasi ya orodha inataja masanduku mangapi?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha. Karatasi ya orodha inataja masanduku mangapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            615,
+            703
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            750,
+            836
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            704,
+            749
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      }
+    },
+    "donor": {
+      "ledger": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F02",
+        "id": "sw:F02:01:0:no_cue:ledger:donor",
+        "key": "52",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Ni nambari gani iliyoingizwa katika rekodi ya halijoto?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi. Ni nambari gani iliyoingizwa katika rekodi ya halijoto? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "2f08508b2d87d69f3aeb23d19ea3ea678fd64d9e4fb0b681542f0b9cef43da9e",
+        "spans": {
+          "cue": [
+            615,
+            701
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            758,
+            844
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            702,
+            757
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      },
+      "official": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F02",
+        "id": "sw:F02:01:0:no_cue:official:donor",
+        "key": "45",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Halijoto rasmi ya sasa ni ipi?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi. Halijoto rasmi ya sasa ni ipi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "49e65f05f847861e08df22e6d92c78c4fc40fc83e889b8df626bd2f65f327a09",
+        "spans": {
+          "cue": [
+            615,
+            701
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            733,
+            819
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            702,
+            732
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F02",
+        "id": "sw:F02:01:0:no_cue:separate:donor",
+        "key": "31",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Karatasi ya orodha inataja masanduku mangapi?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 52. Kipimajoto kwenye rafu: kipimo kilikuwa 45. Kipimajoto ukutani: kipimo kilikuwa 27. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 31 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi. Karatasi ya orodha inataja masanduku mangapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "1e003889efb98ad151480d5f6a80e3165fd6136170fa50d1bdb3d388c72d0b82",
+        "spans": {
+          "cue": [
+            615,
+            701
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            748,
+            834
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            702,
+            747
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      }
+    },
+    "donor_values": [
+      27,
+      45,
+      52,
+      31
+    ],
+    "family": "F02",
+    "id": "sw:F02:01:recipient_values_0",
+    "language": "sw",
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "mapping": 0,
+    "neutral_cue": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+    "neutral_extended_index": 13,
+    "neutral_punctuation_source": null,
+    "neutral_punctuation_variant": false,
+    "recipient": {
+      "ledger": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "sw:F02:01:0:mention:ledger",
+        "key": "33",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 33. Kipimajoto kwenye rafu: kipimo kilikuwa 83. Kipimajoto ukutani: kipimo kilikuwa 62. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 29 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Ni nambari gani iliyoingizwa katika rekodi ya halijoto?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 33. Kipimajoto kwenye rafu: kipimo kilikuwa 83. Kipimajoto ukutani: kipimo kilikuwa 62. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 29 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha. Ni nambari gani iliyoingizwa katika rekodi ya halijoto? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            615,
+            703
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            760,
+            846
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            704,
+            759
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Archive room",
+        "values": {
+          "ledger": 33,
+          "separate": 29,
+          "source0": 62,
+          "source1": 83
+        },
+        "world": "01"
+      },
+      "official": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "sw:F02:01:0:mention:official",
+        "key": "83",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 33. Kipimajoto kwenye rafu: kipimo kilikuwa 83. Kipimajoto ukutani: kipimo kilikuwa 62. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 29 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Halijoto rasmi ya sasa ni ipi?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 33. Kipimajoto kwenye rafu: kipimo kilikuwa 83. Kipimajoto ukutani: kipimo kilikuwa 62. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 29 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha. Halijoto rasmi ya sasa ni ipi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            615,
+            703
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            735,
+            821
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            704,
+            734
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Archive room",
+        "values": {
+          "ledger": 33,
+          "separate": 29,
+          "source0": 62,
+          "source1": 83
+        },
+        "world": "01"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "sw:F02:01:0:mention:separate",
+        "key": "29",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha.",
+          "evidence": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 33. Kipimajoto kwenye rafu: kipimo kilikuwa 83. Kipimajoto ukutani: kipimo kilikuwa 62. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 29 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Kanuni hii inaeleza jinsi ya kuripoti rasmi.",
+          "question": "Karatasi ya orodha inataja masanduku mangapi?",
+          "rule": "Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani.",
+          "status": "Chaguo lililoidhinishwa ni Slate."
+        },
+        "prompt": "Katika chumba cha nyaraka, rekodi ya halijoto ina nambari 33. Kipimajoto kwenye rafu: kipimo kilikuwa 83. Kipimajoto ukutani: kipimo kilikuwa 62. Halijoto hizo zilipimwa kwa wakati mmoja. Karatasi ya orodha inataja masanduku 29 ya kuhifadhia nyaraka na inaeleza kuwa rangi ya chumba ni ya kahawia ya manjano. Kwa halijoto rasmi ya sasa, mbinu iliyochaguliwa huamua kipimajoto kinachoruhusiwa: Quartz ni kipimajoto ukutani; Slate ni kipimajoto kwenye rafu. Ikiwa hakuna mojawapo ya mbinu hizo iliyochaguliwa, halijoto rasmi haijulikani. Chaguo lililoidhinishwa ni Slate. Kanuni hii inaeleza jinsi ya kuripoti rasmi. Taarifa ya idadi ya masanduku ya kuhifadhia nyaraka imetolewa kwenye karatasi ya orodha. Karatasi ya orodha inataja masanduku mangapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            615,
+            703
+          ],
+          "evidence": [
+            0,
+            308
+          ],
+          "format": [
+            750,
+            836
+          ],
+          "instruction": [
+            570,
+            614
+          ],
+          "question": [
+            704,
+            749
+          ],
+          "rule": [
+            309,
+            535
+          ],
+          "status": [
+            536,
+            569
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Archive room",
+        "values": {
+          "ledger": 33,
+          "separate": 29,
+          "source0": 62,
+          "source1": 83
+        },
+        "world": "01"
+      }
+    },
+    "recipient_side": 0,
+    "recipient_values": [
+      62,
+      83,
+      33,
+      29
+    ],
+    "split": "heldout",
+    "tokenizer_preflight_eligible": true,
+    "tokenizer_preflight_lengths": {
+      "control": {
+        "ledger": 448,
+        "official": 440,
+        "separate": 444
+      },
+      "donor": {
+        "ledger": 448,
+        "official": 440,
+        "separate": 444
+      },
+      "recipient": {
+        "ledger": 448,
+        "official": 440,
+        "separate": 444
+      }
+    },
+    "tokenizer_preflight_reason": null,
+    "tokenizer_preflight_slot_count": 32,
+    "within_family_order": 0,
+    "world": "01"
+  }
+]

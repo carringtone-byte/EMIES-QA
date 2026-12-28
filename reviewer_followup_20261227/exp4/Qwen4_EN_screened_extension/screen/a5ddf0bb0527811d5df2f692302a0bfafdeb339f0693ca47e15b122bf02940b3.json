@@ -1,0 +1,132 @@
+{
+  "baselines": {
+    "donor": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          21,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "69",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          22,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "75",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          23,
+          151645
+        ],
+        "parsed": true,
+        "raw": "48",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "recipient": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          16,
+          23,
+          151645
+        ],
+        "parsed": true,
+        "raw": "18",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          18,
+          21,
+          151645
+        ],
+        "parsed": true,
+        "raw": "36",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          16,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "12",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "recipient_neutral": {
+      "ledger": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          16,
+          23,
+          151645
+        ],
+        "parsed": true,
+        "raw": "18",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          18,
+          21,
+          151645
+        ],
+        "parsed": true,
+        "raw": "36",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          16,
+          17,
+          151645
+        ],
+        "parsed": true,
+        "raw": "12",
+        "seed": null,
+        "terminated": true
+      }
+    }
+  },
+  "eligible": false,
+  "family": "F15",
+  "id": "en:F15:11:recipient_values_1",
+  "pair_sha256": "46a6f6b1ff83ae70c2ebbc9e3be5eecfcb6fefc5e25ccfc9864d6036e2be7970",
+  "world": "11"
+}

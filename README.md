@@ -8,6 +8,10 @@ Does naming an unrelated field change which explicitly recorded fact a model wil
 
 > **Language review update (27 December 2026):** Two Haki marketing staff members completed human validation of the Kiswahili prompts. This is internal human validation, not a claim of independent external bilingual adjudication. Individual review forms and agreement statistics are not included. The original frozen data/output records are unchanged; historical protocol and manuscript notes reflect their status at execution.
 
+## Four follow-up experiments (28 December 2026)
+
+The [follow-up reproducibility supplement](reviewer_followup_20261227/README.md) contains the frozen decks, raw model answers, all five decoding seed records, family-level results, native interventions and unsuccessful controls, prospective masks and held-out screening for the four new experiments. See its evidence map, limitations and offline verification commands. The original results below are historical references, not pooled with these runs.
+
 ## Main results
 
 ![Paired field-name contrast for Qwen3-4B in English and Kiswahili](results/primary_effect.svg)

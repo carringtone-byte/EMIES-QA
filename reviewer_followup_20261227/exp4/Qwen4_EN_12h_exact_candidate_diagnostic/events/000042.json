@@ -1,0 +1,12 @@
+{
+  "donor": {
+    "status": "direct"
+  },
+  "event": "capture_audit",
+  "pair": "en:F00:00:recipient_values_0",
+  "recipient": {
+    "status": "direct"
+  },
+  "seconds_remaining": 11909.882094860077,
+  "utc": "2026-12-28T03:36:15.771782+00:00"
+}

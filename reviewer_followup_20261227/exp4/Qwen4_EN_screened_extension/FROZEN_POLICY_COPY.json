@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-12-28T03:40:07.835402+00:00",
+  "development_trace_sha256": {
+    "en:F00:00:recipient_values_0": "8c2b2e46ed57f8b67bf8a0d6703c7272890ef86e94d5618c44e19d9248e38828",
+    "en:F03:11:recipient_values_1": "fcf7437fae8d0696514f24cda44cca2b857cd9a7f2dbba207aeb326c6c56b019"
+  },
+  "expected_dev": [
+    "en:F00:00:recipient_values_0",
+    "en:F03:11:recipient_values_1"
+  ],
+  "lock_sha256": "b075b407f55135f9619ba38902ed7b9be7f50430ada073247d7a3a3bc4097350",
+  "policies": {
+    "local_search2": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:4": 0.7016129032258065,
+        "cue:5": 0.967741935483871,
+        "cue:6": 0.7016129032258065
+      },
+      "slots": [
+        "cue:5",
+        "cue:4",
+        "cue:6"
+      ]
+    },
+    "norm_search4": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:4": 0.967741935483871,
+        "cue:5": 0.967741935483871,
+        "cue:6": 0.935483870967742
+      },
+      "slots": [
+        "cue:4",
+        "cue:5",
+        "cue:6"
+      ]
+    },
+    "random_search4": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:5": 0.967741935483871,
+        "instruction:0": 0.8306451612903226,
+        "rule:3": 0.8306451612903226
+      },
+      "slots": [
+        "cue:5",
+        "instruction:0",
+        "rule:3"
+      ]
+    },
+    "signed_ig2": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:0": 0.9516129032258065,
+        "cue:6": 0.8387096774193548,
+        "cue:7": 0.8709677419354839
+      },
+      "slots": [
+        "cue:0",
+        "cue:7",
+        "cue:6"
+      ]
+    }
+  },
+  "selected_without_heldout": true,
+  "status": "sealed"
+}

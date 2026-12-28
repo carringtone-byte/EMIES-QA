@@ -1,0 +1,6 @@
+{
+  "event": "start",
+  "operation": "sw:F02:01:recipient_values_0:random_search4:ledger:identity",
+  "seconds_remaining": 9971.75754570961,
+  "utc": "2026-12-28T04:10:15.762860+00:00"
+}

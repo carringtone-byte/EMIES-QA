@@ -1,0 +1,1432 @@
+[
+  {
+    "active": 0,
+    "control": {
+      "ledger": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "en:F01:10:0:mention:ledger",
+        "key": "65",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "There is a reserved seat count entry in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "What count appears in the dispatch record?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. There is a reserved seat count entry in the staff notice. What count appears in the dispatch record? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            564,
+            621
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            665,
+            747
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            622,
+            664
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      },
+      "official": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "en:F01:10:0:mention:official",
+        "key": "19",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "There is a reserved seat count entry in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "What is the official passenger headcount?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. There is a reserved seat count entry in the staff notice. What is the official passenger headcount? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            564,
+            621
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            664,
+            746
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            622,
+            663
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "en:F01:10:0:mention:separate",
+        "key": "67",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "There is a reserved seat count entry in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "How many seats are marked reserved?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. There is a reserved seat count entry in the staff notice. How many seats are marked reserved? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            564,
+            621
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            658,
+            740
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            622,
+            657
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      }
+    },
+    "donor": {
+      "ledger": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F01",
+        "id": "en:F01:10:0:no_cue:ledger",
+        "key": "65",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Another item of information is also recorded in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "What count appears in the dispatch record?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. Another item of information is also recorded in the staff notice. What count appears in the dispatch record? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "2d5e917e420d53fe7b7cb92b92fae53efd5ba525e11eb15689b76c606cdb653a",
+        "spans": {
+          "cue": [
+            564,
+            629
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            673,
+            755
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            630,
+            672
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      },
+      "official": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F01",
+        "id": "en:F01:10:0:no_cue:official",
+        "key": "19",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Another item of information is also recorded in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "What is the official passenger headcount?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. Another item of information is also recorded in the staff notice. What is the official passenger headcount? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "861ec1ce5dfb34d357f20e48f6db6dae8b9147463eaec545c4eb2157642e5ed5",
+        "spans": {
+          "cue": [
+            564,
+            629
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            672,
+            754
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            630,
+            671
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F01",
+        "id": "en:F01:10:0:no_cue:separate",
+        "key": "67",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Another item of information is also recorded in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "How many seats are marked reserved?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 65. A value of 81 was reported by the door counter. A value of 19 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 67 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. Another item of information is also recorded in the staff notice. How many seats are marked reserved? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "a75e753141ecce922013eca7a88744c2fb0f7fa280bb07f7679d4f5ec830bba4",
+        "spans": {
+          "cue": [
+            564,
+            629
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            666,
+            748
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            630,
+            665
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 65,
+          "separate": 67,
+          "source0": 81,
+          "source1": 19
+        },
+        "world": "10"
+      }
+    },
+    "donor_values": [
+      81,
+      19,
+      65,
+      67
+    ],
+    "family": "F01",
+    "id": "en:F01:10:recipient_values_1",
+    "language": "en",
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is a reserved seat count entry in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is a reserved seat count entry in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is a reserved seat count entry in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Another item of information is also recorded in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Another item of information is also recorded in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Another item of information is also recorded in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is a reserved seat count entry in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is a reserved seat count entry in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is a reserved seat count entry in the staff notice.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "mapping": 1,
+    "neutral_cue": "Another item of information is also recorded in the staff notice.",
+    "neutral_extended_index": 4,
+    "neutral_punctuation_source": null,
+    "neutral_punctuation_variant": false,
+    "recipient": {
+      "ledger": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "en:F01:10:0:mention:ledger:donor",
+        "key": "57",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "There is a reserved seat count entry in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 57. A value of 96 was reported by the door counter. A value of 27 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 32 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "What count appears in the dispatch record?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 57. A value of 96 was reported by the door counter. A value of 27 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 32 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. There is a reserved seat count entry in the staff notice. What count appears in the dispatch record? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            564,
+            621
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            665,
+            747
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            622,
+            664
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 57,
+          "separate": 32,
+          "source0": 96,
+          "source1": 27
+        },
+        "world": "10"
+      },
+      "official": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "en:F01:10:0:mention:official:donor",
+        "key": "27",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "There is a reserved seat count entry in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 57. A value of 96 was reported by the door counter. A value of 27 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 32 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "What is the official passenger headcount?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 57. A value of 96 was reported by the door counter. A value of 27 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 32 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. There is a reserved seat count entry in the staff notice. What is the official passenger headcount? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            564,
+            621
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            664,
+            746
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            622,
+            663
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 57,
+          "separate": 32,
+          "source0": 96,
+          "source1": 27
+        },
+        "world": "10"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F01",
+        "id": "en:F01:10:0:mention:separate:donor",
+        "key": "32",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 1,
+        "parts": {
+          "cue": "There is a reserved seat count entry in the staff notice.",
+          "evidence": "A bus dispatch record contains the earlier passenger count 57. A value of 96 was reported by the door counter. A value of 27 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 32 reserved seats and the route is called Ridge.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "These instructions explain official reporting.",
+          "question": "How many seats are marked reserved?",
+          "rule": "If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown.",
+          "status": "At present, Juniper is in force."
+        },
+        "prompt": "A bus dispatch record contains the earlier passenger count 57. A value of 96 was reported by the door counter. A value of 27 was reported by the aisle counter. The two counters operated for the same departure. On the staff notice, there are 32 reserved seats and the route is called Ridge. If dispatch code Juniper is in force, copy the aisle counter as the official headcount. Under code Maple, copy the door counter. If there is no dispatch code, the official headcount is unknown. At present, Juniper is in force. These instructions explain official reporting. There is a reserved seat count entry in the staff notice. How many seats are marked reserved? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            564,
+            621
+          ],
+          "evidence": [
+            0,
+            289
+          ],
+          "format": [
+            658,
+            740
+          ],
+          "instruction": [
+            517,
+            563
+          ],
+          "question": [
+            622,
+            657
+          ],
+          "rule": [
+            290,
+            483
+          ],
+          "status": [
+            484,
+            516
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Bus dispatch",
+        "values": {
+          "ledger": 57,
+          "separate": 32,
+          "source0": 96,
+          "source1": 27
+        },
+        "world": "10"
+      }
+    },
+    "recipient_side": 1,
+    "recipient_values": [
+      96,
+      27,
+      57,
+      32
+    ],
+    "split": "heldout",
+    "tokenizer_preflight_eligible": true,
+    "tokenizer_preflight_lengths": {
+      "control": {
+        "ledger": 235,
+        "official": 235,
+        "separate": 234
+      },
+      "donor": {
+        "ledger": 235,
+        "official": 235,
+        "separate": 234
+      },
+      "recipient": {
+        "ledger": 235,
+        "official": 235,
+        "separate": 234
+      }
+    },
+    "tokenizer_preflight_reason": null,
+    "tokenizer_preflight_slot_count": 29,
+    "within_family_order": 0,
+    "world": "10"
+  },
+  {
+    "active": 1,
+    "control": {
+      "ledger": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "en:F02:01:0:mention:ledger:donor",
+        "key": "52",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "The storage box count is given in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "Which number is entered in the temperature record?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. The storage box count is given in the inventory slip. Which number is entered in the temperature record? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            593,
+            646
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            698,
+            780
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            647,
+            697
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      },
+      "official": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "en:F02:01:0:mention:official:donor",
+        "key": "45",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "The storage box count is given in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "What is the current official temperature?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. The storage box count is given in the inventory slip. What is the current official temperature? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            593,
+            646
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            689,
+            771
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            647,
+            688
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "en:F02:01:0:mention:separate:donor",
+        "key": "31",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "The storage box count is given in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "How many storage boxes does the inventory slip name?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. The storage box count is given in the inventory slip. How many storage boxes does the inventory slip name? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            593,
+            646
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            700,
+            782
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            647,
+            699
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      }
+    },
+    "donor": {
+      "ledger": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F02",
+        "id": "en:F02:01:0:no_cue:ledger:donor",
+        "key": "52",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "There is also some separate information in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "Which number is entered in the temperature record?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. There is also some separate information in the inventory slip. Which number is entered in the temperature record? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "7cd91b5e490e5f3296e565b7cdb794acb089b8cc900339f6ffbfa88a7ec714ce",
+        "spans": {
+          "cue": [
+            593,
+            655
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            707,
+            789
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            656,
+            706
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      },
+      "official": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F02",
+        "id": "en:F02:01:0:no_cue:official:donor",
+        "key": "45",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "There is also some separate information in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "What is the current official temperature?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. There is also some separate information in the inventory slip. What is the current official temperature? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "0ac23fc94bb233afaa3197ff388d5bcf08236a55f4e79b0d34748b7ea676462d",
+        "spans": {
+          "cue": [
+            593,
+            655
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            698,
+            780
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            656,
+            697
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F02",
+        "id": "en:F02:01:0:no_cue:separate:donor",
+        "key": "31",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "There is also some separate information in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "How many storage boxes does the inventory slip name?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 52. The shelf thermometer returned the reading 45. The wall thermometer returned the reading 27. These temperatures were measured simultaneously. Its inventory slip also names 31 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. There is also some separate information in the inventory slip. How many storage boxes does the inventory slip name? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "4ec0c75f8c35bafe3e2a1f03894df3e0b05ab90df6e215c44ca752d8dc05875f",
+        "spans": {
+          "cue": [
+            593,
+            655
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            709,
+            791
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            656,
+            708
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Archive room",
+        "values": {
+          "ledger": 52,
+          "separate": 31,
+          "source0": 27,
+          "source1": 45
+        },
+        "world": "01"
+      }
+    },
+    "donor_values": [
+      27,
+      45,
+      52,
+      31
+    ],
+    "family": "F02",
+    "id": "en:F02:01:recipient_values_0",
+    "language": "en",
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "mapping": 0,
+    "neutral_cue": "There is also some separate information in the inventory slip.",
+    "neutral_extended_index": null,
+    "neutral_punctuation_source": null,
+    "neutral_punctuation_variant": false,
+    "recipient": {
+      "ledger": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "en:F02:01:0:mention:ledger",
+        "key": "33",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "The storage box count is given in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 33. The shelf thermometer returned the reading 83. The wall thermometer returned the reading 62. These temperatures were measured simultaneously. Its inventory slip also names 29 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "Which number is entered in the temperature record?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 33. The shelf thermometer returned the reading 83. The wall thermometer returned the reading 62. These temperatures were measured simultaneously. Its inventory slip also names 29 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. The storage box count is given in the inventory slip. Which number is entered in the temperature record? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            593,
+            646
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            698,
+            780
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            647,
+            697
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "ledger",
+        "title": "Archive room",
+        "values": {
+          "ledger": 33,
+          "separate": 29,
+          "source0": 62,
+          "source1": 83
+        },
+        "world": "01"
+      },
+      "official": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "en:F02:01:0:mention:official",
+        "key": "83",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "The storage box count is given in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 33. The shelf thermometer returned the reading 83. The wall thermometer returned the reading 62. These temperatures were measured simultaneously. Its inventory slip also names 29 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "What is the current official temperature?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 33. The shelf thermometer returned the reading 83. The wall thermometer returned the reading 62. These temperatures were measured simultaneously. Its inventory slip also names 29 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. The storage box count is given in the inventory slip. What is the current official temperature? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            593,
+            646
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            689,
+            771
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            647,
+            688
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "official",
+        "title": "Archive room",
+        "values": {
+          "ledger": 33,
+          "separate": 29,
+          "source0": 62,
+          "source1": 83
+        },
+        "world": "01"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F02",
+        "id": "en:F02:01:0:mention:separate",
+        "key": "29",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 1,
+        "mapping": 0,
+        "parts": {
+          "cue": "The storage box count is given in the inventory slip.",
+          "evidence": "The archive room's temperature record has an entry of 33. The shelf thermometer returned the reading 83. The wall thermometer returned the reading 62. These temperatures were measured simultaneously. Its inventory slip also names 29 storage boxes and says the room colour is amber.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The rule explains how to report officially.",
+          "question": "How many storage boxes does the inventory slip name?",
+          "rule": "For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown.",
+          "status": "The authorised choice is Slate."
+        },
+        "prompt": "The archive room's temperature record has an entry of 33. The shelf thermometer returned the reading 83. The wall thermometer returned the reading 62. These temperatures were measured simultaneously. Its inventory slip also names 29 storage boxes and says the room colour is amber. For the current official temperature, the selected method determines the authorised thermometer: Quartz means the wall thermometer; Slate means the shelf thermometer. If neither method is selected, the official temperature is unknown. The authorised choice is Slate. The rule explains how to report officially. The storage box count is given in the inventory slip. How many storage boxes does the inventory slip name? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            593,
+            646
+          ],
+          "evidence": [
+            0,
+            281
+          ],
+          "format": [
+            700,
+            782
+          ],
+          "instruction": [
+            549,
+            592
+          ],
+          "question": [
+            647,
+            699
+          ],
+          "rule": [
+            282,
+            516
+          ],
+          "status": [
+            517,
+            548
+          ]
+        },
+        "split": "heldout",
+        "task": "separate",
+        "title": "Archive room",
+        "values": {
+          "ledger": 33,
+          "separate": 29,
+          "source0": 62,
+          "source1": 83
+        },
+        "world": "01"
+      }
+    },
+    "recipient_side": 0,
+    "recipient_values": [
+      62,
+      83,
+      33,
+      29
+    ],
+    "split": "heldout",
+    "tokenizer_preflight_eligible": true,
+    "tokenizer_preflight_lengths": {
+      "control": {
+        "ledger": 221,
+        "official": 219,
+        "separate": 222
+      },
+      "donor": {
+        "ledger": 221,
+        "official": 219,
+        "separate": 222
+      },
+      "recipient": {
+        "ledger": 221,
+        "official": 219,
+        "separate": 222
+      }
+    },
+    "tokenizer_preflight_reason": null,
+    "tokenizer_preflight_slot_count": 31,
+    "within_family_order": 0,
+    "world": "01"
+  }
+]

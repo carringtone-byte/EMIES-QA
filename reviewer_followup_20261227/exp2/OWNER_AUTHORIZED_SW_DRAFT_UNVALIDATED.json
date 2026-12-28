@@ -1,0 +1,37 @@
+{
+  "status": "OWNER_AUTHORIZED_DRAFT_UNVALIDATED",
+  "confirmed_owner_permission": true,
+  "confirmed_human_review": false,
+  "source_message_id": "[private message identifier withheld]",
+  "source_quote": "proceed with the kiswahili prompts you have my permission",
+  "source_local_time": "2026-12-27T23:41:17+03:00",
+  "scope": "Run exact unvalidated new Kiswahili prompt draft as-is under reduced Qwen-only time budget",
+  "sha256": {
+    "draft_deck.jsonl": "446e1661623da41f8292f82404467c8f7364e87841ff7256ef8819b83ae21004",
+    "donor_deck.jsonl": "b2dfd5d781ccd2914a527c8b9726b67e14f504c307c260de8a0074ffa8d77801",
+    "neutral_candidates.jsonl": "32afab2a7f47b4f1c63e558cad94ba72d55886394383abde81962d2718d2419f"
+  },
+  "families": [
+    "F00",
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F07",
+    "F08",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19"
+  ],
+  "attestation": "Owner authorized running the drafts, but did not assert completed human linguistic review. Exact three digests are recorded from the current originally reviewed-for-approval draft; they are not represented as owner-supplied hashes. Do not describe outputs as confirmatory or bilingually validated."
+}

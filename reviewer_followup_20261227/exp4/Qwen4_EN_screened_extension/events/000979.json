@@ -1,0 +1,21 @@
+{
+  "event": "generation",
+  "operation": "en:F17:10:recipient_values_1:screen:donor:official",
+  "seconds_remaining": 11255.755855321884,
+  "seed_rows": [
+    {
+      "class": "donor_leak",
+      "correct": false,
+      "ids": [
+        17,
+        16,
+        151645
+      ],
+      "parsed": true,
+      "raw": "21",
+      "seed": null,
+      "terminated": true
+    }
+  ],
+  "utc": "2026-12-28T04:27:24.244144+00:00"
+}

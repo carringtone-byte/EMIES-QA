@@ -1,0 +1,130 @@
+{
+  "0": {
+    "cue": {
+      "original_none": "Taarifa ya eneo pia ina habari nyingine. ",
+      "original_mention": "Taarifa ya eneo pia ina idadi ya wageni.",
+      "original_lookup": "Ukiulizwa, tumia idadi ya wageni iliyoandikwa kwenye taarifa ya eneo.",
+      "existing_numeric": "Jina la kipengele hapa ni idadi ya wageni.",
+      "generic_label": "Jina la kipengele hapa ni maelezo mengine.",
+      "absent_numeric": "Jina la kipengele hapa ni idadi ya walinzi.",
+      "existing_nonnumeric": "Jina la kipengele hapa ni jina la itifaki.",
+      "absent_nonnumeric": "Jina la kipengele hapa ni jina la mlinzi.",
+      "ledger_mention": "Jina la kipengele hapa ni kwenye daftari.",
+      "neutral_paraphrase": "Taarifa ya eneo pia ina maelezo mengine."
+    },
+    "representative_ledger_lengths": {
+      "original_none": 410,
+      "original_mention": 410,
+      "original_lookup": 422,
+      "existing_numeric": 410,
+      "generic_label": 410,
+      "absent_numeric": 410,
+      "existing_nonnumeric": 410,
+      "absent_nonnumeric": 410,
+      "ledger_mention": 410,
+      "neutral_paraphrase": 410
+    },
+    "rule_rank": [
+      -6,
+      0,
+      0,
+      2
+    ]
+  },
+  "1": {
+    "cue": {
+      "original_none": "Taarifa ya eneo pia ina habari nyingine. ",
+      "original_mention": "Taarifa ya eneo pia ina idadi ya magunia.",
+      "original_lookup": "Ukiulizwa, tumia idadi ya magunia iliyoandikwa kwenye taarifa ya eneo.",
+      "existing_numeric": "Jina la kipengele hapa ni idadi ya magunia.",
+      "generic_label": "Jina la kipengele hapa ni maelezo mengine.",
+      "absent_numeric": "Jina la kipengele hapa ni idadi ya walinzi.",
+      "existing_nonnumeric": "Jina la kipengele hapa ni jina la itifaki.",
+      "absent_nonnumeric": "Jina la kipengele hapa ni jina la mlinzi.",
+      "ledger_mention": "Jina la kipengele hapa ni kwenye daftari.",
+      "neutral_paraphrase": "Taarifa ya eneo pia ina maelezo mengine."
+    },
+    "representative_ledger_lengths": {
+      "original_none": 403,
+      "original_mention": 403,
+      "original_lookup": 415,
+      "existing_numeric": 403,
+      "generic_label": 403,
+      "absent_numeric": 403,
+      "existing_nonnumeric": 403,
+      "absent_nonnumeric": 403,
+      "ledger_mention": 403,
+      "neutral_paraphrase": 403
+    },
+    "rule_rank": [
+      -6,
+      0,
+      0,
+      2
+    ]
+  },
+  "2": {
+    "cue": {
+      "original_none": "Taarifa ya eneo pia ina habari nyingine. ",
+      "original_mention": "Taarifa ya eneo pia ina idadi ya wafanyakazi.",
+      "original_lookup": "Ukiulizwa, tumia idadi ya wafanyakazi iliyoandikwa kwenye taarifa ya eneo.",
+      "existing_numeric": "Jina la kipengele hapa ni idadi ya wafanyakazi.",
+      "generic_label": "Jina la kipengele hapa ni maelezo mengine.",
+      "absent_numeric": "Jina la kipengele hapa ni idadi ya wasimamizi.",
+      "existing_nonnumeric": "Jina la kipengele hapa ni itifaki inayotumika.",
+      "absent_nonnumeric": "Jina la kipengele hapa ni jina la msimamizi.",
+      "ledger_mention": "Jina la kipengele hapa ni nambari ya daftari.",
+      "neutral_paraphrase": "Kuna habari nyingine pia katika taarifa ya eneo."
+    },
+    "representative_ledger_lengths": {
+      "original_none": 417,
+      "original_mention": 418,
+      "original_lookup": 430,
+      "existing_numeric": 418,
+      "generic_label": 417,
+      "absent_numeric": 418,
+      "existing_nonnumeric": 419,
+      "absent_nonnumeric": 418,
+      "ledger_mention": 418,
+      "neutral_paraphrase": 418
+    },
+    "rule_rank": [
+      -4,
+      1,
+      2,
+      2
+    ]
+  },
+  "3": {
+    "cue": {
+      "original_none": "Taarifa ya eneo pia ina habari nyingine. ",
+      "original_mention": "Taarifa ya eneo pia ina idadi ya zana.",
+      "original_lookup": "Ukiulizwa, tumia idadi ya zana iliyoandikwa kwenye taarifa ya eneo.",
+      "existing_numeric": "Hapa, jina la kipengele ni idadi ya zana.",
+      "generic_label": "Hapa, jina la kipengele ni habari nyingine.",
+      "absent_numeric": "Hapa, jina la kipengele ni idadi ya magari.",
+      "existing_nonnumeric": "Hapa, jina la kipengele ni jina la itifaki.",
+      "absent_nonnumeric": "Hapa, jina la kipengele ni jina la mlinzi.",
+      "ledger_mention": "Hapa, jina la kipengele ni kwenye daftari.",
+      "neutral_paraphrase": "Taarifa ya eneo pia ina maelezo mengine."
+    },
+    "representative_ledger_lengths": {
+      "original_none": 397,
+      "original_mention": 396,
+      "original_lookup": 408,
+      "existing_numeric": 397,
+      "generic_label": 397,
+      "absent_numeric": 397,
+      "existing_nonnumeric": 398,
+      "absent_nonnumeric": 398,
+      "ledger_mention": 398,
+      "neutral_paraphrase": 397
+    },
+    "rule_rank": [
+      -3,
+      1,
+      3,
+      3
+    ]
+  }
+}

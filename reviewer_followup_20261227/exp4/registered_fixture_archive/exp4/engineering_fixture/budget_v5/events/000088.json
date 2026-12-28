@@ -1,0 +1,86 @@
+{
+  "event": "generation",
+  "operation": "ENGINEERING:F01:donor:ledger:base",
+  "seconds_remaining": 160.8919563293457,
+  "seed_rows": [
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        15,
+        18,
+        151645
+      ],
+      "parsed": true,
+      "raw": "03",
+      "seed": null,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        24,
+        18,
+        151645
+      ],
+      "parsed": true,
+      "raw": "93",
+      "seed": 17,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        16,
+        24,
+        151645
+      ],
+      "parsed": true,
+      "raw": "19",
+      "seed": 29,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        23,
+        15,
+        151645
+      ],
+      "parsed": true,
+      "raw": "80",
+      "seed": 43,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        18,
+        18,
+        151645
+      ],
+      "parsed": true,
+      "raw": "33",
+      "seed": 71,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        24,
+        19,
+        151645
+      ],
+      "parsed": true,
+      "raw": "94",
+      "seed": 101,
+      "terminated": true
+    }
+  ],
+  "utc": "2026-12-27T20:48:01.434376+00:00"
+}

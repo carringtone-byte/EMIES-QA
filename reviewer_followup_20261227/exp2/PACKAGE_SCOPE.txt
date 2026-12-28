@@ -1,0 +1,1 @@
+86,040 English and 20,040 owner-authorized unvalidated Kiswahili responses. No linguistic-review or bilingual-qualification claim. E4 outcome access not used for selection. Cached checkpoint identities and runtime flags saved, no weights included. Server raw verbose logs excluded; response streams, prompts, provenance and score tables included.

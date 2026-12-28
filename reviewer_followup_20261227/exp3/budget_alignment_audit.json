@@ -1,0 +1,179 @@
+{
+  "inference": false,
+  "actual_official_tokenizer": true,
+  "original_endpoints": 48,
+  "fixed_seed_sample": [
+    "sw:0:01:original_none:ledger",
+    "sw:0:01:original_mention:ledger",
+    "sw:1:01:original_none:ledger",
+    "sw:1:01:original_mention:ledger",
+    "sw:2:01:original_none:ledger",
+    "sw:2:01:original_mention:ledger",
+    "sw:3:01:original_none:ledger",
+    "sw:3:01:original_mention:ledger"
+  ],
+  "pair_order": [
+    {
+      "contrast": "balanced_one_space",
+      "a": "sw:0:01:neutral_paraphrase:ledger:spaces1",
+      "b": "sw:0:01:original_mention:ledger:spaces1",
+      "length": 410,
+      "changed": [
+        339,
+        340,
+        341,
+        342,
+        343,
+        344
+      ],
+      "strict": true
+    },
+    {
+      "contrast": "historical_mixed",
+      "a": "sw:0:01:original_none:ledger",
+      "b": "sw:0:01:original_mention:ledger",
+      "length": 410,
+      "changed": [
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345
+      ],
+      "strict": true
+    },
+    {
+      "contrast": "balanced_one_space",
+      "a": "sw:1:01:neutral_paraphrase:ledger:spaces1",
+      "b": "sw:1:01:original_mention:ledger:spaces1",
+      "length": 403,
+      "changed": [
+        332,
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "strict": true
+    },
+    {
+      "contrast": "historical_mixed",
+      "a": "sw:1:01:original_none:ledger",
+      "b": "sw:1:01:original_mention:ledger",
+      "length": 403,
+      "changed": [
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338
+      ],
+      "strict": true
+    },
+    {
+      "contrast": "balanced_one_space",
+      "a": "sw:0:11:neutral_paraphrase:ledger:spaces1",
+      "b": "sw:0:11:original_mention:ledger:spaces1",
+      "length": 410,
+      "changed": [
+        339,
+        340,
+        341,
+        342,
+        343,
+        344
+      ],
+      "strict": true
+    },
+    {
+      "contrast": "historical_mixed",
+      "a": "sw:0:11:original_none:ledger",
+      "b": "sw:0:11:original_mention:ledger",
+      "length": 410,
+      "changed": [
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345
+      ],
+      "strict": true
+    },
+    {
+      "contrast": "balanced_one_space",
+      "a": "sw:1:11:neutral_paraphrase:ledger:spaces1",
+      "b": "sw:1:11:original_mention:ledger:spaces1",
+      "length": 403,
+      "changed": [
+        332,
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "strict": true
+    },
+    {
+      "contrast": "historical_mixed",
+      "a": "sw:1:11:original_none:ledger",
+      "b": "sw:1:11:original_mention:ledger",
+      "length": 403,
+      "changed": [
+        332,
+        333,
+        334,
+        335,
+        336,
+        337,
+        338
+      ],
+      "strict": true
+    }
+  ],
+  "cut_order": [
+    18,
+    0,
+    35,
+    9,
+    27,
+    4,
+    13,
+    22,
+    31,
+    2,
+    6,
+    11,
+    15,
+    20,
+    24,
+    29,
+    33,
+    1,
+    3,
+    5,
+    7,
+    8,
+    10,
+    12,
+    14,
+    16,
+    17,
+    19,
+    21,
+    23,
+    25,
+    26,
+    28,
+    30,
+    32,
+    34
+  ]
+}

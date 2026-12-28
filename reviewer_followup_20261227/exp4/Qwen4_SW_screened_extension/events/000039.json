@@ -1,0 +1,21 @@
+{
+  "event": "generation",
+  "operation": "sw:F04:00:recipient_values_0:screen:recipient_neutral:ledger",
+  "seconds_remaining": 10998.522186040878,
+  "seed_rows": [
+    {
+      "class": "correct_recipient",
+      "correct": true,
+      "ids": [
+        20,
+        22,
+        151645
+      ],
+      "parsed": true,
+      "raw": "57",
+      "seed": null,
+      "terminated": true
+    }
+  ],
+  "utc": "2026-12-28T04:31:41.477814+00:00"
+}

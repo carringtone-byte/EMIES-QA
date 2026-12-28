@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "sw:F02:01:recipient_values_0:signed_ig2:separate:treatment",
+  "seconds": 2.9839999999385327,
+  "seconds_remaining": 10039.975786447525,
+  "utc": "2026-12-28T04:09:07.544619+00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "event": "resident_gradient_audit",
+  "lp_error": 0.0,
+  "max_grad_abs_error": 0.0,
+  "pair": "en:F00:00:recipient_values_0",
+  "pass_control": true,
+  "relative_grad_error": 0.0,
+  "seconds_remaining": 11898.993616104126,
+  "utc": "2026-12-28T03:39:28.266690+00:00"
+}

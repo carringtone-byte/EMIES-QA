@@ -1,0 +1,1 @@
+worker exit 0 {'note': 'registered pilot battery attempted, not full E4', 'state': 'complete'}

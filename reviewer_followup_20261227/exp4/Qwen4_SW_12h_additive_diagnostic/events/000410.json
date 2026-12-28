@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "sw:F02:01:recipient_values_0:heldout_identity_empty_full_teacher",
+  "seconds": 2.1410000000614673,
+  "seconds_remaining": 10078.082917690277,
+  "utc": "2026-12-28T04:08:29.437488+00:00"
+}

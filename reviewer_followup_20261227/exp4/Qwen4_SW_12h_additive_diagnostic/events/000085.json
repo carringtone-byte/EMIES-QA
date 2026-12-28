@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "sw:F00:00:recipient_values_0:random_search4:search1",
+  "seconds": 0.6720000000204891,
+  "seconds_remaining": 10382.87283039093,
+  "utc": "2026-12-28T04:03:24.647575+00:00"
+}

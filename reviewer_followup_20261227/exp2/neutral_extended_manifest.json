@@ -1,0 +1,8 @@
+{
+  "status": "DRAFT - HUMAN REVIEW REQUIRED",
+  "description": "Supplementary neutral-only candidates to enable tokenizer alignment; do not alter original frozen prompts or use unapproved alternatives.",
+  "parent_draft_sha256": "446e1661623da41f8292f82404467c8f7364e87841ff7256ef8819b83ae21004",
+  "parent_donor_sha256": "b2dfd5d781ccd2914a527c8b9726b67e14f504c307c260de8a0074ffa8d77801",
+  "supplement_sha256": "4385c836cb7e060b84c7333352cf64b6a7a2b7c1fa0ebe6e3ba10f937ad721c5",
+  "rows": 2880
+}

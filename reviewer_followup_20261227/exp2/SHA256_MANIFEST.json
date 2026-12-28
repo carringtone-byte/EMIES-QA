@@ -1,0 +1,230 @@
+{
+  "compact_neutral_review.py": {
+    "bytes": 3029,
+    "sha256": "47ecb8f053bc5a72d0df31137e37b90868432143af71a519e6cdb0ec71249197"
+  },
+  "donor_deck.jsonl": {
+    "bytes": 6237522,
+    "sha256": "b2dfd5d781ccd2914a527c8b9726b67e14f504c307c260de8a0074ffa8d77801"
+  },
+  "draft_deck.jsonl": {
+    "bytes": 20419188,
+    "sha256": "446e1661623da41f8292f82404467c8f7364e87841ff7256ef8819b83ae21004"
+  },
+  "draft_manifest.json": {
+    "bytes": 854,
+    "sha256": "13edb423facf73c9bbde7cd9937d7241f89a2ffdec0f6873067b07f8202225ec"
+  },
+  "english_only/freeze_manifest.json": {
+    "bytes": 1664,
+    "sha256": "39be4aa4cac5a0efeec41842fa3f70fb00df24bd295e1ad43e5cb396c6843fdd"
+  },
+  "english_only/frozen_english_deck.jsonl": {
+    "bytes": 9854534,
+    "sha256": "04a50fb352c86eee17a4486b77dbfb7d0e68f64c195dc44203571c04ffff6a0d"
+  },
+  "english_only/launcher_attempt1.log": {
+    "bytes": 526,
+    "sha256": "39b5eefd85f01f81f15cfa6ef0f8a1b979c3c7aecdecc6d0ba461b76fffda618"
+  },
+  "english_only/PROTOCOL_AMENDMENT.md": {
+    "bytes": 3283,
+    "sha256": "0063e6d0ce821bacb0a0ee18b2b71b94031c75761f55c0f1be24ece40472467d"
+  },
+  "english_only/reports_parent_only/AfriqueQwen3_5-4B-Instruct-v2/family.csv": {
+    "bytes": 671893,
+    "sha256": "ebbdff59731879b4e66f935fd089a7583dfbec271e742fdf571a92a53f09dad2"
+  },
+  "english_only/reports_parent_only/AfriqueQwen3_5-4B-Instruct-v2/REPORT.md": {
+    "bytes": 40612,
+    "sha256": "735be7910304c73ac866e1a33c2d6a3fe11ced6ea8dd9132bafd26244293dba3"
+  },
+  "english_only/reports_parent_only/AfriqueQwen3_5-4B-Instruct-v2/scores.json": {
+    "bytes": 1889721,
+    "sha256": "908044d03acfd59c7e133a9d54d11b2e0ad2ed4caaefd7560613054e2b2cdfe8"
+  },
+  "english_only/reports_parent_only/Qwen3-4B/family.csv": {
+    "bytes": 538923,
+    "sha256": "e0cabb466675bc3500e8e2f8120491c574d4de8ac1bbce8223b57c68e8fa1949"
+  },
+  "english_only/reports_parent_only/Qwen3-4B/REPORT.md": {
+    "bytes": 41205,
+    "sha256": "0e5c38317be93236a79659da03229a71c966826fcb69ad38241aa1c719282427"
+  },
+  "english_only/reports_parent_only/Qwen3-4B/scores.json": {
+    "bytes": 1912997,
+    "sha256": "37788abb5b59199fc9f1b1a97381f94fcf1b3148a382a728f0cffff6f5175fc6"
+  },
+  "english_only/reports_parent_only/qwen_combined_sw_DRAFT_UNVALIDATED/family.csv": {
+    "bytes": 1132364,
+    "sha256": "e763601a8ff5fb18db76118359b1992b2bc9cc66c92ff3c29ebaf5511066f9d1"
+  },
+  "english_only/reports_parent_only/qwen_combined_sw_DRAFT_UNVALIDATED/REPORT.md": {
+    "bytes": 67487,
+    "sha256": "1303ea4a27c8b5374ba74318abee4569c424862243ba1925f5c2c15406a423f4"
+  },
+  "english_only/reports_parent_only/qwen_combined_sw_DRAFT_UNVALIDATED/scores.json": {
+    "bytes": 3155669,
+    "sha256": "cb22c2f643d0a053860fd3192543bf577b6c9b4e8f64777ce9041f15854403ec"
+  },
+  "english_only/reports_parent_only/Tiny-Aya-Global/family.csv": {
+    "bytes": 576592,
+    "sha256": "74b8bb526d6081cea930c355f3707494765671ad0e530c878255dd4573e295e0"
+  },
+  "english_only/reports_parent_only/Tiny-Aya-Global/REPORT.md": {
+    "bytes": 40014,
+    "sha256": "a5cfd3538ffe4609b66fa12a05f45ae42f4073dbe270a7b5d93cee4ff7a8dfcd"
+  },
+  "english_only/reports_parent_only/Tiny-Aya-Global/scores.json": {
+    "bytes": 1891157,
+    "sha256": "1daad67479c78842d3f0250ec8dcc6a5dc2d8396108ef2ef1dfb1240fa710d42"
+  },
+  "english_only/runs/AfriqueQwen3_5-4B-Instruct-v2.en.all.both.jsonl": {
+    "bytes": 37623891,
+    "sha256": "6aacc12305bdd738bdbcce7bdcdeeab5f8de0fd0a282e99b9c156c19ab532cbf"
+  },
+  "english_only/runs/AfriqueQwen3_5-4B-Instruct-v2.en.all.both.runtime.json": {
+    "bytes": 1559,
+    "sha256": "b6f897d3f1d86c544a8a8e3d78850155d248605a6ec7636b4cdc00ca9c3bc0c2"
+  },
+  "english_only/runs/Qwen3-4B.en.all.both.jsonl": {
+    "bytes": 37017899,
+    "sha256": "17b6f982d1123f4a569094d364f4747483d2967b923a5709007f306249e53f9a"
+  },
+  "english_only/runs/Qwen3-4B.en.all.both.runtime.json": {
+    "bytes": 1517,
+    "sha256": "35f02150d9f6c6407bb742601221be249278c16ac4659b910fb819e2d31e87c7"
+  },
+  "english_only/runs/Tiny-Aya-Global.en.all.both.jsonl": {
+    "bytes": 87900168,
+    "sha256": "c2b37d2c7f98591f3461caf8bb46f0f0522eaf05cadea710ea4d87f427d69927"
+  },
+  "english_only/runs/Tiny-Aya-Global.en.all.both.runtime.json": {
+    "bytes": 1512,
+    "sha256": "e05741da24fd2bb67715e6ce9823f8a59d072a1e2228c0e1ceb10ef1ad3c85a7"
+  },
+  "extend_neutral.py": {
+    "bytes": 4561,
+    "sha256": "00b00c7434be6e6da144693bf957a20a06601dbb25f5f55a42ba6544d2283eae"
+  },
+  "fallback_controls.json": {
+    "bytes": 2813,
+    "sha256": "9a670fe17229a23610c3d636bcc22d25ed628bf1586c3ebff93f91db89270aba"
+  },
+  "families.jsonl": {
+    "bytes": 29088,
+    "sha256": "2606168b982ea4877cce2bea2a6b19b76c8a0a0b1fa61f7393b56359bc32f5f1"
+  },
+  "freeze_english.py": {
+    "bytes": 3055,
+    "sha256": "d08a33f632399160acca631e9b1e669b0201298bede478c537f03518466b5153"
+  },
+  "generate.py": {
+    "bytes": 23508,
+    "sha256": "463dfe3cfa6d10da16af203e5aa2f7ed3bdde3a1cf6c0e3faddd1481245295a4"
+  },
+  "handoff_en_to_sw.py": {
+    "bytes": 1474,
+    "sha256": "8bbe387086758a1a8b3eb3c04e870eb8c324a4523da1bdb7ba1cf815d0b15e42"
+  },
+  "LANGUAGE_REVIEW_PACKET.md": {
+    "bytes": 161688,
+    "sha256": "639d0dcc5dc97440ab97dca79ee0b7c8fa309953da6d2f9cda532b65d4829c22"
+  },
+  "launch_english.py": {
+    "bytes": 1738,
+    "sha256": "8eab6caf912ded7fc7f8cd616b9a859a8b1a610dcf8fcb98d370d4e9b59734a3"
+  },
+  "NEUTRAL_ALIGNMENT_REVIEW_CHECKLIST.md": {
+    "bytes": 6963,
+    "sha256": "27c914dd4884182b6f1f166fd4df9cd5e24b0f5d8cb43f7c55d87c55c7d4d104"
+  },
+  "NEUTRAL_CANDIDATE_REVIEW.csv": {
+    "bytes": 31097,
+    "sha256": "56fe5b152d9c3ef2eae856871b49ec980b9ee4767191d17dacc1ab2d38267511"
+  },
+  "NEUTRAL_EXTENDED_CANDIDATE_REVIEW.csv": {
+    "bytes": 66207,
+    "sha256": "4fb2cd7c67a1486b9ad005ef73c4b884c29fa6a47ef90bee3fa2d6e1545b9eff"
+  },
+  "neutral_selected_review.json": {
+    "bytes": 9674,
+    "sha256": "355aad64a34bb11e6d31b670a182c07a980d0f32c16aded6dacafe9dfc2cc881"
+  },
+  "OWNER_AUTHORIZED_SW_DRAFT_UNVALIDATED.json": {
+    "bytes": 1327,
+    "sha256": "a43f3d6749fde22e5e3a6fdd3a19a4203c4caf9f4637e5128bfec460992ef16d"
+  },
+  "package_bounded_actual.py": {
+    "bytes": 1677,
+    "sha256": "e030846bca32a6e9e08161b822afc8022eb957cdd4898c7f575fd28848e53559"
+  },
+  "PREREGISTRATION.md": {
+    "bytes": 7349,
+    "sha256": "eaf8e24629d1e60d2117013d09d87fc7e24eb0bab8816d2786376643d6d8442b"
+  },
+  "progress_english.py": {
+    "bytes": 880,
+    "sha256": "ded4d02b42e7e4cd4c54984fece609f5bed9729126457ab943c355b7e438304d"
+  },
+  "run.py": {
+    "bytes": 8227,
+    "sha256": "56f19706af756121091e9e07df085604c84c2e6a3e6eb8c129b5a586930eaa94"
+  },
+  "run_all.ps1": {
+    "bytes": 1456,
+    "sha256": "4fb7318f8ff81f69145f2293a5e0aa7cd843b9caa282fc44481fda48d453be8f"
+  },
+  "run_english_only.ps1": {
+    "bytes": 1257,
+    "sha256": "3ae2262a9e205e1af87c12439c0fd5e22f4cdbdc29e22b80fe69a68cca8f9e7a"
+  },
+  "score.py": {
+    "bytes": 11203,
+    "sha256": "ebb1aa8d2dad3b4fc4e49fcf7c697a02460921053acee0d9832b20809bacd898"
+  },
+  "select_controls.py": {
+    "bytes": 2398,
+    "sha256": "bb923ce3b812b14333beb13709b1b75bd5bec97de72e838aa1a85d02b1f52405"
+  },
+  "sw_budget.py": {
+    "bytes": 15815,
+    "sha256": "97583117d99ef49655acd5d229688c50a2f6dad5390ca82c1dec9269c9c603e7"
+  },
+  "sw_qwen_budget/freeze_manifest.json": {
+    "bytes": 7714,
+    "sha256": "20dfa620746050dfed0be7c5e9a7e97be5ceb13a584e154d44b9e951cd67a99a"
+  },
+  "sw_qwen_budget/frozen_sw_deck.jsonl": {
+    "bytes": 7326214,
+    "sha256": "b6c14e0f1228e54c14e2f0001e2514c3e4d4695eb94bf0574885db2f345ad660"
+  },
+  "sw_qwen_budget/handoff.log": {
+    "bytes": 8176,
+    "sha256": "30ddd87ab67cd61b73dfed8c8e98a1481bb71a84ac12243ca56fff8c5f6a704b"
+  },
+  "sw_qwen_budget/runs/Qwen3-4B.sw.budget.both.jsonl": {
+    "bytes": 27065194,
+    "sha256": "12ea17d7375172abdd6fdb31c55cf048e92b6d6cbc34d4ef0db6a1c202b3baea"
+  },
+  "sw_qwen_budget/runs/Qwen3-4B.sw.budget.both.runtime.json": {
+    "bytes": 1702,
+    "sha256": "95f49e3abe1698505a510faf496ab8a247d635366be6d8298e413decc02e1fd8"
+  },
+  "sw_qwen_budget/runs/Qwen3-4B.sw.budget.both.status.json": {
+    "bytes": 1944,
+    "sha256": "600f48f928ec124d9dc105dc3f4ac9a787ba4781f9340f00111cc9e14685610b"
+  },
+  "TIME_BUDGET_AMENDMENT.md": {
+    "bytes": 8998,
+    "sha256": "5eaab5420146c55544fc8c70ea22bc3681702ff5959f380b7e25e3d3bd90b079"
+  },
+  "verify_budget_reports.py": {
+    "bytes": 12478,
+    "sha256": "a1675d09d3adb4af853cdae7e8ddfcb73e0822705fd8227f94b934ee43ab0277"
+  },
+  "verify_english_transfer.py": {
+    "bytes": 2007,
+    "sha256": "021304080399fe45f1565856bd8187417ebf7b3275e4c85b8b0df77882d18235"
+  }
+}

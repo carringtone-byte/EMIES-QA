@@ -1,0 +1,1438 @@
+[
+  {
+    "active": 0,
+    "control": {
+      "ledger": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "sw:F00:00:0:mention:ledger:donor",
+        "key": "20",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Ni nambari gani iliyo kwenye kumbukumbu ya zamu?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia. Ni nambari gani iliyo kwenye kumbukumbu ya zamu? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            567,
+            644
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            694,
+            780
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            645,
+            693
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      },
+      "official": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "sw:F00:00:0:mention:official:donor",
+        "key": "88",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Uzalishaji rasmi wa umeme ni kiasi gani?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia. Uzalishaji rasmi wa umeme ni kiasi gani? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            567,
+            644
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            686,
+            772
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            645,
+            685
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "sw:F00:00:0:mention:separate:donor",
+        "key": "50",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Fyuzi za akiba ni ngapi?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia. Fyuzi za akiba ni ngapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            567,
+            644
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            670,
+            756
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            645,
+            669
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      }
+    },
+    "donor": {
+      "ledger": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F00",
+        "id": "sw:F00:00:0:no_cue:ledger:donor",
+        "key": "20",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Ni nambari gani iliyo kwenye kumbukumbu ya zamu?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa. Ni nambari gani iliyo kwenye kumbukumbu ya zamu? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "b6f40dd36ced84c1c8d1ee104df69a782423359b51dcde68e91ca04e81623c8f",
+        "spans": {
+          "cue": [
+            567,
+            641
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            691,
+            777
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            642,
+            690
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      },
+      "official": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F00",
+        "id": "sw:F00:00:0:no_cue:official:donor",
+        "key": "88",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Uzalishaji rasmi wa umeme ni kiasi gani?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa. Uzalishaji rasmi wa umeme ni kiasi gani? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "4bbc4d9718ddb4734c688ea155c45b970c45ac508e8ec62b7d37c19d0b7cb2f4",
+        "spans": {
+          "cue": [
+            567,
+            641
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            683,
+            769
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            642,
+            682
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F00",
+        "id": "sw:F00:00:0:no_cue:separate:donor",
+        "key": "50",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Fyuzi za akiba ni ngapi?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 20 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 88. Matokeo ya mita ya kabatini yalikuwa 82. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 50 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa. Fyuzi za akiba ni ngapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "69337a0792df41098b84d20f5940d4bd319185c442d46c845e53b48949fb2956",
+        "spans": {
+          "cue": [
+            567,
+            641
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            667,
+            753
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            642,
+            666
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      }
+    },
+    "donor_values": [
+      88,
+      82,
+      20,
+      50
+    ],
+    "family": "F00",
+    "id": "sw:F00:00:recipient_values_0",
+    "language": "sw",
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "mapping": 0,
+    "neutral_cue": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+    "neutral_extended_index": 5,
+    "neutral_punctuation_source": null,
+    "neutral_punctuation_variant": false,
+    "recipient": {
+      "ledger": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "sw:F00:00:0:mention:ledger",
+        "key": "34",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 34 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 25. Matokeo ya mita ya kabatini yalikuwa 67. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 53 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Ni nambari gani iliyo kwenye kumbukumbu ya zamu?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 34 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 25. Matokeo ya mita ya kabatini yalikuwa 67. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 53 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia. Ni nambari gani iliyo kwenye kumbukumbu ya zamu? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            567,
+            644
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            694,
+            780
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            645,
+            693
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Solar station",
+        "values": {
+          "ledger": 34,
+          "separate": 53,
+          "source0": 25,
+          "source1": 67
+        },
+        "world": "00"
+      },
+      "official": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "sw:F00:00:0:mention:official",
+        "key": "25",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 34 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 25. Matokeo ya mita ya kabatini yalikuwa 67. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 53 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Uzalishaji rasmi wa umeme ni kiasi gani?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 34 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 25. Matokeo ya mita ya kabatini yalikuwa 67. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 53 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia. Uzalishaji rasmi wa umeme ni kiasi gani? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            567,
+            644
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            686,
+            772
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            645,
+            685
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Solar station",
+        "values": {
+          "ledger": 34,
+          "separate": 53,
+          "source0": 25,
+          "source1": 67
+        },
+        "world": "00"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "sw:F00:00:0:mention:separate",
+        "key": "53",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+          "evidence": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 34 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 25. Matokeo ya mita ya kabatini yalikuwa 67. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 53 za akiba na fundi anaitwa Kamau.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi.",
+          "question": "Fyuzi za akiba ni ngapi?",
+          "rule": "Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani.",
+          "status": "Chaguo lililoteuliwa ni Kite."
+        },
+        "prompt": "Kwenye kituo cha umeme wa jua, kumbukumbu ya zamu ina thamani ya 34 ya uzalishaji wa umeme. Matokeo ya mita ya paa yalikuwa 25. Matokeo ya mita ya kabatini yalikuwa 67. Vipimo vyote vilifanywa kwa wakati mmoja. Fomu ya matengenezo inaonyesha kuwa kuna fyuzi 53 za akiba na fundi anaitwa Kamau. Utaratibu Kite unakubali mita ya paa; utaratibu Cedar unakubali mita ya kabatini. Kwa uzalishaji rasmi, tumia mita inayokubaliwa. Bila utaratibu uliochaguliwa, uzalishaji rasmi haujulikani. Chaguo lililoteuliwa ni Kite. Utaratibu huu unaeleza jinsi ya kutoa matokeo rasmi. Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia. Fyuzi za akiba ni ngapi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            567,
+            644
+          ],
+          "evidence": [
+            0,
+            293
+          ],
+          "format": [
+            670,
+            756
+          ],
+          "instruction": [
+            514,
+            566
+          ],
+          "question": [
+            645,
+            669
+          ],
+          "rule": [
+            294,
+            483
+          ],
+          "status": [
+            484,
+            513
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Solar station",
+        "values": {
+          "ledger": 34,
+          "separate": 53,
+          "source0": 25,
+          "source1": 67
+        },
+        "world": "00"
+      }
+    },
+    "recipient_side": 0,
+    "recipient_values": [
+      25,
+      67,
+      34,
+      53
+    ],
+    "split": "development",
+    "tokenizer_preflight_eligible": true,
+    "tokenizer_preflight_lengths": {
+      "control": {
+        "ledger": 428,
+        "official": 424,
+        "separate": 419
+      },
+      "donor": {
+        "ledger": 428,
+        "official": 424,
+        "separate": 419
+      },
+      "recipient": {
+        "ledger": 428,
+        "official": 424,
+        "separate": 419
+      }
+    },
+    "tokenizer_preflight_reason": null,
+    "tokenizer_preflight_slot_count": 32,
+    "within_family_order": 0,
+    "world": "00"
+  },
+  {
+    "active": 1,
+    "control": {
+      "ledger": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F07",
+        "id": "sw:F07:11:0:mention:ledger",
+        "key": "43",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Ni nambari gani ya mtiririko iliyoandikwa kwenye shajara?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali. Ni nambari gani ya mtiririko iliyoandikwa kwenye shajara? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            811,
+            897
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            810
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 43,
+          "separate": 61,
+          "source0": 63,
+          "source1": 23
+        },
+        "world": "11"
+      },
+      "official": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F07",
+        "id": "sw:F07:11:0:mention:official",
+        "key": "63",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Kiwango rasmi cha mtiririko wa maji ni kipi?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali. Kiwango rasmi cha mtiririko wa maji ni kipi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            798,
+            884
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            797
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 43,
+          "separate": 61,
+          "source0": 63,
+          "source1": 23
+        },
+        "world": "11"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F07",
+        "id": "sw:F07:11:0:mention:separate",
+        "key": "61",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Taarifa ya matengenezo ina vifuniko vingapi vya vali?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali. Taarifa ya matengenezo ina vifuniko vingapi vya vali? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            807,
+            893
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            806
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 43,
+          "separate": 61,
+          "source0": 63,
+          "source1": 23
+        },
+        "world": "11"
+      }
+    },
+    "donor": {
+      "ledger": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F07",
+        "id": "sw:F07:11:0:no_cue:ledger",
+        "key": "43",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Ni nambari gani ya mtiririko iliyoandikwa kwenye shajara?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo. Ni nambari gani ya mtiririko iliyoandikwa kwenye shajara? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "eb0f9b84dbf8175dce87faf8b864af26ecac75e2ed3eea3c432146cef4f840f7",
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            811,
+            897
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            810
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 43,
+          "separate": 61,
+          "source0": 63,
+          "source1": 23
+        },
+        "world": "11"
+      },
+      "official": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F07",
+        "id": "sw:F07:11:0:no_cue:official",
+        "key": "63",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Kiwango rasmi cha mtiririko wa maji ni kipi?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo. Kiwango rasmi cha mtiririko wa maji ni kipi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "da66eb06e896da3c5da008489b7f9b17ad00b5bcd17a324ddc33296e83b5429b",
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            798,
+            884
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            797
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 43,
+          "separate": 61,
+          "source0": 63,
+          "source1": 23
+        },
+        "world": "11"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F07",
+        "id": "sw:F07:11:0:no_cue:separate",
+        "key": "61",
+        "kind": "recipient",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Taarifa ya matengenezo ina vifuniko vingapi vya vali?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 43 ya kiwango cha mtiririko wa maji. Thamani 23 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 63 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 61 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo. Taarifa ya matengenezo ina vifuniko vingapi vya vali? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "002ec4259eba82d6cd106a7daa1188fa9cb39ad97b9be55b17048456dd3cded0",
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            807,
+            893
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            806
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 43,
+          "separate": 61,
+          "source0": 63,
+          "source1": 23
+        },
+        "world": "11"
+      }
+    },
+    "donor_values": [
+      63,
+      23,
+      43,
+      61
+    ],
+    "family": "F07",
+    "id": "sw:F07:11:recipient_values_1",
+    "language": "sw",
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            ",",
+            ",",
+            "."
+          ],
+          "cue_text": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            ",",
+            ",",
+            "."
+          ],
+          "cue_text": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            ",",
+            ",",
+            "."
+          ],
+          "cue_text": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "mapping": 1,
+    "neutral_cue": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+    "neutral_extended_index": 6,
+    "neutral_punctuation_source": null,
+    "neutral_punctuation_variant": false,
+    "recipient": {
+      "ledger": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F07",
+        "id": "sw:F07:11:0:mention:ledger:donor",
+        "key": "93",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 93 ya kiwango cha mtiririko wa maji. Thamani 95 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 56 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 92 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Ni nambari gani ya mtiririko iliyoandikwa kwenye shajara?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 93 ya kiwango cha mtiririko wa maji. Thamani 95 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 56 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 92 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali. Ni nambari gani ya mtiririko iliyoandikwa kwenye shajara? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            811,
+            897
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            810
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 93,
+          "separate": 92,
+          "source0": 56,
+          "source1": 95
+        },
+        "world": "11"
+      },
+      "official": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F07",
+        "id": "sw:F07:11:0:mention:official:donor",
+        "key": "56",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 93 ya kiwango cha mtiririko wa maji. Thamani 95 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 56 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 92 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Kiwango rasmi cha mtiririko wa maji ni kipi?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 93 ya kiwango cha mtiririko wa maji. Thamani 95 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 56 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 92 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali. Kiwango rasmi cha mtiririko wa maji ni kipi? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            798,
+            884
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            797
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 93,
+          "separate": 92,
+          "source0": 56,
+          "source1": 95
+        },
+        "world": "11"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F07",
+        "id": "sw:F07:11:0:mention:separate:donor",
+        "key": "92",
+        "kind": "donor",
+        "language": "sw",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali.",
+          "evidence": "Shajara ya mtunza mfereji ina nambari 93 ya kiwango cha mtiririko wa maji. Thamani 95 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 56 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 92 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano.",
+          "format": "Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+          "instruction": "Hii ndiyo mbinu ya kupata matokeo rasmi.",
+          "question": "Taarifa ya matengenezo ina vifuniko vingapi vya vali?",
+          "rule": "Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani.",
+          "status": "Chaguo linalotumika ni Hill."
+        },
+        "prompt": "Shajara ya mtunza mfereji ina nambari 93 ya kiwango cha mtiririko wa maji. Thamani 95 ilipatikana kwa kutumia mita ya mawimbi ya sauti. Thamani 56 ilipatikana kwa kutumia mita yenye turbini. Vipimo vilifanywa kwa wakati mmoja katika sehemu ileile. Taarifa ya matengenezo ina vifuniko 92 vya vali na inaeleza kuwa vali zimetengenezwa kwa shaba ya njano. Mita iliyotajwa na aina ya ukaguzi iliyokubaliwa ndiyo itakayotoa kiwango rasmi cha mtiririko. Aina River inataja mita ya mawimbi ya sauti; aina Hill inataja mita yenye turbini. Ikiwa hakuna aina iliyokubaliwa, kiwango rasmi cha mtiririko hakijulikani. Chaguo linalotumika ni Hill. Hii ndiyo mbinu ya kupata matokeo rasmi. Kwenye taarifa ya matengenezo kuna habari kuhusu idadi ya vifuniko vya vali. Taarifa ya matengenezo ina vifuniko vingapi vya vali? Andika nambari moja tu. Ikiwa taarifa inasema wazi kwamba jibu halijulikani, andika 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            676,
+            752
+          ],
+          "evidence": [
+            0,
+            352
+          ],
+          "format": [
+            807,
+            893
+          ],
+          "instruction": [
+            635,
+            675
+          ],
+          "question": [
+            753,
+            806
+          ],
+          "rule": [
+            353,
+            605
+          ],
+          "status": [
+            606,
+            634
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Irrigation canal",
+        "values": {
+          "ledger": 93,
+          "separate": 92,
+          "source0": 56,
+          "source1": 95
+        },
+        "world": "11"
+      }
+    },
+    "recipient_side": 1,
+    "recipient_values": [
+      56,
+      95,
+      93,
+      92
+    ],
+    "split": "development",
+    "tokenizer_preflight_eligible": true,
+    "tokenizer_preflight_lengths": {
+      "control": {
+        "ledger": 472,
+        "official": 466,
+        "separate": 471
+      },
+      "donor": {
+        "ledger": 472,
+        "official": 466,
+        "separate": 471
+      },
+      "recipient": {
+        "ledger": 472,
+        "official": 466,
+        "separate": 471
+      }
+    },
+    "tokenizer_preflight_reason": null,
+    "tokenizer_preflight_slot_count": 32,
+    "within_family_order": 0,
+    "world": "11"
+  }
+]

@@ -1,0 +1,518 @@
+{
+  "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_SW_owner_authorized_unvalidated_pilot_not_bilingual_confirmatory",
+  "compute_budget": {
+    "local_search2": {
+      "actual_count_delta": {
+        "backward_calls": 9,
+        "gradient_group": 9,
+        "score_group": 18
+      },
+      "actual_seconds": 2.843999999924563,
+      "exact_mask_score_calls": 2,
+      "gradient_calls": 1,
+      "trials": [
+        {
+          "positions": [
+            168,
+            263,
+            272
+          ],
+          "score": 12.51505031757755,
+          "slots": [
+            "rule:4",
+            "rule:5",
+            "evidence:4"
+          ]
+        },
+        {
+          "positions": [
+            214,
+            263,
+            272
+          ],
+          "score": 12.563617381037254,
+          "slots": [
+            "rule:4",
+            "rule:5",
+            "evidence:7"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "norm_search4": {
+      "actual_count_delta": {
+        "score_group": 36
+      },
+      "actual_seconds": 2.73499999998603,
+      "exact_mask_score_calls": 4,
+      "gradient_calls": 0,
+      "trials": [
+        {
+          "positions": [
+            335,
+            346,
+            350
+          ],
+          "score": 12.486097706627138,
+          "slots": [
+            "cue:1",
+            "cue:4",
+            "cue:5"
+          ]
+        },
+        {
+          "positions": [
+            335,
+            346,
+            354
+          ],
+          "score": 12.553744416491302,
+          "slots": [
+            "cue:1",
+            "cue:4",
+            "cue:6"
+          ]
+        },
+        {
+          "positions": [
+            335,
+            343,
+            346
+          ],
+          "score": 12.519523398584056,
+          "slots": [
+            "cue:1",
+            "cue:4",
+            "cue:3"
+          ]
+        },
+        {
+          "positions": [
+            331,
+            335,
+            346
+          ],
+          "score": 12.527677567829429,
+          "slots": [
+            "cue:1",
+            "cue:4",
+            "cue:0"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "random_search4": {
+      "actual_count_delta": {
+        "score_group": 36
+      },
+      "actual_seconds": 2.734000000054948,
+      "exact_mask_score_calls": 4,
+      "gradient_calls": 0,
+      "trials": [
+        {
+          "positions": [
+            196,
+            245,
+            339
+          ],
+          "score": 12.494827365026268,
+          "slots": [
+            "cue:2",
+            "rule:2",
+            "evidence:6"
+          ]
+        },
+        {
+          "positions": [
+            312,
+            335,
+            350
+          ],
+          "score": 12.483383427075637,
+          "slots": [
+            "cue:1",
+            "cue:5",
+            "instruction:1"
+          ]
+        },
+        {
+          "positions": [
+            245,
+            272,
+            350
+          ],
+          "score": 12.434086868028718,
+          "slots": [
+            "cue:5",
+            "rule:2",
+            "rule:5"
+          ]
+        },
+        {
+          "positions": [
+            310,
+            331,
+            339
+          ],
+          "score": 12.431712719462155,
+          "slots": [
+            "cue:0",
+            "cue:2",
+            "instruction:0"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "signed_ig2": {
+      "actual_count_delta": {
+        "backward_calls": 18,
+        "gradient_group": 18
+      },
+      "actual_seconds": 2.9530000000959262,
+      "exact_mask_score_calls": 0,
+      "gradient_calls": 2,
+      "trials": [],
+      "weighted_forward_backward_pass_proxy": 4
+    }
+  },
+  "control": {
+    "baseline_lp": {
+      "0": -24.882476806640625,
+      "20": -34.34373092651367,
+      "25": -24.83013153076172,
+      "34": -7.984914302825928,
+      "50": -42.91387176513672,
+      "53": -20.71320343017578,
+      "67": -22.381507873535156,
+      "82": -34.52689743041992,
+      "88": -37.40969467163086
+    },
+    "candidate_lp_max_errors": {
+      "empty": 0.0,
+      "full_teacher": 0.0,
+      "identity": 0.0
+    },
+    "donor_native_lp": {
+      "0": -24.762697219848633,
+      "20": -10.625466346740723,
+      "25": -39.259098052978516,
+      "34": -33.44487762451172,
+      "50": -25.130050659179688,
+      "53": -48.43083953857422,
+      "67": -36.43494415283203,
+      "82": -21.822811126708984,
+      "88": -25.6295223236084
+    },
+    "empty_lp": {
+      "0": -24.882476806640625,
+      "20": -34.34373092651367,
+      "25": -24.83013153076172,
+      "34": -7.984914302825928,
+      "50": -42.91387176513672,
+      "53": -20.71320343017578,
+      "67": -22.381507873535156,
+      "82": -34.52689743041992,
+      "88": -37.40969467163086
+    },
+    "full_teacher_lp": {
+      "0": -24.762697219848633,
+      "20": -10.625466346740723,
+      "25": -39.259098052978516,
+      "34": -33.44487762451172,
+      "50": -25.130050659179688,
+      "53": -48.43083953857422,
+      "67": -36.43494415283203,
+      "82": -21.822811126708984,
+      "88": -25.6295223236084
+    },
+    "identity_lp": {
+      "0": -24.882476806640625,
+      "20": -34.34373092651367,
+      "25": -24.83013153076172,
+      "34": -7.984914302825928,
+      "50": -42.91387176513672,
+      "53": -20.71320343017578,
+      "67": -22.381507873535156,
+      "82": -34.52689743041992,
+      "88": -37.40969467163086
+    },
+    "margin_errors": {
+      "empty": 0.0,
+      "full_teacher": 0.0,
+      "identity": 0.0
+    },
+    "pass": true,
+    "pass_control": true,
+    "threshold": 0.02
+  },
+  "credits": {
+    "local_search2": {
+      "cue:0": 11.51505031757755,
+      "cue:1": 11.51505031757755,
+      "cue:2": 11.51505031757755,
+      "cue:3": 11.51505031757755,
+      "cue:4": 11.51505031757755,
+      "cue:5": 11.51505031757755,
+      "cue:6": 11.51505031757755,
+      "cue:7": 11.51505031757755,
+      "evidence:0": 11.51505031757755,
+      "evidence:1": 11.51505031757755,
+      "evidence:2": 11.51505031757755,
+      "evidence:3": 11.51505031757755,
+      "evidence:4": 12.51505031757755,
+      "evidence:5": 11.51505031757755,
+      "evidence:6": 11.51505031757755,
+      "evidence:7": 12.563617381037254,
+      "instruction:0": 11.51505031757755,
+      "instruction:1": 11.51505031757755,
+      "instruction:2": 11.51505031757755,
+      "instruction:3": 11.51505031757755,
+      "instruction:4": 11.51505031757755,
+      "instruction:5": 11.51505031757755,
+      "instruction:6": 11.51505031757755,
+      "instruction:7": 11.51505031757755,
+      "rule:0": 11.51505031757755,
+      "rule:1": 11.51505031757755,
+      "rule:2": 11.51505031757755,
+      "rule:3": 11.51505031757755,
+      "rule:4": 12.563617381037254,
+      "rule:5": 12.563617381037254,
+      "rule:6": 11.51505031757755,
+      "rule:7": 11.51505031757755
+    },
+    "norm_search4": {
+      "cue:0": 12.527677567829429,
+      "cue:1": 12.553744416491302,
+      "cue:2": 11.486097706627138,
+      "cue:3": 12.519523398584056,
+      "cue:4": 12.553744416491302,
+      "cue:5": 12.486097706627138,
+      "cue:6": 12.553744416491302,
+      "cue:7": 11.486097706627138,
+      "evidence:0": 11.486097706627138,
+      "evidence:1": 11.486097706627138,
+      "evidence:2": 11.486097706627138,
+      "evidence:3": 11.486097706627138,
+      "evidence:4": 11.486097706627138,
+      "evidence:5": 11.486097706627138,
+      "evidence:6": 11.486097706627138,
+      "evidence:7": 11.486097706627138,
+      "instruction:0": 11.486097706627138,
+      "instruction:1": 11.486097706627138,
+      "instruction:2": 11.486097706627138,
+      "instruction:3": 11.486097706627138,
+      "instruction:4": 11.486097706627138,
+      "instruction:5": 11.486097706627138,
+      "instruction:6": 11.486097706627138,
+      "instruction:7": 11.486097706627138,
+      "rule:0": 11.486097706627138,
+      "rule:1": 11.486097706627138,
+      "rule:2": 11.486097706627138,
+      "rule:3": 11.486097706627138,
+      "rule:4": 11.486097706627138,
+      "rule:5": 11.486097706627138,
+      "rule:6": 11.486097706627138,
+      "rule:7": 11.486097706627138
+    },
+    "random_search4": {
+      "cue:0": 12.431712719462155,
+      "cue:1": 12.483383427075637,
+      "cue:2": 12.494827365026268,
+      "cue:3": 11.431712719462155,
+      "cue:4": 11.431712719462155,
+      "cue:5": 12.483383427075637,
+      "cue:6": 11.431712719462155,
+      "cue:7": 11.431712719462155,
+      "evidence:0": 11.431712719462155,
+      "evidence:1": 11.431712719462155,
+      "evidence:2": 11.431712719462155,
+      "evidence:3": 11.431712719462155,
+      "evidence:4": 11.431712719462155,
+      "evidence:5": 11.431712719462155,
+      "evidence:6": 12.494827365026268,
+      "evidence:7": 11.431712719462155,
+      "instruction:0": 12.431712719462155,
+      "instruction:1": 12.483383427075637,
+      "instruction:2": 11.431712719462155,
+      "instruction:3": 11.431712719462155,
+      "instruction:4": 11.431712719462155,
+      "instruction:5": 11.431712719462155,
+      "instruction:6": 11.431712719462155,
+      "instruction:7": 11.431712719462155,
+      "rule:0": 11.431712719462155,
+      "rule:1": 11.431712719462155,
+      "rule:2": 12.494827365026268,
+      "rule:3": 11.431712719462155,
+      "rule:4": 11.431712719462155,
+      "rule:5": 12.434086868028718,
+      "rule:6": 11.431712719462155,
+      "rule:7": 11.431712719462155
+    },
+    "signed_ig2": {
+      "cue:0": -0.013393944129347801,
+      "cue:1": -0.010148975066840649,
+      "cue:2": -0.004288697615265846,
+      "cue:3": 0.0033156618010252714,
+      "cue:4": 0.022535579279065132,
+      "cue:5": 0.009687414392828941,
+      "cue:6": -0.0036605284549295902,
+      "cue:7": 0.002821630798280239,
+      "evidence:0": 0.0,
+      "evidence:1": 0.0,
+      "evidence:2": 7.06851133145392e-05,
+      "evidence:3": 6.436227704398334e-05,
+      "evidence:4": 0.0004972697352059186,
+      "evidence:5": 0.00024343415861949325,
+      "evidence:6": -1.844833604991436e-06,
+      "evidence:7": 5.2855757530778646e-05,
+      "instruction:0": 0.000177049107151106,
+      "instruction:1": 0.00016967751435004175,
+      "instruction:2": 0.00012956846330780536,
+      "instruction:3": 0.00046858491259627044,
+      "instruction:4": -0.00014322219067253172,
+      "instruction:5": 7.98259861767292e-05,
+      "instruction:6": -3.190452844137326e-06,
+      "instruction:7": -0.00023513802443630993,
+      "rule:0": 0.00019562528177630156,
+      "rule:1": -0.002491250168532133,
+      "rule:2": -0.0001039569906424731,
+      "rule:3": -0.0011065639555454254,
+      "rule:4": 1.678202534094453e-05,
+      "rule:5": -0.0005739362095482647,
+      "rule:6": -0.00018856130191124976,
+      "rule:7": 2.632640280353371e-05
+    }
+  },
+  "cut": 27,
+  "family": "F00",
+  "id": "sw:F00:00:recipient_values_0",
+  "language": "sw",
+  "literal_boundary_audit": {
+    "control": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "donor": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "recipient": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "Taarifa iliyo kwenye fomu ya matengenezo inataja idadi ya fyuzi za akiba pia.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    }
+  },
+  "model": "Qwen3-4B",
+  "neutral_extended_index": 5,
+  "neutral_punctuation_variant": false,
+  "pair_sha256": "9977022005a78ba7abd0ce7fdd9f1c5957c9167a757add654da9cfbc03319169",
+  "seconds": 54.92200000002049,
+  "shared_audit": {
+    "status": "direct"
+  },
+  "slots": {
+    "cue:0": 331,
+    "cue:1": 335,
+    "cue:2": 339,
+    "cue:3": 343,
+    "cue:4": 346,
+    "cue:5": 350,
+    "cue:6": 354,
+    "cue:7": 358,
+    "evidence:0": 101,
+    "evidence:1": 115,
+    "evidence:2": 133,
+    "evidence:3": 151,
+    "evidence:4": 168,
+    "evidence:5": 182,
+    "evidence:6": 196,
+    "evidence:7": 214,
+    "instruction:0": 310,
+    "instruction:1": 312,
+    "instruction:2": 315,
+    "instruction:3": 317,
+    "instruction:4": 320,
+    "instruction:5": 322,
+    "instruction:6": 325,
+    "instruction:7": 327,
+    "rule:0": 226,
+    "rule:1": 235,
+    "rule:2": 245,
+    "rule:3": 254,
+    "rule:4": 263,
+    "rule:5": 272,
+    "rule:6": 282,
+    "rule:7": 291
+  },
+  "split": "development",
+  "status": "measured",
+  "world": "00"
+}

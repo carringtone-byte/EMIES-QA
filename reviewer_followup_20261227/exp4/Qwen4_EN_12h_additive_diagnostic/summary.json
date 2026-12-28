@@ -1,0 +1,2914 @@
+{
+  "by_seed": [
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "local_search2",
+        "101"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "local_search2",
+        "17"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "local_search2",
+        "29"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "local_search2",
+        "43"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "local_search2",
+        "71"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 2,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        },
+        "F02": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 2,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "local_search2",
+        "greedy"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 2
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "norm_search4",
+        "101"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "norm_search4",
+        "17"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "norm_search4",
+        "29"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "norm_search4",
+        "43"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "norm_search4",
+        "71"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 2,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        },
+        "F02": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 2,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "norm_search4",
+        "greedy"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 2
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "random_search4",
+        "101"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "random_search4",
+        "17"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "random_search4",
+        "29"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "random_search4",
+        "43"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "random_search4",
+        "71"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 2,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        },
+        "F02": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 2,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "random_search4",
+        "greedy"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 2
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "signed_ig2",
+        "101"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "signed_ig2",
+        "17"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "signed_ig2",
+        "29"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "signed_ig2",
+        "43"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 1,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "signed_ig2",
+        "71"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 1
+    },
+    {
+      "conditional_n": 2,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        },
+        "F02": {
+          "donor_leak": 0,
+          "eligible": 1,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 1,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 2,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "signed_ig2",
+        "greedy"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 2
+    }
+  ],
+  "development_attempted": 2,
+  "development_measured": 2,
+  "exclusions": [],
+  "heldout_attempted": 2,
+  "heldout_measured_families": 2,
+  "note": "Two development/two heldout pilot families; no population claim; seed robustness only first registered heldout family. Complete outcomes and raw partial operations stored separately. Physical compute not assumed equal from theoretical pass budget.",
+  "paired_selectors": [
+    {
+      "common_trials": 2,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "local_search2",
+        "norm_search4"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "greedy"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 2,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "local_search2",
+        "random_search4"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "greedy"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 2,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "local_search2",
+        "signed_ig2"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "greedy"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 2,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "norm_search4",
+        "random_search4"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "greedy"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 2,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "norm_search4",
+        "signed_ig2"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "greedy"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 2,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 2,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "random_search4",
+        "signed_ig2"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "greedy"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 5,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "local_search2",
+        "norm_search4"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "sampling"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 5,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "local_search2",
+        "random_search4"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "sampling"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 5,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "local_search2",
+        "signed_ig2"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "sampling"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 5,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "norm_search4",
+        "random_search4"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "sampling"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 5,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "norm_search4",
+        "signed_ig2"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "sampling"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    },
+    {
+      "common_trials": 5,
+      "conditional_recovery_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "joint_contrast": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "methods": [
+        "random_search4",
+        "signed_ig2"
+      ],
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "sampling"
+      ],
+      "strict_recovery_contrast": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      }
+    }
+  ],
+  "pooled_sampling_seeds_by_family": [
+    {
+      "conditional_n": 5,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 5,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 5,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "local_search2"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 5
+    },
+    {
+      "conditional_n": 5,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 5,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 5,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "norm_search4"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 5
+    },
+    {
+      "conditional_n": 5,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 5,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 5,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "random_search4"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 5
+    },
+    {
+      "conditional_n": 5,
+      "conditional_recovery": 0.0,
+      "family_level": {
+        "baseline_joint": 0,
+        "baseline_ledger": 0,
+        "donor_leak": 0,
+        "eligible": 1,
+        "interference_eligible": 0,
+        "mention_donor_joint": 0,
+        "neutral_donor_joint": 0,
+        "neutral_recipient_joint": 0,
+        "official_collateral": 0,
+        "patched_joint": 0,
+        "patched_ledger": 0,
+        "same_condition_donor_leak": 0,
+        "same_condition_joint": 0,
+        "same_condition_official_collateral": 0,
+        "same_condition_selective_recovery": 0,
+        "same_condition_separate_collateral": 0,
+        "same_condition_strict_recovery": 0,
+        "selective_recovery": 0,
+        "separate_collateral": 0,
+        "strict_selective_recovery": 0
+      },
+      "family_mean_conditional_recovery": 0.0,
+      "family_results": {
+        "F01": {
+          "donor_leak": 0,
+          "eligible": 5,
+          "joint_delta": 0,
+          "joint_vs_same_condition": 0,
+          "n": 5,
+          "recovery": 0.0,
+          "same_condition_recovery": 0.0,
+          "strict_n": 0,
+          "strict_recovery": null,
+          "strict_same_condition_recovery": null
+        }
+      },
+      "n_families": 1,
+      "paired_joint_effect": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_joint_vs_same_condition": {
+        "ci95": [
+          0,
+          0
+        ],
+        "mean": 0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_selective_recovery_vs_same_condition": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n": 1,
+        "p_signflip": 1.0
+      },
+      "paired_strict_recovery_vs_same_condition": {
+        "ci95": null,
+        "mean": null,
+        "n": 0,
+        "p_signflip": null
+      },
+      "recovered_n": 0,
+      "stratum": [
+        "Qwen3-4B",
+        "en",
+        "signed_ig2"
+      ],
+      "strict_conditional_recovery": null,
+      "strict_interference_eligible_n": 0,
+      "strict_recovered_n": 0,
+      "trials": 5
+    }
+  ],
+  "raw_rows": 28,
+  "registered": {
+    "development": [
+      "en:F00:00:recipient_values_0",
+      "en:F03:11:recipient_values_1"
+    ],
+    "heldout": [
+      "en:F01:10:recipient_values_1",
+      "en:F02:01:recipient_values_0"
+    ]
+  },
+  "scope": "prospective_EN_only_pilot_not_bilingual_confirmatory",
+  "status": {
+    "note": "registered pilot battery attempted, not full E4",
+    "state": "complete"
+  }
+}

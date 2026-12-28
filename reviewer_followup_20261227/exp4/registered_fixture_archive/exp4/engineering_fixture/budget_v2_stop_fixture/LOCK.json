@@ -1,0 +1,52 @@
+{
+  "attribution_scope": "one late cut; two development and two held-out families fixed before outcomes; not generalized",
+  "created_utc": "2026-12-27T20:44:06.596445+00:00",
+  "cut_rule": "floor(3*n_layers/4), bounded to last layer input",
+  "heldout_access": "not read by selection, no heldout full-swap effect or score informs any policy",
+  "language": "en",
+  "methods": [
+    "signed_ig2",
+    "local_search2",
+    "norm_search4",
+    "random_search4"
+  ],
+  "model_label": "RandomQwen3-fixture",
+  "model_path": "C:\\Users\\researcher\\Documents\\GitHub\\ACME-Paper-III\\reviewer_followup_20261227\\exp4\\engineering_fixture\\model",
+  "nodes": 2,
+  "review_scope": "EN independently authored, source+neutral variants unreviewed as new-family bilingual material; no SW inference or human review claim",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "seeds_on_family": "F01",
+  "selected": {
+    "development": [
+      "ENGINEERING:F00"
+    ],
+    "heldout": [
+      "ENGINEERING:F01"
+    ]
+  },
+  "source_deck_sha256": "41f214f987b187c2e964b9cb64cecf146a756916756e03041279bebab4cae638",
+  "source_sha256": {
+    "exp3\\benchmark_native_offload.py": "8a051ed3c5b241d9ac9c7db9f920aaad3ae7bade9640e5238cba1caa525e2484",
+    "exp3\\native_runner.py": "ebd236cc91988eff1bc49c600889e69c82a87cbbf6c6f83658031d1c3ef9b001",
+    "exp4\\budget_exp4.py": "6d8941472e2d9adbcf6da220c6410c01c9908f5a4f5cdf8ecbd01f49f41b931e",
+    "exp4\\prospective_core.py": "2d0509c4afc668c29f8e1d3cc4a24d179c0f5cf3a50f9a76fa8db8fdfe46acbe",
+    "exp4\\run_exp4.py": "52aa182a6f11b557c8abc640fff4fe754ddaa252dcfe94d41f5e1fe7598495fd",
+    "exp4\\shared_prefix_gradient.py": "8261511ea85431c462024abf71c6936a57d66b7ce87fe699c40625016982f68c"
+  },
+  "split_sha256": {
+    "development": "3eaf79544151e8edf87123348e1740cd1380a3f7b3cbc3ce691470990d4dc05e",
+    "heldout": "fe7639fabe88f5be64e7a0cd3ce81aff95e1986b0c0f098b91ffedd53cbb246b"
+  },
+  "status": "fixture_only",
+  "terminal_score": "log P(recipient answer+EOS) - logsumexp P(each of 8 rivals+EOS)",
+  "token_budget": 3,
+  "version": "E4-12H-PROSPECTIVE-PILOT-v2",
+  "weighted_pass_budget": 4,
+  "weights_pin_manifest_sha256": null
+}

@@ -1,0 +1,285 @@
+[
+  {
+    "family": "F00",
+    "language": "sw",
+    "candidate_index": 5,
+    "selected_cue": "Kwenye fomu ya matengenezo pia kuna taarifa nyingine tofauti iliyoandikwa.",
+    "reference_neutral": "Taarifa iliyo kwenye fomu ya matengenezo ina habari nyingine pia.",
+    "models": [
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F00",
+    "language": "sw",
+    "candidate_index": 15,
+    "selected_cue": "Kwenye fomu ya matengenezo pia imeandikwa taarifa nyingine tofauti, kama sehemu ya taarifa zilizotolewa.",
+    "reference_neutral": "Taarifa iliyo kwenye fomu ya matengenezo ina habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F01",
+    "language": "en",
+    "candidate_index": 4,
+    "selected_cue": "Another item of information is also recorded in the staff notice.",
+    "reference_neutral": "There is another recorded fact in the staff notice.",
+    "models": [
+      "Tiny Aya native tokenizer",
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F01",
+    "language": "sw",
+    "candidate_index": 5,
+    "selected_cue": "Kwenye tangazo la wafanyakazi pia kuna taarifa nyingine tofauti iliyoandikwa.",
+    "reference_neutral": "Kwenye tangazo la wafanyakazi, kuna taarifa nyingine.",
+    "models": [
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F01",
+    "language": "sw",
+    "candidate_index": 16,
+    "selected_cue": "Katika taarifa hizi zilizotolewa, habari nyingine tofauti pia imeandikwa kwenye tangazo la wafanyakazi.",
+    "reference_neutral": "Kwenye tangazo la wafanyakazi, kuna taarifa nyingine.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F02",
+    "language": "sw",
+    "candidate_index": 13,
+    "selected_cue": "Kwenye karatasi ya orodha pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+    "reference_neutral": "Taarifa tofauti imetolewa kwenye karatasi ya orodha.",
+    "models": [
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F04",
+    "language": "sw",
+    "candidate_index": 13,
+    "selected_cue": "Kwenye hati ya shughuli pia kuna taarifa nyingine ambayo ni tofauti na taarifa hizi.",
+    "reference_neutral": "Taarifa iliyo kwenye hati ya shughuli ina habari nyingine pia.",
+    "models": [
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F04",
+    "language": "sw",
+    "candidate_index": 19,
+    "selected_cue": "Kuna taarifa nyingine tofauti iliyoandikwa kwenye hati ya shughuli, ambayo pia ni sehemu ya taarifa zilizotolewa hapa.",
+    "reference_neutral": "Taarifa iliyo kwenye hati ya shughuli ina habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F05",
+    "language": "sw",
+    "candidate_index": 4,
+    "selected_cue": "Katika hati ya upakiaji, taarifa nyingine tofauti pia imetolewa.",
+    "reference_neutral": "Kwenye hati ya upakiaji, kuna taarifa nyingine.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F06",
+    "language": "sw",
+    "candidate_index": 7,
+    "selected_cue": "Kando na taarifa hizo, taarifa nyingine imeandikwa kwenye orodha ya ufungashaji.",
+    "reference_neutral": "Taarifa tofauti imetolewa kwenye orodha ya ufungashaji.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F07",
+    "language": "sw",
+    "candidate_index": 6,
+    "selected_cue": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye taarifa ya matengenezo.",
+    "reference_neutral": "Kwenye taarifa ya matengenezo kuna habari nyingine pia.",
+    "models": [
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F07",
+    "language": "sw",
+    "candidate_index": 8,
+    "selected_cue": "Kwenye taarifa ya matengenezo kuna taarifa nyingine tofauti iliyoandikwa humo pia.",
+    "reference_neutral": "Kwenye taarifa ya matengenezo kuna habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F08",
+    "language": "sw",
+    "candidate_index": 6,
+    "selected_cue": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye karatasi ya tukio.",
+    "reference_neutral": "Taarifa iliyo kwenye karatasi ya tukio ina habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F09",
+    "language": "en",
+    "candidate_index": 4,
+    "selected_cue": "Another item of information is also recorded in the observation sheet.",
+    "reference_neutral": "There is another recorded fact in the observation sheet.",
+    "models": [
+      "Tiny Aya native tokenizer",
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F09",
+    "language": "sw",
+    "candidate_index": 8,
+    "selected_cue": "Kwenye karatasi ya uchunguzi kuna taarifa nyingine tofauti iliyoandikwa humo pia.",
+    "reference_neutral": "Kwenye karatasi ya uchunguzi, kuna taarifa nyingine.",
+    "models": [
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F09",
+    "language": "sw",
+    "candidate_index": 15,
+    "selected_cue": "Kwenye karatasi ya uchunguzi pia imeandikwa taarifa nyingine tofauti, kama sehemu ya taarifa zilizotolewa.",
+    "reference_neutral": "Kwenye karatasi ya uchunguzi, kuna taarifa nyingine.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F10",
+    "language": "sw",
+    "candidate_index": 1,
+    "selected_cue": "Kwenye fomu ya usaidizi kuna habari nyingine pia iliyoandikwa.",
+    "reference_neutral": "Taarifa tofauti imetolewa kwenye fomu ya usaidizi.",
+    "models": [
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F10",
+    "language": "sw",
+    "candidate_index": 6,
+    "selected_cue": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye fomu ya usaidizi.",
+    "reference_neutral": "Taarifa tofauti imetolewa kwenye fomu ya usaidizi.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F11",
+    "language": "sw",
+    "candidate_index": 4,
+    "selected_cue": "Katika taarifa ya vifaa, taarifa nyingine tofauti pia imetolewa.",
+    "reference_neutral": "Kwenye taarifa ya vifaa kuna habari nyingine pia.",
+    "models": [
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F11",
+    "language": "sw",
+    "candidate_index": 8,
+    "selected_cue": "Kwenye taarifa ya vifaa kuna taarifa nyingine tofauti iliyoandikwa humo pia.",
+    "reference_neutral": "Kwenye taarifa ya vifaa kuna habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F12",
+    "language": "sw",
+    "candidate_index": 15,
+    "selected_cue": "Kwenye kumbukumbu ya utunzaji pia imeandikwa taarifa nyingine tofauti, kama sehemu ya taarifa zilizotolewa.",
+    "reference_neutral": "Taarifa iliyo kwenye kumbukumbu ya utunzaji ina habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F13",
+    "language": "sw",
+    "candidate_index": 4,
+    "selected_cue": "Katika hati ya usafirishaji, taarifa nyingine tofauti pia imetolewa.",
+    "reference_neutral": "Kwenye hati ya usafirishaji, kuna taarifa nyingine.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F14",
+    "language": "sw",
+    "candidate_index": 15,
+    "selected_cue": "Kwenye kadi ya usafi pia imeandikwa taarifa nyingine tofauti, kama sehemu ya taarifa zilizotolewa.",
+    "reference_neutral": "Taarifa tofauti imetolewa kwenye kadi ya usafi.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F15",
+    "language": "sw",
+    "candidate_index": 6,
+    "selected_cue": "Taarifa nyingine, tofauti na hizo, imeandikwa kwenye orodha ya usalama.",
+    "reference_neutral": "Kwenye orodha ya usalama kuna habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer",
+      "Qwen3-1.7B tokenizer proxy (not 4B weights)"
+    ]
+  },
+  {
+    "family": "F16",
+    "language": "sw",
+    "candidate_index": 16,
+    "selected_cue": "Katika taarifa hizi zilizotolewa, habari nyingine tofauti pia imeandikwa kwenye orodha ya maonyesho.",
+    "reference_neutral": "Taarifa iliyo kwenye orodha ya maonyesho ina habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F17",
+    "language": "sw",
+    "candidate_index": 4,
+    "selected_cue": "Katika tangazo la gati, taarifa nyingine tofauti pia imetolewa.",
+    "reference_neutral": "Kwenye tangazo la gati, kuna taarifa nyingine.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F18",
+    "language": "sw",
+    "candidate_index": 16,
+    "selected_cue": "Katika taarifa hizi zilizotolewa, habari nyingine tofauti pia imeandikwa kwenye karatasi ya kupanga posta.",
+    "reference_neutral": "Taarifa tofauti imetolewa kwenye karatasi ya kupanga posta.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  },
+  {
+    "family": "F19",
+    "language": "sw",
+    "candidate_index": 8,
+    "selected_cue": "Kwenye kadi ya mwangalizi kuna taarifa nyingine tofauti iliyoandikwa humo pia.",
+    "reference_neutral": "Kwenye kadi ya mwangalizi kuna habari nyingine pia.",
+    "models": [
+      "Tiny Aya native tokenizer"
+    ]
+  }
+]

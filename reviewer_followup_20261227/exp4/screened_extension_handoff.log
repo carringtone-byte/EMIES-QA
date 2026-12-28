@@ -1,0 +1,4 @@
+worker en 7916
+exit en 0
+worker sw 4644
+exit sw 0

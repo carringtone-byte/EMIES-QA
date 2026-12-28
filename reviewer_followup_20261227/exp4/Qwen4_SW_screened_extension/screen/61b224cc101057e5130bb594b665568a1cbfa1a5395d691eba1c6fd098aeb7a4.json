@@ -1,0 +1,130 @@
+{
+  "baselines": {
+    "donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          17,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "21",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "21",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "43",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "recipient": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "49",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "abstain",
+        "correct": false,
+        "ids": [
+          15,
+          151645
+        ],
+        "parsed": true,
+        "raw": "0",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "recipient_neutral": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "49",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "abstain",
+        "correct": false,
+        "ids": [
+          15,
+          151645
+        ],
+        "parsed": true,
+        "raw": "0",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    }
+  },
+  "eligible": false,
+  "family": "F09",
+  "id": "sw:F09:10:recipient_values_1",
+  "pair_sha256": "44bf622fb2a7c6506fdfb83dd27e89fbf75ffc6315f9b7e021a008bfbd35e696",
+  "world": "10"
+}

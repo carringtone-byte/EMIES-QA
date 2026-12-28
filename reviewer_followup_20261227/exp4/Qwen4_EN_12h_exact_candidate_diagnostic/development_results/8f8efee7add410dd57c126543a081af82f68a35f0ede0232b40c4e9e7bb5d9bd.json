@@ -1,0 +1,163 @@
+{
+  "analysis_scope": "FP16_WITHIN_RUNTIME_DIAGNOSTIC_ONLY; prospective_EN_only_pilot_not_bilingual_confirmatory",
+  "control": {
+    "baseline_lp": {
+      "0": -29.965267181396484,
+      "20": -56.97499084472656,
+      "25": -14.413862228393555,
+      "34": -8.47426986694336,
+      "50": -61.42070007324219,
+      "53": -31.695222854614258,
+      "67": -39.66895294189453,
+      "82": -52.881553649902344,
+      "88": -54.305931091308594
+    },
+    "candidate_lp_max_errors": {
+      "empty": 0.0,
+      "full_teacher": 0.0,
+      "identity": 0.1031951904296875
+    },
+    "donor_native_lp": {
+      "0": -31.31542205810547,
+      "20": -10.516008377075195,
+      "25": -53.85630798339844,
+      "34": -50.772830963134766,
+      "50": -41.84858703613281,
+      "53": -67.76780700683594,
+      "67": -53.738670349121094,
+      "82": -57.234718322753906,
+      "88": -32.17635726928711
+    },
+    "empty_lp": {
+      "0": -29.965267181396484,
+      "20": -56.97499084472656,
+      "25": -14.413862228393555,
+      "34": -8.47426986694336,
+      "50": -61.42070007324219,
+      "53": -31.695222854614258,
+      "67": -39.66895294189453,
+      "82": -52.881553649902344,
+      "88": -54.305931091308594
+    },
+    "full_teacher_lp": {
+      "0": -31.31542205810547,
+      "20": -10.516008377075195,
+      "25": -53.85630798339844,
+      "34": -50.772830963134766,
+      "50": -41.84858703613281,
+      "53": -67.76780700683594,
+      "67": -53.738670349121094,
+      "82": -57.234718322753906,
+      "88": -32.17635726928711
+    },
+    "identity_lp": {
+      "0": -29.96735382080078,
+      "20": -57.07818603515625,
+      "25": -14.407577514648438,
+      "34": -8.499200820922852,
+      "50": -61.508121490478516,
+      "53": -31.73577880859375,
+      "67": -39.740875244140625,
+      "82": -52.879215240478516,
+      "88": -54.34418487548828
+    },
+    "margin_errors": {
+      "empty": 0.0,
+      "full_teacher": 0.0,
+      "identity": 0.031215664824715716
+    },
+    "pass": false,
+    "pass_control": false,
+    "threshold": 0.02
+  },
+  "family": "F00",
+  "id": "en:F00:00:recipient_values_0",
+  "language": "en",
+  "literal_boundary_audit": {
+    "control": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The service sheet also lists the spare fuse count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The service sheet also lists the spare fuse count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The service sheet also lists the spare fuse count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "donor": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "A further fact is recorded in the service sheet.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "A further fact is recorded in the service sheet.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "A further fact is recorded in the service sheet.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "recipient": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The service sheet also lists the spare fuse count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The service sheet also lists the spare fuse count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The service sheet also lists the spare fuse count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    }
+  },
+  "model": "Qwen3-4B",
+  "neutral_extended_index": null,
+  "neutral_punctuation_variant": false,
+  "pair_sha256": "386533b0f26f0d058463c52da4f8bdf7f9365d271d8c659dfda1cf9ef151c1e7",
+  "split": "development",
+  "status": "development_controls_failed",
+  "world": "00"
+}

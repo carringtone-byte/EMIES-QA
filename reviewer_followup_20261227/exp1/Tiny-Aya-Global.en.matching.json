@@ -1,0 +1,130 @@
+{
+  "0": {
+    "cue": {
+      "original_none": "The site bulletin also contains a separate fact.",
+      "original_mention": "The site bulletin also lists the visitor count.",
+      "original_lookup": "When asked, use the visitor count listed in the site bulletin.",
+      "existing_numeric": "Here the field name is visitor count.",
+      "generic_label": "Here the field name is other information.",
+      "absent_numeric": "Here the field name is repair count.",
+      "existing_nonnumeric": "Here the field name is active protocol.",
+      "absent_nonnumeric": "Here the field name is supervisor name.",
+      "ledger_mention": "Here the field name is the ledger.",
+      "neutral_paraphrase": "The site bulletin also gives other information."
+    },
+    "representative_ledger_lengths": {
+      "original_none": 567,
+      "original_mention": 567,
+      "original_lookup": 571,
+      "existing_numeric": 566,
+      "generic_label": 566,
+      "absent_numeric": 566,
+      "existing_nonnumeric": 566,
+      "absent_nonnumeric": 566,
+      "ledger_mention": 566,
+      "neutral_paraphrase": 566
+    },
+    "rule_rank": [
+      -6,
+      0,
+      0,
+      3
+    ]
+  },
+  "1": {
+    "cue": {
+      "original_none": "The site bulletin also contains a separate fact.",
+      "original_mention": "The site bulletin also lists the sack count.",
+      "original_lookup": "When asked, use the sack count listed in the site bulletin.",
+      "existing_numeric": "Name of field: sack count.",
+      "generic_label": "Name of field: a separate fact.",
+      "absent_numeric": "Name of field: number of guards.",
+      "existing_nonnumeric": "Name of field: the active protocol.",
+      "absent_nonnumeric": "Name of field: supervisor name.",
+      "ledger_mention": "Name of field: the ledger.",
+      "neutral_paraphrase": "The site bulletin also gives other information."
+    },
+    "representative_ledger_lengths": {
+      "original_none": 567,
+      "original_mention": 568,
+      "original_lookup": 572,
+      "existing_numeric": 566,
+      "generic_label": 566,
+      "absent_numeric": 566,
+      "existing_nonnumeric": 566,
+      "absent_nonnumeric": 565,
+      "ledger_mention": 565,
+      "neutral_paraphrase": 566
+    },
+    "rule_rank": [
+      -4,
+      1,
+      2,
+      1
+    ]
+  },
+  "2": {
+    "cue": {
+      "original_none": "The site bulletin also contains a separate fact.",
+      "original_mention": "The site bulletin also lists the worker count.",
+      "original_lookup": "When asked, use the worker count listed in the site bulletin.",
+      "existing_numeric": "Here the field name is worker count.",
+      "generic_label": "Here the field name is other information.",
+      "absent_numeric": "Here the field name is repair count.",
+      "existing_nonnumeric": "Here the field name is active protocol.",
+      "absent_nonnumeric": "Here the field name is supervisor name.",
+      "ledger_mention": "Here the field name is the ledger.",
+      "neutral_paraphrase": "The site bulletin also gives other information."
+    },
+    "representative_ledger_lengths": {
+      "original_none": 567,
+      "original_mention": 567,
+      "original_lookup": 571,
+      "existing_numeric": 566,
+      "generic_label": 566,
+      "absent_numeric": 566,
+      "existing_nonnumeric": 566,
+      "absent_nonnumeric": 566,
+      "ledger_mention": 566,
+      "neutral_paraphrase": 566
+    },
+    "rule_rank": [
+      -6,
+      0,
+      0,
+      3
+    ]
+  },
+  "3": {
+    "cue": {
+      "original_none": "The site bulletin also contains a separate fact.",
+      "original_mention": "The site bulletin also lists the tool count.",
+      "original_lookup": "When asked, use the tool count listed in the site bulletin.",
+      "existing_numeric": "Here the field name is tool count.",
+      "generic_label": "Here the field name is other information.",
+      "absent_numeric": "Here the field name is repair count.",
+      "existing_nonnumeric": "Here the field name is active protocol.",
+      "absent_nonnumeric": "Here the field name is supervisor name.",
+      "ledger_mention": "Here the field name is the ledger.",
+      "neutral_paraphrase": "The site bulletin also gives other information."
+    },
+    "representative_ledger_lengths": {
+      "original_none": 566,
+      "original_mention": 566,
+      "original_lookup": 570,
+      "existing_numeric": 565,
+      "generic_label": 565,
+      "absent_numeric": 565,
+      "existing_nonnumeric": 565,
+      "absent_nonnumeric": 565,
+      "ledger_mention": 565,
+      "neutral_paraphrase": 565
+    },
+    "rule_rank": [
+      -6,
+      0,
+      0,
+      3
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "sw:F15:10:recipient_values_0:screen:donor:ledger",
+  "seconds": 2.9540000000270084,
+  "seconds_remaining": 10524.78638625145,
+  "utc": "2026-12-28T04:39:35.213613+00:00"
+}

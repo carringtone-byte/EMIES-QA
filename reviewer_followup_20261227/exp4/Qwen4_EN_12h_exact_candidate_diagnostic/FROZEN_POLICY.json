@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-28T03:36:43.569803+00:00",
+  "development_trace_sha256": {
+    "en:F00:00:recipient_values_0": "165ea08261671315979dac6fbf630d6752f446eae3fb163b704886b8d473d2a1",
+    "en:F03:11:recipient_values_1": "65bb057822b9797719dcad26275b7a053b30d486b36c04dd3c3899d373b222cb"
+  },
+  "expected_dev": [
+    "en:F00:00:recipient_values_0",
+    "en:F03:11:recipient_values_1"
+  ],
+  "lock_sha256": "b075b407f55135f9619ba38902ed7b9be7f50430ada073247d7a3a3bc4097350",
+  "policies": {},
+  "selected_without_heldout": true,
+  "status": "no_eligible_complete_development_battery"
+}

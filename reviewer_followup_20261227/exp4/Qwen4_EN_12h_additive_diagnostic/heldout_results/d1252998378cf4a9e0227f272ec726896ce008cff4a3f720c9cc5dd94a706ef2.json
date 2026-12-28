@@ -1,0 +1,1986 @@
+[
+  {
+    "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_EN_only_pilot_not_bilingual_confirmatory",
+    "baseline": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "family": "F02",
+    "id": "en:F02:01:recipient_values_0",
+    "identity": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "intervention": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "language": "en",
+    "ledger_controls": {
+      "baseline_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "candidate_lp_max_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "donor_native_lp": {
+        "0": -49.070396423339844,
+        "27": -32.57351303100586,
+        "29": -66.107177734375,
+        "31": -33.54376220703125,
+        "33": -64.53863525390625,
+        "45": -20.266460418701172,
+        "52": -37.443885803222656,
+        "62": -53.3171501159668,
+        "83": -62.3973388671875
+      },
+      "empty_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "full_teacher_lp": {
+        "0": -49.070396423339844,
+        "27": -32.57351303100586,
+        "29": -66.107177734375,
+        "31": -33.54376220703125,
+        "33": -64.53863525390625,
+        "45": -20.266460418701172,
+        "52": -37.443885803222656,
+        "62": -53.3171501159668,
+        "83": -62.3973388671875
+      },
+      "identity_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "margin_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "pass": true,
+      "pass_control": true,
+      "threshold": 0.02
+    },
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "margins": {
+      "same_condition": -20.80417914694123,
+      "same_condition_candidate_lp": {
+        "0": -41.08238220214844,
+        "27": -63.71250915527344,
+        "29": -31.6120662689209,
+        "31": -67.42411804199219,
+        "33": -36.97459030151367,
+        "45": -45.506168365478516,
+        "52": -58.961666107177734,
+        "62": -17.982135772705078,
+        "83": -16.348787307739258
+      },
+      "treatment": -20.901972242151054,
+      "treatment_candidate_lp": {
+        "0": -41.049476623535156,
+        "27": -63.82188034057617,
+        "29": -31.612071990966797,
+        "31": -67.46985626220703,
+        "33": -37.02146911621094,
+        "45": -45.499568939208984,
+        "52": -59.048797607421875,
+        "62": -17.979768753051758,
+        "83": -16.28866195678711
+      }
+    },
+    "mention_donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "method": "signed_ig2",
+    "model": "Qwen3-4B",
+    "neutral_donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "neutral_extended_index": null,
+    "neutral_punctuation_variant": false,
+    "neutral_recipient": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "pair_sha256": "6128f294a00bbdc03e3eadd975e97e5233f881f6c9f48a049fcbb5989dda5294",
+    "positions": [
+      171,
+      179,
+      180
+    ],
+    "same_condition": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "seed": "greedy",
+    "selector": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:0": 0.9516129032258065,
+        "cue:6": 0.8387096774193548,
+        "cue:7": 0.8709677419354839
+      },
+      "slots": [
+        "cue:0",
+        "cue:7",
+        "cue:6"
+      ]
+    },
+    "split": "heldout",
+    "status": "measured",
+    "world": "01"
+  },
+  {
+    "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_EN_only_pilot_not_bilingual_confirmatory",
+    "baseline": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "family": "F02",
+    "id": "en:F02:01:recipient_values_0",
+    "identity": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "intervention": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "language": "en",
+    "ledger_controls": {
+      "baseline_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "candidate_lp_max_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "donor_native_lp": {
+        "0": -49.070396423339844,
+        "27": -32.57351303100586,
+        "29": -66.107177734375,
+        "31": -33.54376220703125,
+        "33": -64.53863525390625,
+        "45": -20.266460418701172,
+        "52": -37.443885803222656,
+        "62": -53.3171501159668,
+        "83": -62.3973388671875
+      },
+      "empty_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "full_teacher_lp": {
+        "0": -49.070396423339844,
+        "27": -32.57351303100586,
+        "29": -66.107177734375,
+        "31": -33.54376220703125,
+        "33": -64.53863525390625,
+        "45": -20.266460418701172,
+        "52": -37.443885803222656,
+        "62": -53.3171501159668,
+        "83": -62.3973388671875
+      },
+      "identity_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "margin_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "pass": true,
+      "pass_control": true,
+      "threshold": 0.02
+    },
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "margins": {
+      "same_condition": -20.84439963625709,
+      "same_condition_candidate_lp": {
+        "0": -41.0355110168457,
+        "27": -63.82514190673828,
+        "29": -31.643310546875,
+        "31": -67.5323486328125,
+        "33": -37.03709030151367,
+        "45": -45.53441619873047,
+        "52": -59.04880142211914,
+        "62": -18.026634216308594,
+        "83": -16.366785049438477
+      },
+      "treatment": -20.892467912729717,
+      "treatment_candidate_lp": {
+        "0": -41.01833724975586,
+        "27": -63.79462432861328,
+        "29": -31.62769317626953,
+        "31": -67.39288330078125,
+        "33": -37.068336486816406,
+        "45": -45.53687286376953,
+        "52": -59.064414978027344,
+        "62": -17.93708610534668,
+        "83": -16.364412307739258
+      }
+    },
+    "mention_donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "method": "local_search2",
+    "model": "Qwen3-4B",
+    "neutral_donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "neutral_extended_index": null,
+    "neutral_punctuation_variant": false,
+    "neutral_recipient": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "pair_sha256": "6128f294a00bbdc03e3eadd975e97e5233f881f6c9f48a049fcbb5989dda5294",
+    "positions": [
+      176,
+      177,
+      179
+    ],
+    "same_condition": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "seed": "greedy",
+    "selector": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:4": 0.7016129032258065,
+        "cue:5": 0.967741935483871,
+        "cue:6": 0.7016129032258065
+      },
+      "slots": [
+        "cue:5",
+        "cue:4",
+        "cue:6"
+      ]
+    },
+    "split": "heldout",
+    "status": "measured",
+    "world": "01"
+  },
+  {
+    "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_EN_only_pilot_not_bilingual_confirmatory",
+    "baseline": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "family": "F02",
+    "id": "en:F02:01:recipient_values_0",
+    "identity": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "intervention": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "language": "en",
+    "ledger_controls": {
+      "baseline_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "candidate_lp_max_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "donor_native_lp": {
+        "0": -49.070396423339844,
+        "27": -32.57351303100586,
+        "29": -66.107177734375,
+        "31": -33.54376220703125,
+        "33": -64.53863525390625,
+        "45": -20.266460418701172,
+        "52": -37.443885803222656,
+        "62": -53.3171501159668,
+        "83": -62.3973388671875
+      },
+      "empty_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "full_teacher_lp": {
+        "0": -49.070396423339844,
+        "27": -32.57351303100586,
+        "29": -66.107177734375,
+        "31": -33.54376220703125,
+        "33": -64.53863525390625,
+        "45": -20.266460418701172,
+        "52": -37.443885803222656,
+        "62": -53.3171501159668,
+        "83": -62.3973388671875
+      },
+      "identity_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "margin_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "pass": true,
+      "pass_control": true,
+      "threshold": 0.02
+    },
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "margins": {
+      "same_condition": -20.84439963625709,
+      "same_condition_candidate_lp": {
+        "0": -41.0355110168457,
+        "27": -63.82514190673828,
+        "29": -31.643310546875,
+        "31": -67.5323486328125,
+        "33": -37.03709030151367,
+        "45": -45.53441619873047,
+        "52": -59.04880142211914,
+        "62": -18.026634216308594,
+        "83": -16.366785049438477
+      },
+      "treatment": -20.892467912729717,
+      "treatment_candidate_lp": {
+        "0": -41.01833724975586,
+        "27": -63.79462432861328,
+        "29": -31.62769317626953,
+        "31": -67.39288330078125,
+        "33": -37.068336486816406,
+        "45": -45.53687286376953,
+        "52": -59.064414978027344,
+        "62": -17.93708610534668,
+        "83": -16.364412307739258
+      }
+    },
+    "mention_donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "method": "norm_search4",
+    "model": "Qwen3-4B",
+    "neutral_donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "neutral_extended_index": null,
+    "neutral_punctuation_variant": false,
+    "neutral_recipient": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "pair_sha256": "6128f294a00bbdc03e3eadd975e97e5233f881f6c9f48a049fcbb5989dda5294",
+    "positions": [
+      176,
+      177,
+      179
+    ],
+    "same_condition": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "seed": "greedy",
+    "selector": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:4": 0.967741935483871,
+        "cue:5": 0.967741935483871,
+        "cue:6": 0.935483870967742
+      },
+      "slots": [
+        "cue:4",
+        "cue:5",
+        "cue:6"
+      ]
+    },
+    "split": "heldout",
+    "status": "measured",
+    "world": "01"
+  },
+  {
+    "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_EN_only_pilot_not_bilingual_confirmatory",
+    "baseline": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "family": "F02",
+    "id": "en:F02:01:recipient_values_0",
+    "identity": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "intervention": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "language": "en",
+    "ledger_controls": {
+      "baseline_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "candidate_lp_max_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "donor_native_lp": {
+        "0": -49.070396423339844,
+        "27": -32.57351303100586,
+        "29": -66.107177734375,
+        "31": -33.54376220703125,
+        "33": -64.53863525390625,
+        "45": -20.266460418701172,
+        "52": -37.443885803222656,
+        "62": -53.3171501159668,
+        "83": -62.3973388671875
+      },
+      "empty_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "full_teacher_lp": {
+        "0": -49.070396423339844,
+        "27": -32.57351303100586,
+        "29": -66.107177734375,
+        "31": -33.54376220703125,
+        "33": -64.53863525390625,
+        "45": -20.266460418701172,
+        "52": -37.443885803222656,
+        "62": -53.3171501159668,
+        "83": -62.3973388671875
+      },
+      "identity_lp": {
+        "0": -41.05480194091797,
+        "27": -63.76264572143555,
+        "29": -31.586429595947266,
+        "31": -67.45013427734375,
+        "33": -37.02830505371094,
+        "45": -45.45615005493164,
+        "52": -58.93042755126953,
+        "62": -17.948514938354492,
+        "83": -16.335542678833008
+      },
+      "margin_errors": {
+        "empty": 0.0,
+        "full_teacher": 0.0,
+        "identity": 0.0
+      },
+      "pass": true,
+      "pass_control": true,
+      "threshold": 0.02
+    },
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "There is also some separate information in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The storage box count is given in the inventory slip.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "margins": {
+      "same_condition": -20.833448248353445,
+      "same_condition_candidate_lp": {
+        "0": -41.03917694091797,
+        "27": -63.77501678466797,
+        "29": -31.580821990966797,
+        "31": -67.43450927734375,
+        "33": -36.99021911621094,
+        "45": -45.492919921875,
+        "52": -58.94648361206055,
+        "62": -17.966510772705078,
+        "83": -16.335535049438477
+      },
+      "treatment": -20.77321391168816,
+      "treatment_candidate_lp": {
+        "0": -41.069313049316406,
+        "27": -63.762657165527344,
+        "29": -31.61207389831543,
+        "31": -67.3604965209961,
+        "33": -36.92771911621094,
+        "45": -45.44313430786133,
+        "52": -58.955047607421875,
+        "62": -17.95271110534668,
+        "83": -16.335542678833008
+      }
+    },
+    "mention_donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "method": "random_search4",
+    "model": "Qwen3-4B",
+    "neutral_donor": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          19,
+          20,
+          151645
+        ],
+        "parsed": true,
+        "raw": "45",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          18,
+          16,
+          151645
+        ],
+        "parsed": true,
+        "raw": "31",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "neutral_extended_index": null,
+    "neutral_punctuation_variant": false,
+    "neutral_recipient": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "pair_sha256": "6128f294a00bbdc03e3eadd975e97e5233f881f6c9f48a049fcbb5989dda5294",
+    "positions": [
+      135,
+      163,
+      177
+    ],
+    "same_condition": {
+      "ledger": {
+        "class": "recipient_wrong_field",
+        "correct": false,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "official": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          23,
+          18,
+          151645
+        ],
+        "parsed": true,
+        "raw": "83",
+        "seed": null,
+        "terminated": true
+      },
+      "separate": {
+        "class": "correct_recipient",
+        "correct": true,
+        "ids": [
+          17,
+          24,
+          151645
+        ],
+        "parsed": true,
+        "raw": "29",
+        "seed": null,
+        "terminated": true
+      }
+    },
+    "seed": "greedy",
+    "selector": {
+      "cut": 27,
+      "family_mean_percentile": {
+        "cue:5": 0.967741935483871,
+        "instruction:0": 0.8306451612903226,
+        "rule:3": 0.8306451612903226
+      },
+      "slots": [
+        "cue:5",
+        "instruction:0",
+        "rule:3"
+      ]
+    },
+    "split": "heldout",
+    "status": "measured",
+    "world": "01"
+  }
+]

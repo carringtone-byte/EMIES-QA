@@ -1,0 +1,7 @@
+{
+  "reason": "Original FP16 safety precondition required 5 GiB post-CUDA-context; measured 4.985 GiB before loading. Retry lowers weight cap 4 to 3.5 GiB and requires at least 1 GiB execution headroom, 4.5 GiB minimum. All scientific thresholds, prompts and seed samples unchanged. Preserve BF16 measured rows byte-for-byte; no rerun.",
+  "original_bf16_sha256": "E8B262415CF0CE671468066542D3F0420B01AE48BAE7809C83E3EF3AA3F34F52",
+  "origin": "native_12h_budget/bf16_cpu.jsonl",
+  "original_failure": "native_12h_budget/fp16_offload.jsonl",
+  "created_utc": "2026-12-28T01:32:19.1794617Z"
+}

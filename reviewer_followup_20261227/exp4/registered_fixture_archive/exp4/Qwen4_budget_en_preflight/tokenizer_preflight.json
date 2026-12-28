@@ -1,0 +1,31 @@
+{
+  "alignment": {
+    "en": {
+      "development": {
+        "all_pairs": 64,
+        "eligible_first_per_family": 8,
+        "eligible_pairs": 64,
+        "first_per_family": 8
+      },
+      "heldout": {
+        "all_pairs": 96,
+        "eligible_first_per_family": 12,
+        "eligible_pairs": 96,
+        "first_per_family": 12
+      }
+    }
+  },
+  "alignment_attempts_sha256": "5496691c09c020089a0e6d5ca3c340307ea6803101d8cea76d9e17aa62b11773",
+  "alignment_supplement_sha256": null,
+  "model_type": "qwen3",
+  "no_model_inference": true,
+  "pair_deck_sha256": "0794487c8a5f39cb5ae80dfefc35d8014922cdf164e82a8ae5de42c81d1dcc22",
+  "source_files": {
+    "donor_deck.jsonl": "b2dfd5d781ccd2914a527c8b9726b67e14f504c307c260de8a0074ffa8d77801",
+    "draft_deck.jsonl": "446e1661623da41f8292f82404467c8f7364e87841ff7256ef8819b83ae21004",
+    "neutral_candidates.jsonl": "32afab2a7f47b4f1c63e558cad94ba72d55886394383abde81962d2718d2419f",
+    "neutral_extended_candidates.jsonl": "4385c836cb7e060b84c7333352cf64b6a7a2b7c1fa0ebe6e3ba10f937ad721c5"
+  },
+  "status": "tokenization_only_no_inference",
+  "tokenizer_path": "D:\\ACME_Paper_III_Panel_Weights\\qwen3_4b_native_verified"
+}

@@ -1,0 +1,32 @@
+{
+  "cached": {
+    "class": "other_numeric",
+    "correct": false,
+    "ids": [
+      15,
+      18,
+      151645
+    ],
+    "parsed": true,
+    "raw": "03",
+    "seed": null,
+    "terminated": true
+  },
+  "direct": {
+    "correct": false,
+    "ids": [
+      15,
+      18,
+      151645
+    ],
+    "parsed": true,
+    "raw": "03",
+    "seed": null,
+    "terminated": true
+  },
+  "event": "generation_backend_audit",
+  "pair": "ENGINEERING:F00",
+  "passed": true,
+  "seconds_remaining": 163.10335993766785,
+  "utc": "2026-12-27T20:47:59.222972+00:00"
+}

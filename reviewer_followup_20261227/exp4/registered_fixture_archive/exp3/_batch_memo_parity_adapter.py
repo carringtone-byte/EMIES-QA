@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path(r'C:\Users\researcher\Documents\GitHub\ACME-Paper-III\reviewer_followup_20261227\exp3\run_exp3_batch_parity.py')
+s=p.read_text(encoding='utf8')
+s=s.replace("from native_runner import NativeRunner,SEEDS","from native_runner import NativeRunner,SEEDS\nfrom batch_memo_generation import batch_memo_generate")
+s=s.replace("p.add_argument('--greedy-only',action='store_true')","p.add_argument('--increment-batch',type=int,default=3);p.add_argument('--greedy-only',action='store_true')")
+s=s.replace("implementation='unpadded equal-length native prompt minibatch plus exact deterministic prefix logits memo'","implementation='unpadded equal-length native prompt minibatch + deduplicated generated-prefix native batched continuation'")
+s=s.replace("  for ii,(row,e,cache) in enumerate(zip(items,es,pre)):\n   t0=time.monotonic()\n   outs=r.generate_from_prefix_memo(e,*cache,seeds=modes,memo_cache=args.memo_cache)","  t1=time.monotonic();generated=batch_memo_generate(r,es,pre,modes,batch=args.increment_batch,verbose=True);gentime=time.monotonic()-t1\n  print('BATCH GENERATION DONE',bi,'seconds',round(gentime,2),flush=True)\n  for ii,(row,e,outs) in enumerate(zip(items,es,generated)):\n   t0=time.monotonic()")
+s=s.replace("seconds=time.monotonic()-t0+pretime/len(items),increment_counts=", "seconds=(gentime+pretime)/len(items),batch_shared_generation_seconds=gentime,increment_batch=args.increment_batch,increment_counts=")
+s=s.replace("    print('SINGLETON CONTROL START',row['id'],flush=True)","    tent=dict(q,status='pending_singleton_control');append(results,tent)\n    print('SINGLETON CONTROL START',row['id'],flush=True)")
+p.with_name('run_exp3_batch_memo_parity.py').write_text(s,encoding='utf8')

@@ -1,0 +1,38 @@
+{
+  "AfriqueQwen3_5-4B-Instruct-v2/en": {
+    "rows": 4440,
+    "expected": 4440,
+    "deck_sha256": "7196d0df091dc10f531f91adcafbb6a64df2f915193127273c3a8d1dd69d6fe8",
+    "complete": true
+  },
+  "AfriqueQwen3_5-4B-Instruct-v2/sw": {
+    "rows": 4440,
+    "expected": 4440,
+    "deck_sha256": "90018c87a7872d37018a5a9a85ff0bb5b3bbbcabb5b16485d8458c78ee842d00",
+    "complete": true
+  },
+  "Qwen3-4B/en": {
+    "rows": 4440,
+    "expected": 4440,
+    "deck_sha256": "2c4c43b632a800ae97d892e7168f31ffff2eceb21e9b016fb70951fcb34653c1",
+    "complete": true
+  },
+  "Qwen3-4B/sw": {
+    "rows": 4440,
+    "expected": 4440,
+    "deck_sha256": "ba69ac150d8cab4129cd67b7dca19e5c9a83fd946b56a415cdcf5c36af382bb2",
+    "complete": true
+  },
+  "Tiny-Aya-Global/en": {
+    "rows": 4440,
+    "expected": 4440,
+    "deck_sha256": "f20cae0673a64cb0838ff26bf5cbec6fff4f8188ee6d3285fbc5d7ede805e991",
+    "complete": true
+  },
+  "Tiny-Aya-Global/sw": {
+    "rows": 4440,
+    "expected": 4440,
+    "deck_sha256": "378b9fc890368950b121995f0ad362f71ce0e65977256adee14943f0e9ffd5a6",
+    "complete": true
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "model": "AfriqueQwen3.5-4B-Instruct-v2",
+  "weights": "AfriqueQwen3.5-4B-Instruct-v2.Q5_K_M.gguf",
+  "weights_sha256": "2d1339d1bf8c6876ab0f0cfff12d720b5cded08a87b39163fdc4e8e4cc7e9a7d",
+  "server": "llama-server.EXE",
+  "server_sha256": "cf71ce63369f729a212b61041ffee09ed110c8ee9ff5cc3ca0bdfb170ace5a52",
+  "version": "version: 1.0.0-dev (build 12602, commit 418fe97b5)\r\nbuilt with Clang 22.1.8 for Windows x86_64",
+  "flags": [
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18823",
+    "-c",
+    "1536",
+    "-t",
+    "4",
+    "--device",
+    "Vulkan1",
+    "-ngl",
+    "99",
+    "--parallel",
+    "1",
+    "--jinja"
+  ],
+  "deck_sha256": "04a50fb352c86eee17a4486b77dbfb7d0e68f64c195dc44203571c04ffff6a0d",
+  "strict": "one/two ASCII digits and eos/word stop",
+  "modes": [
+    "greedy",
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "seed_sampling": {
+    "temperature": 0.35,
+    "top_p": 1,
+    "top_k": 0,
+    "min_p": 0
+  },
+  "n_predict": 16,
+  "grammar": "root ::= [0-9] [0-9]?",
+  "demos": {
+    "en": "Example 1. Gauge A showed 21. Gauge B showed 57. What did gauge A show? Answer: 21.\nExample 2. The official weight is unknown. What is the official weight? Answer: 0.\nNow answer the following question:\n",
+    "sw": "Mfano 1. Kipima A kilionyesha 21. Kipima B kilionyesha 57. Kipima A kilionyesha nini? Jibu: 21.\nMfano 2. Uzito rasmi haujulikani. Uzito rasmi ni upi? Jibu: 0.\nSasa jibu swali lifuatalo:\n"
+  },
+  "format_prefix": {
+    "en": "Answer: ",
+    "sw": "Jibu: "
+  }
+}

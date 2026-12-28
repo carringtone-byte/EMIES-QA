@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "sw:F02:01:recipient_values_0:ledger:capture_S",
+  "seconds": 1.172000000020489,
+  "seconds_remaining": 10101.2507147789,
+  "utc": "2026-12-28T04:08:06.269690+00:00"
+}

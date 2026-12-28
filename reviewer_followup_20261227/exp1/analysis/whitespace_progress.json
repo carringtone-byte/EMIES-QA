@@ -1,0 +1,17 @@
+{
+  "AfriqueQwen3_5-4B-Instruct-v2": {
+    "n": 2592,
+    "expected": 2592,
+    "complete": true
+  },
+  "Qwen3-4B": {
+    "n": 2592,
+    "expected": 2592,
+    "complete": true
+  },
+  "Tiny-Aya-Global": {
+    "n": 2592,
+    "expected": 2592,
+    "complete": true
+  }
+}

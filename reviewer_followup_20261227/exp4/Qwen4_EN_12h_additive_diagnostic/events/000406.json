@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "en:F02:01:recipient_values_0:heldout_capture_R",
+  "seconds": 8.562000000034459,
+  "seconds_remaining": 11643.578442573547,
+  "utc": "2026-12-28T03:43:43.681864+00:00"
+}

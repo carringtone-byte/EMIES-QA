@@ -1,0 +1,71 @@
+{
+  "model": "Qwen3-4B",
+  "approval_status": "OWNER_AUTHORIZED_DRAFT_UNVALIDATED",
+  "linguistic_validation": "NOT PERFORMED: original draft; explicit owner authorization to proceed, not linguistic review",
+  "done": 20040,
+  "expected": 20040,
+  "started_utc": "2026-12-28T00:07:33.994479+00:00",
+  "ended_utc": "2026-12-28T00:57:10.575042+00:00",
+  "deadline_utc": "2026-12-28T01:07:27.537446+00:00",
+  "reason": "complete",
+  "tier_completed": {
+    "0": 600,
+    "1": 1440,
+    "2": 2880,
+    "3": 2160,
+    "4": 6480,
+    "5": 2160,
+    "6": 4320
+  },
+  "plan": [
+    {
+      "tier": 0,
+      "description": "all five qualification categories, every family",
+      "prompts": 100,
+      "generations": 600,
+      "cumulative_generations": 600
+    },
+    {
+      "tier": 1,
+      "description": "primary scope-0 ledger: no cue versus mention",
+      "prompts": 240,
+      "generations": 1440,
+      "cumulative_generations": 2040
+    },
+    {
+      "tier": 2,
+      "description": "scope-0 no cue versus mention, official and separate",
+      "prompts": 480,
+      "generations": 2880,
+      "cumulative_generations": 4920
+    },
+    {
+      "tier": 3,
+      "description": "scope-0 directed lookup, all tasks",
+      "prompts": 360,
+      "generations": 2160,
+      "cumulative_generations": 7080
+    },
+    {
+      "tier": 4,
+      "description": "scope-1 all original arms, all tasks",
+      "prompts": 1080,
+      "generations": 6480,
+      "cumulative_generations": 13560
+    },
+    {
+      "tier": 5,
+      "description": "scope-0 neutral paraphrase, all tasks",
+      "prompts": 360,
+      "generations": 2160,
+      "cumulative_generations": 15720
+    },
+    {
+      "tier": 6,
+      "description": "scope-0 generic versus existing numerical label, all tasks",
+      "prompts": 720,
+      "generations": 4320,
+      "cumulative_generations": 20040
+    }
+  ]
+}

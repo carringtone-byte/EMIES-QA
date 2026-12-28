@@ -1,0 +1,56 @@
+{
+  "status": "ENGLISH_ONLY_PROSPECTIVE_FREEZE",
+  "scope": "English-only, exact unchanged subset of original independently authored English draft. Separate prospective amendment; not bilingual freeze or human validation of Kiswahili.",
+  "main_draft_sha256": "446e1661623da41f8292f82404467c8f7364e87841ff7256ef8819b83ae21004",
+  "selected_arms": [
+    "no_cue",
+    "mention",
+    "lookup",
+    "neutral_paraphrase",
+    "generic_label",
+    "numeric_present",
+    "numeric_absent",
+    "nonnumeric_present",
+    "nonnumeric_absent",
+    "ledger_mention"
+  ],
+  "rows": 4780,
+  "families": 20,
+  "development": [
+    "F00",
+    "F03",
+    "F05",
+    "F07",
+    "F10",
+    "F13",
+    "F16",
+    "F18"
+  ],
+  "heldout": [
+    "F01",
+    "F02",
+    "F04",
+    "F06",
+    "F08",
+    "F09",
+    "F11",
+    "F12",
+    "F14",
+    "F15",
+    "F17",
+    "F19"
+  ],
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "primary": "English secondary contrast, greedy Qwen3-4B neutral scope ledger mention minus no-cue; family n=20; original primary Kiswahili Qwen3-4B remains pending.",
+  "qualification": "English-only: >=90/100 controls and >=15/20 each category; no bilingual qualification claim.",
+  "human_validation": "Not asserted. Human review of new Kiswahili and supplemental neutral alternatives still pending.",
+  "e1_control_selection_evidence": null,
+  "whitespace": "All exact EN prompt text unchanged from original draft prior to E1 outcomes, uniformly concatenated with single spaces; no mixed whitespace arms.",
+  "sha256": "04a50fb352c86eee17a4486b77dbfb7d0e68f64c195dc44203571c04ffff6a0d"
+}

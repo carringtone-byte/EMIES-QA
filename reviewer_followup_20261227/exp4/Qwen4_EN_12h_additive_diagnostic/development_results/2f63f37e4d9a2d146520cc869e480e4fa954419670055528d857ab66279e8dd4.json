@@ -1,0 +1,518 @@
+{
+  "analysis_scope": "FP16_ADDITIVE_DELTA_DIAGNOSTIC_ONLY; prospective_EN_only_pilot_not_bilingual_confirmatory",
+  "compute_budget": {
+    "local_search2": {
+      "actual_count_delta": {
+        "backward_calls": 9,
+        "gradient_group": 9,
+        "score_group": 18
+      },
+      "actual_seconds": 1.6410000000614673,
+      "exact_mask_score_calls": 2,
+      "gradient_calls": 1,
+      "trials": [
+        {
+          "positions": [
+            77,
+            177,
+            178
+          ],
+          "score": -14.416750337138058,
+          "slots": [
+            "cue:5",
+            "cue:6",
+            "evidence:2"
+          ]
+        },
+        {
+          "positions": [
+            140,
+            177,
+            178
+          ],
+          "score": -14.429818832099027,
+          "slots": [
+            "cue:5",
+            "cue:6",
+            "rule:4"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "norm_search4": {
+      "actual_count_delta": {
+        "score_group": 36
+      },
+      "actual_seconds": 1.5469999999040738,
+      "exact_mask_score_calls": 4,
+      "gradient_calls": 0,
+      "trials": [
+        {
+          "positions": [
+            176,
+            177,
+            178
+          ],
+          "score": -14.402127371277272,
+          "slots": [
+            "cue:4",
+            "cue:5",
+            "cue:6"
+          ]
+        },
+        {
+          "positions": [
+            175,
+            176,
+            177
+          ],
+          "score": -14.499418251067363,
+          "slots": [
+            "cue:4",
+            "cue:5",
+            "cue:3"
+          ]
+        },
+        {
+          "positions": [
+            176,
+            177,
+            179
+          ],
+          "score": -14.402620400811038,
+          "slots": [
+            "cue:4",
+            "cue:5",
+            "cue:7"
+          ]
+        },
+        {
+          "positions": [
+            140,
+            176,
+            177
+          ],
+          "score": -14.452505944733396,
+          "slots": [
+            "cue:4",
+            "cue:5",
+            "rule:4"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "random_search4": {
+      "actual_count_delta": {
+        "score_group": 36
+      },
+      "actual_seconds": 1.562000000034459,
+      "exact_mask_score_calls": 4,
+      "gradient_calls": 0,
+      "trials": [
+        {
+          "positions": [
+            62,
+            96,
+            126
+          ],
+          "score": -14.400862025409312,
+          "slots": [
+            "rule:1",
+            "evidence:4",
+            "evidence:0"
+          ]
+        },
+        {
+          "positions": [
+            110,
+            167,
+            176
+          ],
+          "score": -14.4087901159192,
+          "slots": [
+            "cue:4",
+            "evidence:6",
+            "instruction:4"
+          ]
+        },
+        {
+          "positions": [
+            170,
+            177,
+            179
+          ],
+          "score": -14.367225047090416,
+          "slots": [
+            "cue:5",
+            "cue:7",
+            "instruction:7"
+          ]
+        },
+        {
+          "positions": [
+            135,
+            163,
+            167
+          ],
+          "score": -14.434833569583814,
+          "slots": [
+            "rule:3",
+            "instruction:4",
+            "instruction:0"
+          ]
+        }
+      ],
+      "weighted_forward_backward_pass_proxy": 4
+    },
+    "signed_ig2": {
+      "actual_count_delta": {
+        "backward_calls": 18,
+        "gradient_group": 18
+      },
+      "actual_seconds": 1.75,
+      "exact_mask_score_calls": 0,
+      "gradient_calls": 2,
+      "trials": [],
+      "weighted_forward_backward_pass_proxy": 4
+    }
+  },
+  "control": {
+    "baseline_lp": {
+      "0": -14.683069229125977,
+      "35": -9.965914726257324,
+      "42": -27.9213809967041,
+      "55": -56.317176818847656,
+      "59": -23.603160858154297,
+      "67": -11.160978317260742,
+      "68": -24.166397094726562,
+      "82": -41.05039978027344,
+      "89": -41.93128967285156
+    },
+    "candidate_lp_max_errors": {
+      "empty": 0.0,
+      "full_teacher": 0.0,
+      "identity": 0.0
+    },
+    "donor_native_lp": {
+      "0": -28.408615112304688,
+      "35": -46.66443634033203,
+      "42": -27.897193908691406,
+      "55": -29.575923919677734,
+      "59": -52.706417083740234,
+      "67": -42.10309600830078,
+      "68": -43.82183837890625,
+      "82": -16.697338104248047,
+      "89": -17.239669799804688
+    },
+    "empty_lp": {
+      "0": -14.683069229125977,
+      "35": -9.965914726257324,
+      "42": -27.9213809967041,
+      "55": -56.317176818847656,
+      "59": -23.603160858154297,
+      "67": -11.160978317260742,
+      "68": -24.166397094726562,
+      "82": -41.05039978027344,
+      "89": -41.93128967285156
+    },
+    "full_teacher_lp": {
+      "0": -28.408615112304688,
+      "35": -46.66443634033203,
+      "42": -27.897193908691406,
+      "55": -29.575923919677734,
+      "59": -52.706417083740234,
+      "67": -42.10309600830078,
+      "68": -43.82183837890625,
+      "82": -16.697338104248047,
+      "89": -17.239669799804688
+    },
+    "identity_lp": {
+      "0": -14.683069229125977,
+      "35": -9.965914726257324,
+      "42": -27.9213809967041,
+      "55": -56.317176818847656,
+      "59": -23.603160858154297,
+      "67": -11.160978317260742,
+      "68": -24.166397094726562,
+      "82": -41.05039978027344,
+      "89": -41.93128967285156
+    },
+    "margin_errors": {
+      "empty": 0.0,
+      "full_teacher": 0.0,
+      "identity": 0.0
+    },
+    "pass": true,
+    "pass_control": true,
+    "threshold": 0.02
+  },
+  "credits": {
+    "local_search2": {
+      "cue:0": -15.429818832099027,
+      "cue:1": -15.429818832099027,
+      "cue:2": -15.429818832099027,
+      "cue:3": -15.429818832099027,
+      "cue:4": -15.429818832099027,
+      "cue:5": -14.416750337138058,
+      "cue:6": -14.416750337138058,
+      "cue:7": -15.429818832099027,
+      "evidence:0": -15.429818832099027,
+      "evidence:1": -15.429818832099027,
+      "evidence:2": -14.416750337138058,
+      "evidence:3": -15.429818832099027,
+      "evidence:4": -15.429818832099027,
+      "evidence:5": -15.429818832099027,
+      "evidence:6": -15.429818832099027,
+      "evidence:7": -15.429818832099027,
+      "instruction:0": -15.429818832099027,
+      "instruction:1": -15.429818832099027,
+      "instruction:2": -15.429818832099027,
+      "instruction:3": -15.429818832099027,
+      "instruction:4": -15.429818832099027,
+      "instruction:5": -15.429818832099027,
+      "instruction:6": -15.429818832099027,
+      "instruction:7": -15.429818832099027,
+      "rule:0": -15.429818832099027,
+      "rule:1": -15.429818832099027,
+      "rule:2": -15.429818832099027,
+      "rule:3": -15.429818832099027,
+      "rule:4": -14.429818832099027,
+      "rule:5": -15.429818832099027,
+      "rule:6": -15.429818832099027,
+      "rule:7": -15.429818832099027
+    },
+    "norm_search4": {
+      "cue:0": -15.499418251067363,
+      "cue:1": -15.499418251067363,
+      "cue:2": -15.499418251067363,
+      "cue:3": -14.499418251067363,
+      "cue:4": -14.402127371277272,
+      "cue:5": -14.402127371277272,
+      "cue:6": -14.402127371277272,
+      "cue:7": -14.402620400811038,
+      "evidence:0": -15.499418251067363,
+      "evidence:1": -15.499418251067363,
+      "evidence:2": -15.499418251067363,
+      "evidence:3": -15.499418251067363,
+      "evidence:4": -15.499418251067363,
+      "evidence:5": -15.499418251067363,
+      "evidence:6": -15.499418251067363,
+      "evidence:7": -15.499418251067363,
+      "instruction:0": -15.499418251067363,
+      "instruction:1": -15.499418251067363,
+      "instruction:2": -15.499418251067363,
+      "instruction:3": -15.499418251067363,
+      "instruction:4": -15.499418251067363,
+      "instruction:5": -15.499418251067363,
+      "instruction:6": -15.499418251067363,
+      "instruction:7": -15.499418251067363,
+      "rule:0": -15.499418251067363,
+      "rule:1": -15.499418251067363,
+      "rule:2": -15.499418251067363,
+      "rule:3": -15.499418251067363,
+      "rule:4": -14.452505944733396,
+      "rule:5": -15.499418251067363,
+      "rule:6": -15.499418251067363,
+      "rule:7": -15.499418251067363
+    },
+    "random_search4": {
+      "cue:0": -15.434833569583814,
+      "cue:1": -15.434833569583814,
+      "cue:2": -15.434833569583814,
+      "cue:3": -15.434833569583814,
+      "cue:4": -14.4087901159192,
+      "cue:5": -14.367225047090416,
+      "cue:6": -15.434833569583814,
+      "cue:7": -14.367225047090416,
+      "evidence:0": -14.400862025409312,
+      "evidence:1": -15.434833569583814,
+      "evidence:2": -15.434833569583814,
+      "evidence:3": -15.434833569583814,
+      "evidence:4": -14.400862025409312,
+      "evidence:5": -15.434833569583814,
+      "evidence:6": -14.4087901159192,
+      "evidence:7": -15.434833569583814,
+      "instruction:0": -14.434833569583814,
+      "instruction:1": -15.434833569583814,
+      "instruction:2": -15.434833569583814,
+      "instruction:3": -15.434833569583814,
+      "instruction:4": -14.4087901159192,
+      "instruction:5": -15.434833569583814,
+      "instruction:6": -15.434833569583814,
+      "instruction:7": -14.367225047090416,
+      "rule:0": -15.434833569583814,
+      "rule:1": -14.400862025409312,
+      "rule:2": -15.434833569583814,
+      "rule:3": -14.434833569583814,
+      "rule:4": -15.434833569583814,
+      "rule:5": -15.434833569583814,
+      "rule:6": -15.434833569583814,
+      "rule:7": -15.434833569583814
+    },
+    "signed_ig2": {
+      "cue:0": 0.0031715354416519403,
+      "cue:1": 0.0010662954300642014,
+      "cue:2": -4.319497384130955e-05,
+      "cue:3": -0.02700113318860531,
+      "cue:4": 0.03519447520375252,
+      "cue:5": 0.06546885520219803,
+      "cue:6": 0.0017128083854913712,
+      "cue:7": 0.0024091145023703575,
+      "evidence:0": 0.0,
+      "evidence:1": -0.0027681374922394753,
+      "evidence:2": 0.010322125628590584,
+      "evidence:3": 0.0025014313869178295,
+      "evidence:4": 0.0010185891296714544,
+      "evidence:5": -0.00028855542768724263,
+      "evidence:6": 0.0018319347873330116,
+      "evidence:7": -0.00019015715224668384,
+      "instruction:0": -3.634201129898429e-05,
+      "instruction:1": -0.001088725053705275,
+      "instruction:2": 0.0007196521619334817,
+      "instruction:3": -0.0007056018221192062,
+      "instruction:4": -0.0004885251983068883,
+      "instruction:5": 0.00013754272367805243,
+      "instruction:6": 0.0008070733165368438,
+      "instruction:7": -0.0005627348436973989,
+      "rule:0": -0.001168492017313838,
+      "rule:1": 0.000731132342480123,
+      "rule:2": 0.001587150152772665,
+      "rule:3": -0.001956318737939,
+      "rule:4": 0.001965731382369995,
+      "rule:5": 0.0013678721152245998,
+      "rule:6": 0.00022740609711036086,
+      "rule:7": 0.0011818581260740757
+    }
+  },
+  "cut": 27,
+  "family": "F03",
+  "id": "en:F03:11:recipient_values_1",
+  "language": "en",
+  "literal_boundary_audit": {
+    "control": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "donor": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes another item of information.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes another item of information.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes another item of information.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "recipient": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    }
+  },
+  "model": "Qwen3-4B",
+  "neutral_extended_index": null,
+  "neutral_punctuation_variant": false,
+  "pair_sha256": "cb31c8c259f89d882c790b5b3adfc9f85dd0385f8393cf438d7ba292d3e6288a",
+  "seconds": 33.03100000007544,
+  "shared_audit": {
+    "status": "direct"
+  },
+  "slots": {
+    "cue:0": 172,
+    "cue:1": 173,
+    "cue:2": 174,
+    "cue:3": 175,
+    "cue:4": 176,
+    "cue:5": 177,
+    "cue:6": 178,
+    "cue:7": 179,
+    "evidence:0": 62,
+    "evidence:1": 72,
+    "evidence:2": 77,
+    "evidence:3": 86,
+    "evidence:4": 96,
+    "evidence:5": 101,
+    "evidence:6": 110,
+    "evidence:7": 116,
+    "instruction:0": 163,
+    "instruction:1": 164,
+    "instruction:2": 165,
+    "instruction:3": 166,
+    "instruction:4": 167,
+    "instruction:5": 168,
+    "instruction:6": 169,
+    "instruction:7": 170,
+    "rule:0": 122,
+    "rule:1": 126,
+    "rule:2": 131,
+    "rule:3": 135,
+    "rule:4": 140,
+    "rule:5": 144,
+    "rule:6": 149,
+    "rule:7": 153
+  },
+  "split": "development",
+  "status": "measured",
+  "world": "11"
+}

@@ -1,0 +1,6 @@
+{
+  "event": "start",
+  "operation": "sw:F02:01:recipient_values_0:control:separate:base",
+  "seconds_remaining": 10107.65269780159,
+  "utc": "2026-12-28T04:07:59.867707+00:00"
+}

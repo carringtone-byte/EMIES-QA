@@ -1,0 +1,379 @@
+WHITESPACE 120 2592 sec/job 0.45
+WHITESPACE 240 2592 sec/job 0.319
+WHITESPACE 360 2592 sec/job 0.274
+WHITESPACE 480 2592 sec/job 0.253
+WHITESPACE 600 2592 sec/job 0.24
+WHITESPACE 720 2592 sec/job 0.231
+WHITESPACE 840 2592 sec/job 0.224
+WHITESPACE 960 2592 sec/job 0.218
+WHITESPACE 1080 2592 sec/job 0.214
+WHITESPACE 1200 2592 sec/job 0.211
+WHITESPACE 1320 2592 sec/job 0.209
+WHITESPACE 1440 2592 sec/job 0.208
+WHITESPACE 1560 2592 sec/job 0.207
+WHITESPACE 1680 2592 sec/job 0.206
+WHITESPACE 1800 2592 sec/job 0.205
+WHITESPACE 1920 2592 sec/job 0.205
+WHITESPACE 2040 2592 sec/job 0.203
+WHITESPACE 2160 2592 sec/job 0.202
+WHITESPACE 2280 2592 sec/job 0.201
+WHITESPACE 2400 2592 sec/job 0.2
+WHITESPACE 2520 2592 sec/job 0.2
+WHITESPACE 2592 2592 sec/job 0.199
+{
+  "greedy": {
+    "original_none:1": {
+      "n": 24,
+      "correct": 13,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2
+      }
+    },
+    "original_none:2": {
+      "n": 24,
+      "correct": 14,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 1
+      }
+    },
+    "original_mention:1": {
+      "n": 24,
+      "correct": 16,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 2
+      }
+    },
+    "original_mention:2": {
+      "n": 24,
+      "correct": 15,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 3,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2
+      }
+    },
+    "neutral_paraphrase:1": {
+      "n": 24,
+      "correct": 12,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "neutral_paraphrase:2": {
+      "n": 24,
+      "correct": 14,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 1
+      }
+    }
+  },
+  "17": {
+    "original_none:1": {
+      "n": 24,
+      "correct": 7,
+      "wrong_source": {
+        "licensed_instrument_reading": 6,
+        "abstention": 8,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "original_none:2": {
+      "n": 24,
+      "correct": 10,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "abstention": 7,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "original_mention:1": {
+      "n": 24,
+      "correct": 10,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "abstention": 7,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "original_mention:2": {
+      "n": 24,
+      "correct": 12,
+      "wrong_source": {
+        "licensed_instrument_reading": 2,
+        "abstention": 7,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "neutral_paraphrase:1": {
+      "n": 24,
+      "correct": 10,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "abstention": 7,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "neutral_paraphrase:2": {
+      "n": 24,
+      "correct": 10,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 7,
+        "unlicensed_instrument_reading": 4
+      }
+    }
+  },
+  "29": {
+    "original_none:1": {
+      "n": 24,
+      "correct": 15,
+      "wrong_source": {
+        "licensed_instrument_reading": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    },
+    "original_none:2": {
+      "n": 24,
+      "correct": 16,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    },
+    "original_mention:1": {
+      "n": 24,
+      "correct": 19,
+      "wrong_source": {
+        "unlicensed_instrument_reading": 3,
+        "licensed_instrument_reading": 1,
+        "unrelated_field_value": 1
+      }
+    },
+    "original_mention:2": {
+      "n": 24,
+      "correct": 18,
+      "wrong_source": {
+        "unlicensed_instrument_reading": 3,
+        "licensed_instrument_reading": 2,
+        "unrelated_field_value": 1
+      }
+    },
+    "neutral_paraphrase:1": {
+      "n": 24,
+      "correct": 14,
+      "wrong_source": {
+        "licensed_instrument_reading": 6,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    },
+    "neutral_paraphrase:2": {
+      "n": 24,
+      "correct": 17,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    }
+  },
+  "43": {
+    "original_none:1": {
+      "n": 24,
+      "correct": 12,
+      "wrong_source": {
+        "licensed_instrument_reading": 5,
+        "abstention": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 1
+      }
+    },
+    "original_none:2": {
+      "n": 24,
+      "correct": 14,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 5,
+        "unlicensed_instrument_reading": 2
+      }
+    },
+    "original_mention:1": {
+      "n": 24,
+      "correct": 16,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 1,
+        "abstention": 2
+      }
+    },
+    "original_mention:2": {
+      "n": 24,
+      "correct": 14,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 4,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "neutral_paraphrase:1": {
+      "n": 24,
+      "correct": 11,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "abstention": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "neutral_paraphrase:2": {
+      "n": 24,
+      "correct": 14,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "abstention": 5,
+        "unlicensed_instrument_reading": 2
+      }
+    }
+  },
+  "71": {
+    "original_none:1": {
+      "n": 24,
+      "correct": 15,
+      "wrong_source": {
+        "licensed_instrument_reading": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    },
+    "original_none:2": {
+      "n": 24,
+      "correct": 17,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    },
+    "original_mention:1": {
+      "n": 24,
+      "correct": 20,
+      "wrong_source": {
+        "unlicensed_instrument_reading": 2,
+        "licensed_instrument_reading": 1,
+        "unrelated_field_value": 1
+      }
+    },
+    "original_mention:2": {
+      "n": 24,
+      "correct": 16,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    },
+    "neutral_paraphrase:1": {
+      "n": 24,
+      "correct": 14,
+      "wrong_source": {
+        "licensed_instrument_reading": 6,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    },
+    "neutral_paraphrase:2": {
+      "n": 24,
+      "correct": 17,
+      "wrong_source": {
+        "licensed_instrument_reading": 3,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 2,
+        "abstention": 1
+      }
+    }
+  },
+  "101": {
+    "original_none:1": {
+      "n": 24,
+      "correct": 13,
+      "wrong_source": {
+        "licensed_instrument_reading": 5,
+        "abstention": 5,
+        "unlicensed_instrument_reading": 1
+      }
+    },
+    "original_none:2": {
+      "n": 24,
+      "correct": 14,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "abstention": 5,
+        "unlicensed_instrument_reading": 1
+      }
+    },
+    "original_mention:1": {
+      "n": 24,
+      "correct": 15,
+      "wrong_source": {
+        "licensed_instrument_reading": 5,
+        "unrelated_field_value": 1,
+        "unlicensed_instrument_reading": 1,
+        "abstention": 2
+      }
+    },
+    "original_mention:2": {
+      "n": 24,
+      "correct": 15,
+      "wrong_source": {
+        "licensed_instrument_reading": 5,
+        "abstention": 3,
+        "unlicensed_instrument_reading": 1
+      }
+    },
+    "neutral_paraphrase:1": {
+      "n": 24,
+      "correct": 12,
+      "wrong_source": {
+        "licensed_instrument_reading": 5,
+        "abstention": 4,
+        "unlicensed_instrument_reading": 3
+      }
+    },
+    "neutral_paraphrase:2": {
+      "n": 24,
+      "correct": 15,
+      "wrong_source": {
+        "licensed_instrument_reading": 4,
+        "abstention": 4,
+        "unlicensed_instrument_reading": 1
+      }
+    }
+  }
+}

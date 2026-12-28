@@ -1,0 +1,9 @@
+C:\Users\researcher\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|##########| 398/398 [00:00<00:00, 6193.70it/s]
+ROW runtime bf16_cpu model None None loaded 25.31
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+ROW sentinel_partial bf16_cpu sw:0:01:original_none:ledger None None generated_before_teacher_score 85.06
+ROW sentinel bf16_cpu sw:0:01:original_none:ledger None None measured 527.33
+ROW sentinel_partial bf16_cpu sw:0:01:original_mention:ledger None None generated_before_teacher_score 77.8
+ROW sentinel bf16_cpu sw:0:01:original_mention:ledger None None measured 480.56

@@ -1,0 +1,5 @@
+C:\Users\researcher\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<02:44,  2.42it/s]Loading weights:  40%|###9      | 159/398 [00:00<00:00, 394.31it/s]Loading weights:  61%|######    | 242/398 [00:00<00:00, 363.72it/s]Loading weights:  76%|#######5  | 302/398 [00:00<00:00, 348.17it/s]Loading weights:  88%|########8 | 351/398 [00:01<00:00, 313.18it/s]Loading weights:  98%|#########8| 392/398 [00:01<00:00, 288.61it/s]Loading weights: 100%|##########| 398/398 [00:01<00:00, 294.51it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.

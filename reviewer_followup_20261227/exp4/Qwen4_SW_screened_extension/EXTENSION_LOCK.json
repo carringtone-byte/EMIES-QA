@@ -1,0 +1,43 @@
+{
+  "created_utc": "2026-12-28T04:05:18.096701+00:00",
+  "deck_sha256": "48cae9f54f4ce5bf5b541101fea2e523aae9aeec01fa915a1e731fb1b6887cf9",
+  "full_tokenizer_preflight_sha256": "c96f3cc3fcbbacdc98852c8525da971a86fdb26e087e8b7599cdb0781be6b222",
+  "language": "sw",
+  "orders": [
+    0,
+    3,
+    4,
+    7
+  ],
+  "original_heldout_excluded": [
+    "F01",
+    "F02"
+  ],
+  "original_lock_sha256": "f7555a12184eb5ec41d59adb1818ea751b351540f52bf4d7bec952d192da4070",
+  "original_run": "Qwen4_SW_12h_additive_diagnostic",
+  "pair_ids": [
+    "sw:F04:00:recipient_values_0",
+    "sw:F04:01:recipient_values_1",
+    "sw:F04:10:recipient_values_0",
+    "sw:F04:11:recipient_values_1",
+    "sw:F06:01:recipient_values_0",
+    "sw:F06:00:recipient_values_1",
+    "sw:F06:11:recipient_values_0",
+    "sw:F06:10:recipient_values_1",
+    "sw:F09:10:recipient_values_1",
+    "sw:F09:11:recipient_values_0",
+    "sw:F09:00:recipient_values_1",
+    "sw:F09:01:recipient_values_0",
+    "sw:F11:11:recipient_values_1",
+    "sw:F11:10:recipient_values_0",
+    "sw:F11:01:recipient_values_1",
+    "sw:F11:00:recipient_values_0",
+    "sw:F15:11:recipient_values_1",
+    "sw:F15:10:recipient_values_0",
+    "sw:F15:01:recipient_values_1",
+    "sw:F15:00:recipient_values_0"
+  ],
+  "scope": "post-pilot conditional additional holdout cohort; not original pre-registered cohort; within-FP16 additive diagnostic only; no new Kiswahili validation",
+  "screening_rule": "Greedy unpatched recipient official+separate correct and ledger wrong; neutral recipient and neutral donor all three correct. One first eligible fixed-order pair per independent family. Every screened pair retained; no intervention or heldout full-swap score used in eligibility. Frozen original dev-only policies never changed. All selected pairs evaluated with all five seeds and greedy; selection conditional on greedy.",
+  "source_sha256": "350b935aa85079a0ac646f7a8c4a7f52d14698029fa332e07d9b43c1bdf5b897"
+}

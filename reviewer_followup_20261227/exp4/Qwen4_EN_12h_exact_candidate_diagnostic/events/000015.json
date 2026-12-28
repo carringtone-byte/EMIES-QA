@@ -1,0 +1,46 @@
+{
+  "cached": {
+    "correct": false,
+    "ids": [
+      21,
+      18,
+      151645
+    ],
+    "parsed": true,
+    "raw": "63",
+    "seed": null,
+    "terminated": true
+  },
+  "direct": {
+    "correct": false,
+    "ids": [
+      21,
+      18,
+      151645
+    ],
+    "parsed": true,
+    "raw": "63",
+    "seed": null,
+    "terminated": true
+  },
+  "direct_teacher_lp": {
+    "0": -28.820138931274414,
+    "16": -23.624662399291992,
+    "63": -19.10487937927246,
+    "78": -14.583253860473633,
+    "98": -10.000767707824707
+  },
+  "event": "diagnostic_old_within_runtime_gate",
+  "id": "sw:0:01:original_none:ledger",
+  "lp_repeat_error": 0.0,
+  "passed": true,
+  "repeat_teacher_lp": {
+    "0": -28.820138931274414,
+    "16": -23.624662399291992,
+    "63": -19.10487937927246,
+    "78": -14.583253860473633,
+    "98": -10.000767707824707
+  },
+  "seconds_remaining": 11952.318107128143,
+  "utc": "2026-12-28T03:35:33.335769+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "diagnostic_only": true,
+  "reason": "Original absolute shared-prompt-state insertion failed candidate shape precision identity controls. Distinct intervention: each teacher-forced candidate native prompt state plus common prompt-only delta h_target-h_recipient; genuine generation receives the same delta through absolute target on the original prompt. Zero delta is exact identity, and full sequence donor remains independent. Direct candidate capture, native full-hook/suffix gradient audit, all original thresholds, frozen split/method/budget unchanged. No heldout data accessed in policy selection. Mathematical change in score-space intervention, not evidence of absolute-state or quantized parity.",
+  "source_sha256": "8035adec2d2ee1f3cd4aa8e4fdee97523a1027ad90790bc3e104e876b8777c28",
+  "delta_source_sha256": "b0a1e9a85c77e264bda57854bcc10c1782a5098de2bd402bbdae08438a768bf1",
+  "lock_sha256": "b075b407f55135f9619ba38902ed7b9be7f50430ada073247d7a3a3bc4097350"
+}

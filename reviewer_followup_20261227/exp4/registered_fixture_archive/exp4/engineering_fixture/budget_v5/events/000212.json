@@ -1,0 +1,86 @@
+{
+  "event": "generation",
+  "operation": "ENGINEERING:F01:norm_search4:ledger:identity",
+  "seconds_remaining": 158.90298676490784,
+  "seed_rows": [
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        15,
+        18,
+        151645
+      ],
+      "parsed": true,
+      "raw": "03",
+      "seed": null,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        24,
+        18,
+        151645
+      ],
+      "parsed": true,
+      "raw": "93",
+      "seed": 17,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        16,
+        24,
+        151645
+      ],
+      "parsed": true,
+      "raw": "19",
+      "seed": 29,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        23,
+        15,
+        151645
+      ],
+      "parsed": true,
+      "raw": "80",
+      "seed": 43,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        18,
+        18,
+        151645
+      ],
+      "parsed": true,
+      "raw": "33",
+      "seed": 71,
+      "terminated": true
+    },
+    {
+      "class": "other_numeric",
+      "correct": false,
+      "ids": [
+        24,
+        19,
+        151645
+      ],
+      "parsed": true,
+      "raw": "94",
+      "seed": 101,
+      "terminated": true
+    }
+  ],
+  "utc": "2026-12-27T20:48:03.423346+00:00"
+}

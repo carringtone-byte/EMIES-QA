@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "sw:F02:01:recipient_values_0:official:capture_D",
+  "seconds": 1.140999999945052,
+  "seconds_remaining": 10072.907140016556,
+  "utc": "2026-12-28T04:08:34.613265+00:00"
+}

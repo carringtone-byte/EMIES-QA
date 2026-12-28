@@ -1,0 +1,18 @@
+C:\Users\researcher\AppData\Local\Programs\Python\Python310\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights:   0%|          | 1/398 [00:00<01:36,  4.13it/s]Loading weights:  14%|#3        | 55/398 [00:00<00:01, 181.86it/s]Loading weights:  20%|##        | 81/398 [00:00<00:01, 206.11it/s]Loading weights:  27%|##6       | 106/398 [00:00<00:01, 216.65it/s]Loading weights:  33%|###3      | 132/398 [00:00<00:01, 229.94it/s]Loading weights:  40%|###9      | 158/398 [00:00<00:01, 237.04it/s]Loading weights:  48%|####7     | 191/398 [00:00<00:00, 262.98it/s]Loading weights:  55%|#####5    | 219/398 [00:00<00:00, 257.34it/s]Loading weights:  62%|######1   | 246/398 [00:01<00:00, 240.29it/s]Loading weights:  68%|######8   | 272/398 [00:01<00:00, 245.36it/s]Loading weights:  75%|#######4  | 298/398 [00:01<00:00, 241.05it/s]Loading weights:  81%|########1 | 323/398 [00:01<00:00, 233.42it/s]Loading weights:  87%|########7 | 347/398 [00:01<00:00, 234.91it/s]Loading weights:  94%|#########3| 374/398 [00:01<00:00, 237.37it/s]Loading weights: 100%|##########| 398/398 [00:01<00:00, 227.52it/s]
+Some parameters are on the meta device because they were offloaded to the cpu.
+ROW runtime fp16_offload model None None loaded 23.02
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+ROW sentinel fp16_offload sw:0:01:original_none:ledger None None control_failed 10.92
+ROW exception fp16_offload error None None failed 0
+Traceback (most recent call last):
+  File "C:\Users\researcher\Documents\GitHub\ACME-Paper-III\reviewer_followup_20261227\exp3\run_exp3_12h_budget_memory_retry.py", line 455, in <module>
+    if __name__=='__main__':main()
+  File "C:\Users\researcher\Documents\GitHub\ACME-Paper-III\reviewer_followup_20261227\exp3\run_exp3_12h_budget_memory_retry.py", line 452, in main
+    try:worker(a)
+  File "C:\Users\researcher\Documents\GitHub\ACME-Paper-III\reviewer_followup_20261227\exp3\run_exp3_12h_budget_memory_retry.py", line 373, in worker
+    s=sentinel(r,a,by,a.stage,clock)
+  File "C:\Users\researcher\Documents\GitHub\ACME-Paper-III\reviewer_followup_20261227\exp3\run_exp3_12h_budget_memory_retry.py", line 236, in sentinel
+    if not ok:raise RuntimeError(f'{stage} sentinel numerical control failed: {id}')
+RuntimeError: fp16_offload sentinel numerical control failed: sw:0:01:original_none:ledger

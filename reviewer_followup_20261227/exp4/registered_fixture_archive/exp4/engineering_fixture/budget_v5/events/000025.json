@@ -1,0 +1,58 @@
+{
+  "audit": {
+    "gradient_audits": [
+      {
+        "grad_atol": 1e-05,
+        "grad_rtol": 0.01,
+        "margin_error": 4.1033752395946976e-07,
+        "max_candidate_score_error": 0.0,
+        "max_gradient_error": 1.6689300537109375e-06,
+        "pass": true,
+        "relative_gradient_error": 5.269552616482542e-07,
+        "score_tol": 0.002,
+        "shared_compute": {
+          "margin_backward_calls": 1,
+          "prefix_forward_tokens": 140,
+          "suffix_layers": 1,
+          "tail_forward_tokens": 17
+        },
+        "shared_seconds": 0.06300000008195639
+      },
+      {
+        "grad_atol": 1e-05,
+        "grad_rtol": 0.01,
+        "margin_error": 5.774507059186362e-07,
+        "max_candidate_score_error": 0.0,
+        "max_gradient_error": 3.2782554626464844e-06,
+        "pass": true,
+        "relative_gradient_error": 1.0948731414828217e-06,
+        "score_tol": 0.002,
+        "shared_compute": {
+          "margin_backward_calls": 1,
+          "prefix_forward_tokens": 140,
+          "suffix_layers": 1,
+          "tail_forward_tokens": 17
+        },
+        "shared_seconds": 0.0470000000204891
+      }
+    ],
+    "partial_mask_audit": {
+      "max_lp_error": 3.814697265625e-06,
+      "positions": [
+        60,
+        62,
+        68
+      ]
+    },
+    "score_candidate_max_errors": [
+      0.0,
+      0.0
+    ],
+    "status": "passed",
+    "threshold": 0.002
+  },
+  "event": "shared_attribution_audit",
+  "pair": "ENGINEERING:F00",
+  "seconds_remaining": 162.36033415794373,
+  "utc": "2026-12-27T20:47:59.965998+00:00"
+}

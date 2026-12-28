@@ -1,0 +1,6 @@
+{
+  "event": "start",
+  "operation": "sw:F01:10:recipient_values_1:signed_ig2:ledger:identity",
+  "seconds_remaining": 10249.596376419067,
+  "utc": "2026-12-28T04:05:37.924029+00:00"
+}

@@ -1,0 +1,6 @@
+{
+  "status": "FP16_WITHIN_RUNTIME_DIAGNOSTIC_ONLY",
+  "original_registered_lock_sha256": "b075b407f55135f9619ba38902ed7b9be7f50430ada073247d7a3a3bc4097350",
+  "script_sha256": "4a77e53eef55b2f135143e199d5fcdb7553928a60f08984ae7a4b0d23a2ae007",
+  "reason": "E3 numerical AR-v-TF failure .192858 nats > .06 and cross precision not established; no relaxed numerical claims. Independent same-runtime duplicate TF / exact generation sentinel, all original dev/heldout method controls required. No E4 outcomes accessed."
+}

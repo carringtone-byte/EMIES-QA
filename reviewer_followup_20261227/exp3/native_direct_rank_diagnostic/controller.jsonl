@@ -1,0 +1,5 @@
+{"kind": "child", "stage": "prepare", "status": "started", "id": 19732, "recorded_at_utc": "2026-12-28T03:26:55.054095+00:00"}
+{"kind": "child", "stage": "prepare", "status": "complete", "returncode": 0, "recorded_at_utc": "2026-12-28T03:28:02.596496+00:00"}
+{"kind": "child", "stage": "rank", "status": "started", "id": 28484, "recorded_at_utc": "2026-12-28T03:28:02.621129+00:00"}
+{"kind": "child", "stage": "rank", "status": "complete", "returncode": 0, "recorded_at_utc": "2026-12-28T03:28:35.525390+00:00"}
+{"kind": "controller", "status": "finished", "recorded_at_utc": "2026-12-28T03:28:35.543322+00:00"}

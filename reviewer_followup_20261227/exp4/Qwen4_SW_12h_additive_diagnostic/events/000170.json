@@ -1,0 +1,86 @@
+{
+  "event": "generation",
+  "operation": "sw:F01:10:recipient_values_1:recipient_neutral:ledger:base",
+  "seconds_remaining": 10324.016362428665,
+  "seed_rows": [
+    {
+      "class": "correct_recipient",
+      "correct": true,
+      "ids": [
+        20,
+        22,
+        151645
+      ],
+      "parsed": true,
+      "raw": "57",
+      "seed": null,
+      "terminated": true
+    },
+    {
+      "class": "correct_recipient",
+      "correct": true,
+      "ids": [
+        20,
+        22,
+        151645
+      ],
+      "parsed": true,
+      "raw": "57",
+      "seed": 17,
+      "terminated": true
+    },
+    {
+      "class": "correct_recipient",
+      "correct": true,
+      "ids": [
+        20,
+        22,
+        151645
+      ],
+      "parsed": true,
+      "raw": "57",
+      "seed": 29,
+      "terminated": true
+    },
+    {
+      "class": "correct_recipient",
+      "correct": true,
+      "ids": [
+        20,
+        22,
+        151645
+      ],
+      "parsed": true,
+      "raw": "57",
+      "seed": 43,
+      "terminated": true
+    },
+    {
+      "class": "correct_recipient",
+      "correct": true,
+      "ids": [
+        20,
+        22,
+        151645
+      ],
+      "parsed": true,
+      "raw": "57",
+      "seed": 71,
+      "terminated": true
+    },
+    {
+      "class": "correct_recipient",
+      "correct": true,
+      "ids": [
+        20,
+        22,
+        151645
+      ],
+      "parsed": true,
+      "raw": "57",
+      "seed": 101,
+      "terminated": true
+    }
+  ],
+  "utc": "2026-12-28T04:04:23.504043+00:00"
+}

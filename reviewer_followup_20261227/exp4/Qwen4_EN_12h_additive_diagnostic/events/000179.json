@@ -1,0 +1,86 @@
+{
+  "event": "generation",
+  "operation": "en:F01:10:recipient_values_1:donor:ledger:base",
+  "seconds_remaining": 11839.385801792145,
+  "seed_rows": [
+    {
+      "class": "recipient_wrong_field",
+      "correct": false,
+      "ids": [
+        16,
+        24,
+        151645
+      ],
+      "parsed": true,
+      "raw": "19",
+      "seed": null,
+      "terminated": true
+    },
+    {
+      "class": "recipient_wrong_field",
+      "correct": false,
+      "ids": [
+        16,
+        24,
+        151645
+      ],
+      "parsed": true,
+      "raw": "19",
+      "seed": 17,
+      "terminated": true
+    },
+    {
+      "class": "recipient_wrong_field",
+      "correct": false,
+      "ids": [
+        16,
+        24,
+        151645
+      ],
+      "parsed": true,
+      "raw": "19",
+      "seed": 29,
+      "terminated": true
+    },
+    {
+      "class": "recipient_wrong_field",
+      "correct": false,
+      "ids": [
+        16,
+        24,
+        151645
+      ],
+      "parsed": true,
+      "raw": "19",
+      "seed": 43,
+      "terminated": true
+    },
+    {
+      "class": "recipient_wrong_field",
+      "correct": false,
+      "ids": [
+        16,
+        24,
+        151645
+      ],
+      "parsed": true,
+      "raw": "19",
+      "seed": 71,
+      "terminated": true
+    },
+    {
+      "class": "recipient_wrong_field",
+      "correct": false,
+      "ids": [
+        16,
+        24,
+        151645
+      ],
+      "parsed": true,
+      "raw": "19",
+      "seed": 101,
+      "terminated": true
+    }
+  ],
+  "utc": "2026-12-28T03:40:27.874504+00:00"
+}

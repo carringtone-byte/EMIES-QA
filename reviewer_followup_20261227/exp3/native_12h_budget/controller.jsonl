@@ -1,0 +1,8 @@
+{"kind": "controller", "id": "start", "status": "started", "deadline_utc": "2026-12-28T04:30:00+00:00", "cpu_minutes": 32.0, "scope": "hard timeout around owned child processes, no other processes touched", "recorded_at_utc": "2026-12-28T00:57:47.705348+00:00"}
+{"kind": "child", "stage": "bf16_cpu", "id": "3672", "status": "started", "stage_end_utc": "2026-12-28T01:29:47.725128+00:00", "recorded_at_utc": "2026-12-28T00:57:47.731177+00:00"}
+{"kind": "child", "stage": "bf16_cpu", "id": "3672", "status": "completed", "returncode": 0, "seconds": 1044.2487831115723, "recorded_at_utc": "2026-12-28T01:15:11.974418+00:00"}
+{"kind": "child", "stage": "fp16_offload", "id": "8176", "status": "started", "stage_end_utc": "2026-12-28T03:55:00+00:00", "recorded_at_utc": "2026-12-28T01:15:11.998491+00:00"}
+{"kind": "child", "stage": "fp16_offload", "id": "8176", "status": "failed", "returncode": 1, "seconds": 26.61836886405945, "recorded_at_utc": "2026-12-28T01:15:38.610505+00:00"}
+{"kind": "child", "stage": "rank_fp16", "id": "10900", "status": "started", "stage_end_utc": "2026-12-28T04:30:00+00:00", "recorded_at_utc": "2026-12-28T01:15:38.631609+00:00"}
+{"kind": "child", "stage": "rank_fp16", "id": "10900", "status": "completed", "returncode": 0, "seconds": 7.714462518692017, "recorded_at_utc": "2026-12-28T01:15:46.340848+00:00"}
+{"kind": "controller", "id": "end", "status": "returned", "deadline_utc": "2026-12-28T04:30:00+00:00", "recorded_at_utc": "2026-12-28T01:15:46.355836+00:00"}

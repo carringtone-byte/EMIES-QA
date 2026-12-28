@@ -1,0 +1,54 @@
+{
+  "attribution_scope": "one late cut; two development and two held-out families fixed before outcomes; not generalized",
+  "created_utc": "2026-12-27T20:47:41.449195+00:00",
+  "cut_rule": "floor(3*n_layers/4), bounded to last layer input",
+  "heldout_access": "not read by selection, no heldout full-swap effect or score informs any policy",
+  "language": "en",
+  "methods": [
+    "signed_ig2",
+    "local_search2",
+    "norm_search4",
+    "random_search4"
+  ],
+  "model_label": "Qwen3-4B",
+  "model_path": "D:\\ACME_Paper_III_Panel_Weights\\qwen3_4b_native_verified",
+  "nodes": 2,
+  "review_scope": "EN independently authored, source+neutral variants unreviewed as new-family bilingual material; no SW inference or human review claim",
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "seeds_on_family": "F01",
+  "selected": {
+    "development": [
+      "en:F00:00:recipient_values_0",
+      "en:F03:11:recipient_values_1"
+    ],
+    "heldout": [
+      "en:F01:10:recipient_values_1",
+      "en:F02:01:recipient_values_0"
+    ]
+  },
+  "source_deck_sha256": "0794487c8a5f39cb5ae80dfefc35d8014922cdf164e82a8ae5de42c81d1dcc22",
+  "source_sha256": {
+    "exp3\\benchmark_native_offload.py": "8a051ed3c5b241d9ac9c7db9f920aaad3ae7bade9640e5238cba1caa525e2484",
+    "exp3\\native_runner.py": "ebd236cc91988eff1bc49c600889e69c82a87cbbf6c6f83658031d1c3ef9b001",
+    "exp4\\budget_exp4.py": "f45dcd84b1160ffb504d7935a0081a5fb74540464c0985b60e2f09aa646223cf",
+    "exp4\\prospective_core.py": "2d0509c4afc668c29f8e1d3cc4a24d179c0f5cf3a50f9a76fa8db8fdfe46acbe",
+    "exp4\\run_exp4.py": "52aa182a6f11b557c8abc640fff4fe754ddaa252dcfe94d41f5e1fe7598495fd",
+    "exp4\\shared_prefix_gradient.py": "8261511ea85431c462024abf71c6936a57d66b7ce87fe699c40625016982f68c"
+  },
+  "split_sha256": {
+    "development": "135017b2d554d4b8e87954a02682b7535baa1c67f1dc441e9790f23140aaac3e",
+    "heldout": "bb14abc2ec35d472262d2602d96c013252cf5b3761c7dbfc386cd67e6f9b0216"
+  },
+  "status": "prospective_EN_only_pilot_not_bilingual_confirmatory",
+  "terminal_score": "log P(recipient answer+EOS) - logsumexp P(each of 8 rivals+EOS)",
+  "token_budget": 3,
+  "version": "E4-12H-PROSPECTIVE-PILOT-v5",
+  "weighted_pass_budget": 4,
+  "weights_pin_manifest_sha256": "ee48b777e8e62ca1af4f70d1b3ceb6f7fead8c20aecf68ae033858c6748114b4"
+}

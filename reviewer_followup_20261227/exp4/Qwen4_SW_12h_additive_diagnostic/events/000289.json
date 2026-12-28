@@ -1,0 +1,6 @@
+{
+  "event": "start",
+  "operation": "sw:F01:10:recipient_values_1:local_search2:separate:same_condition",
+  "seconds_remaining": 10204.262050628662,
+  "utc": "2026-12-28T04:06:23.258355+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "all_screened": 20,
+  "eligible_pairs": 0,
+  "policy_sha256": "af81367bb03565574847b7acbe1b879db3fba2804d5e31466a1ecbb8af602c94",
+  "screen_sha256": {
+    "sw:F04:00:recipient_values_0": "b117c477e0dfa80798a02d7035200a988f944aa7ea60cbbbe5d265321ab22146",
+    "sw:F04:01:recipient_values_1": "b168d65ca5aa919578afa9ddd481e8a7244d6e32c62f62cbb956da19e792d2f6",
+    "sw:F04:10:recipient_values_0": "8de382b0c30c168b9de39aaa27a5d2dbc7533aeec136be8e1a337a5fbc9b5894",
+    "sw:F04:11:recipient_values_1": "836aba311ee8ef6f3b5df460d177de1bf46fe82b265f626f13799b68ace730ea",
+    "sw:F06:00:recipient_values_1": "c0c2f3a629b955f6b597695e39ce2d47583103abd5e1008ef49b7daaad4e05eb",
+    "sw:F06:01:recipient_values_0": "d43cbac74383f1119da0a14fce6b6899d4ecb5294dbd11eaeb9d65aa52907b69",
+    "sw:F06:10:recipient_values_1": "1c6ff03d1064382f291fb3f24efa0cbb3786470bb3e5a46f0af6ee172f0c1b61",
+    "sw:F06:11:recipient_values_0": "43d71566812bb85e631aca374c27562afab9a5c902a9e40ec12badced622551b",
+    "sw:F09:00:recipient_values_1": "cd847b16ef9ca781f0f1e9ff10c40a120e72fd70f3fc43c5d45dd74f7698c169",
+    "sw:F09:01:recipient_values_0": "259012c7bedaeb3de8f3907c5d678226275529137f50de4b82a0179e7290011c",
+    "sw:F09:10:recipient_values_1": "94feec760347248e02582f28e318968a23772a117d0074e1bfcdd0234e1d64d6",
+    "sw:F09:11:recipient_values_0": "40f37b313f0b703768fe60d4463040285568f23553b0d9579a750e3436bc7e0f",
+    "sw:F11:00:recipient_values_0": "688908f95ca472f0f5a15970c2129f54ba43abd295028e4876cf37f3b986755b",
+    "sw:F11:01:recipient_values_1": "787dc71071bc31278d07ced4afae9ea2d776d4d16b82309ca874d99807548296",
+    "sw:F11:10:recipient_values_0": "2fd6e299e09ab115d158edbb4fcffb69b5d2f5a6a6f35787c6fe121cade135cb",
+    "sw:F11:11:recipient_values_1": "09862894b162f2f1e70a747d1e3a49f9b588652b6ba03a913bd2cc9eb719b7bd",
+    "sw:F15:00:recipient_values_0": "dd7331e0a38dd7a12184dba0c5af5ed2e7cf0e44ab3ae9ba1ef78e48586d57d6",
+    "sw:F15:01:recipient_values_1": "8a5194f89b426c01303220fbcc3c72c62e6ff62c23a9bc6c493a368085e185e1",
+    "sw:F15:10:recipient_values_0": "48ccb03fc1dcecd97ec0e7e35e918dba455d00811393c5856795d67b4cec8aed",
+    "sw:F15:11:recipient_values_1": "610e5f66f2e244b2b60f9049debc9e56cda6e9e09cab3f907499a1c820d8d44c"
+  },
+  "sealed_before_any_patch": true,
+  "selected": []
+}

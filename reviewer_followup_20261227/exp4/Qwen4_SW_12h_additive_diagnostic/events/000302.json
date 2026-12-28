@@ -1,0 +1,7 @@
+{
+  "event": "end",
+  "operation": "sw:F01:10:recipient_values_1:norm_search4:ledger:identity",
+  "seconds": 3.031000000075437,
+  "seconds_remaining": 10189.0803835392,
+  "utc": "2026-12-28T04:06:38.440022+00:00"
+}

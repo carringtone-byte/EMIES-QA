@@ -1,0 +1,13 @@
+{
+  "candidate_batch": 3,
+  "capture_backend": "shared",
+  "cut": 1,
+  "event": "runtime_init",
+  "hardware_ram_gib": 7.085659027099609,
+  "n_layers": 2,
+  "runtime": "fixture",
+  "score_backend": "shared",
+  "seconds_remaining": 163.90686535835266,
+  "temperature": 0.35,
+  "utc": "2026-12-27T20:47:58.419467+00:00"
+}

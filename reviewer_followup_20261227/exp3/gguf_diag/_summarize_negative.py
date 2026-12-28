@@ -1,0 +1,15 @@
+from pathlib import Path
+p=Path(r'C:\Users\researcher\Documents\GitHub\ACME-Paper-III\reviewer_followup_20261227\exp3\gguf_diag\summarize_gguf_diagnostic.py')
+s=p.read_text(encoding='utf8')
+s=s.replace("Path(f).read_text(encoding='utf8')","Path(f).read_text(encoding='utf-8-sig')")
+s=s.replace("endpoint={r['id']:r for r in rows if r['kind']=='endpoint' and r['status']=='measured'};cut=", "observed={r['id']:r for r in rows if r['kind']=='endpoint'};endpoint={r['id']:r for r in rows if r['kind']=='endpoint' and r['status']=='measured'};cut=")
+s=s.replace("for id,r in endpoint.items():","for id,r in observed.items():",1)
+s=s.replace("num_endpoints=len(endpoint),num_cuts=", "num_endpoints=len(endpoint),num_observed_endpoints=len(observed),observed_endpoints=list(observed.values()),num_cuts=")
+s=s.replace("Actually measured endpoint pairs: {len(endpoint)};","Observed endpoint pairs: {len(observed)}; endpoint pairs passing preregistered controls: {len(endpoint)};")
+s=s.replace("for id,z in endpoint.items():lines.append", "for id,z in observed.items():lines.append")
+s=s.replace("Exact CPU/Vulkan response parity | Complete margin baseline/mention |","Exact CPU/Vulkan response parity | Cached complete margin baseline/mention | Control status / TF error |")
+s=s.replace("|---|---:|---|---|---|---|']","|---|---:|---|---|---|---|---|']")
+s=s.replace("{z['a']['margin']:.4f}/{z['b']['margin']:.4f} |\")","{z['a']['margin']:.4f}/{z['b']['margin']:.4f} | {z['status']} / {z.get('teacher_forced_lp_error')} |\")")
+s=s.replace("Raw generation seeds, complete candidate+EOS log probabilities, source values","Endpoint observations that fail the direct teacher-forced/cache parity control are retained as actual raw outputs, not validated mechanism results. Raw generation seeds, complete candidate+EOS log probabilities, source values")
+p.write_text(s,encoding='utf8')
+

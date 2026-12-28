@@ -1,0 +1,9 @@
+{
+  "audit": {
+    "status": "direct"
+  },
+  "event": "shared_attribution_audit",
+  "pair": "en:F00:00:recipient_values_0",
+  "seconds_remaining": 11898.990610599518,
+  "utc": "2026-12-28T03:39:28.269695+00:00"
+}

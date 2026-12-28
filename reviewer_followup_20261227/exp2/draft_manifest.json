@@ -1,0 +1,45 @@
+{
+  "status": "DRAFT - HUMAN REVIEW NOT PERFORMED",
+  "families": 20,
+  "development": [
+    "F00",
+    "F03",
+    "F05",
+    "F07",
+    "F10",
+    "F13",
+    "F16",
+    "F18"
+  ],
+  "heldout": [
+    "F01",
+    "F02",
+    "F04",
+    "F06",
+    "F08",
+    "F09",
+    "F11",
+    "F12",
+    "F14",
+    "F15",
+    "F17",
+    "F19"
+  ],
+  "seeds": [
+    17,
+    29,
+    43,
+    71,
+    101
+  ],
+  "counts": {
+    "draft_deck.jsonl": 9560,
+    "donor_deck.jsonl": 2880,
+    "neutral_candidates.jsonl": 2880
+  },
+  "sha256": {
+    "draft_deck.jsonl": "446e1661623da41f8292f82404467c8f7364e87841ff7256ef8819b83ae21004",
+    "donor_deck.jsonl": "b2dfd5d781ccd2914a527c8b9726b67e14f504c307c260de8a0074ffa8d77801",
+    "neutral_candidates.jsonl": "32afab2a7f47b4f1c63e558cad94ba72d55886394383abde81962d2718d2419f"
+  }
+}

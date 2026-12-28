@@ -1,0 +1,6 @@
+{
+  "event": "start",
+  "operation": "sw:F02:01:recipient_values_0:signed_ig2:ledger:score",
+  "seconds_remaining": 10053.281888723373,
+  "utc": "2026-12-28T04:08:54.238517+00:00"
+}

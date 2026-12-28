@@ -1,0 +1,127 @@
+{
+  "analysis_scope": "FP16_WITHIN_RUNTIME_DIAGNOSTIC_ONLY; prospective_EN_only_pilot_not_bilingual_confirmatory",
+  "capture_audit": [
+    {
+      "direct_seconds": 8.577999999979511,
+      "max_candidate_lp_error": 0.09375572204589844,
+      "pass": false,
+      "relative_tol": 0.005,
+      "score_tol": 0.02,
+      "shared_seconds": 9.079000000027008,
+      "state_max_errors": {
+        "27": 0.25390625
+      },
+      "state_relative_L2_errors": {
+        "27": 0.00035966007271781564
+      },
+      "state_tol": 0.02,
+      "status": "failed"
+    },
+    {
+      "direct_seconds": 8.640999999945052,
+      "max_candidate_lp_error": 0.26615333557128906,
+      "pass": false,
+      "relative_tol": 0.005,
+      "score_tol": 0.02,
+      "shared_seconds": 9.156000000075437,
+      "state_max_errors": {
+        "27": 0.63818359375
+      },
+      "state_relative_L2_errors": {
+        "27": 0.0003815894015133381
+      },
+      "state_tol": 0.02,
+      "status": "failed"
+    }
+  ],
+  "family": "F03",
+  "id": "en:F03:11:recipient_values_1",
+  "language": "en",
+  "literal_boundary_audit": {
+    "control": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "donor": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes another item of information.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes another item of information.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes another item of information.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    },
+    "recipient": {
+      "ledger": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "official": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      },
+      "separate": {
+        "cue_punctuation": [
+          "."
+        ],
+        "cue_text": "The work order includes the seed tray count.",
+        "cue_to_question_separator": " ",
+        "instruction_to_cue_separator": " "
+      }
+    }
+  },
+  "model": "Qwen3-4B",
+  "neutral_extended_index": null,
+  "neutral_punctuation_variant": false,
+  "pair_sha256": "cb31c8c259f89d882c790b5b3adfc9f85dd0385f8393cf438d7ba292d3e6288a",
+  "split": "development",
+  "status": "capture_parity_failed",
+  "world": "11"
+}

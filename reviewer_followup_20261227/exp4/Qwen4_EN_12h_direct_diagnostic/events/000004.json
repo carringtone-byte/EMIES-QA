@@ -1,0 +1,7 @@
+{
+  "event": "prior_failed_runtime_gate",
+  "scope": "DIAGNOSTIC ONLY: no BF16 or cached / TF score equivalence claim",
+  "seconds_remaining": 11974.130065202713,
+  "sha256": "6186da8d48860fc49c3dcf0e7515c776aa4a0af409da4a9447de091f3208b650",
+  "utc": "2026-12-28T03:32:21.637692+00:00"
+}

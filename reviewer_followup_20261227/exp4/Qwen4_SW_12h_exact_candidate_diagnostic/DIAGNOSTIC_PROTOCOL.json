@@ -1,0 +1,7 @@
+{
+  "diagnostic_only": true,
+  "reason": "Shared capture optimization failed candidate-score parity on both fixed development pairs. Use original direct candidate-by-candidate capture/evaluate backend instead, without changing candidate score tolerances, identity/empty/full controls, gradient parity, pair/mask selection, or any heldout rule. Original failures preserved. No heldout outcomes accessed.",
+  "prior_run": "Qwen4_SW_12h_direct_diagnostic",
+  "source_sha256": "3f525af8ff900c5d5ee00737466c03b6b0b2a0244a89c0bcbe562a201fc783d7",
+  "lock_sha256": "f7555a12184eb5ec41d59adb1818ea751b351540f52bf4d7bec952d192da4070"
+}

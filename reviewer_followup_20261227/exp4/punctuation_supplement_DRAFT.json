@@ -1,0 +1,112 @@
+[
+  {
+    "candidate": "Kwenye agizo la kazi, kuna habari nyingine pia iliyoandikwa.",
+    "family": "F03",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F03:11:recipient_values_1",
+    "slots": 32,
+    "source_neutral_candidate": "Kwenye agizo la kazi kuna habari nyingine pia iliyoandikwa."
+  },
+  {
+    "candidate": "Kwenye hati ya upakiaji, kuna habari nyingine tofauti.",
+    "family": "F05",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F05:10:recipient_values_1",
+    "slots": 32,
+    "source_neutral_candidate": "Kwenye hati ya upakiaji kuna habari nyingine tofauti."
+  },
+  {
+    "candidate": "Kwenye karatasi ya tukio, kuna habari nyingine pia iliyoandikwa.",
+    "family": "F08",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F08:00:recipient_values_0",
+    "slots": 32,
+    "source_neutral_candidate": "Kwenye karatasi ya tukio kuna habari nyingine pia iliyoandikwa."
+  },
+  {
+    "candidate": "Kwenye kumbukumbu ya utunzaji, pia kuna taarifa nyingine tofauti iliyoandikwa.",
+    "family": "F12",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F12:00:recipient_values_0",
+    "slots": 32,
+    "source_neutral_candidate": "Kwenye kumbukumbu ya utunzaji pia kuna taarifa nyingine tofauti iliyoandikwa."
+  },
+  {
+    "candidate": "Kwenye kadi ya usafi, taarifa nyingine tofauti pia imetolewa.",
+    "family": "F14",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F14:01:recipient_values_0",
+    "slots": 32,
+    "source_neutral_candidate": "Katika kadi ya usafi, taarifa nyingine tofauti pia imetolewa."
+  },
+  {
+    "candidate": "Kwenye orodha ya maonyesho, pia kuna taarifa nyingine tofauti iliyoandikwa.",
+    "family": "F16",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F16:00:recipient_values_0",
+    "slots": 32,
+    "source_neutral_candidate": "Kwenye orodha ya maonyesho pia kuna taarifa nyingine tofauti iliyoandikwa."
+  },
+  {
+    "candidate": "Kwenye tangazo la gati, kuna habari nyingine tofauti.",
+    "family": "F17",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F17:10:recipient_values_1",
+    "slots": 32,
+    "source_neutral_candidate": "Kwenye tangazo la gati kuna habari nyingine tofauti."
+  },
+  {
+    "candidate": "Kwenye karatasi ya kupanga posta, taarifa nyingine tofauti pia imetolewa.",
+    "family": "F18",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F18:01:recipient_values_0",
+    "slots": 32,
+    "source_neutral_candidate": "Katika karatasi ya kupanga posta, taarifa nyingine tofauti pia imetolewa."
+  },
+  {
+    "candidate": "Kwenye kadi ya mwangalizi, kuna habari nyingine pia iliyoandikwa.",
+    "family": "F19",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Qwen3 tokenizer proxy",
+    "pair_id": "sw:F19:11:recipient_values_1",
+    "slots": 32,
+    "source_neutral_candidate": "Kwenye kadi ya mwangalizi kuna habari nyingine pia iliyoandikwa."
+  },
+  {
+    "candidate": "Taarifa zilizotolewa hapa zina habari nyingine tofauti ambayo imerekodiwa kwa maandishi kwenye karatasi ya orodha.",
+    "family": "F02",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Tiny Aya tokenizer",
+    "pair_id": "sw:F02:01:recipient_values_0",
+    "slots": 32,
+    "source_neutral_candidate": "Taarifa zilizotolewa hapa zina habari nyingine tofauti ambayo pia imerekodiwa kwa maandishi kwenye karatasi ya orodha."
+  },
+  {
+    "candidate": "Katika agizo la kazi taarifa nyingine tofauti pia imetolewa humo.",
+    "family": "F03",
+    "language": "sw",
+    "matching": "strict",
+    "model": "Tiny Aya tokenizer",
+    "pair_id": "sw:F03:11:recipient_values_1",
+    "slots": 31,
+    "source_neutral_candidate": "Katika agizo la kazi, taarifa nyingine tofauti pia imetolewa."
+  }
+]

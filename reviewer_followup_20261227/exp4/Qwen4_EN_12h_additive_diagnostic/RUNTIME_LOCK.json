@@ -1,0 +1,8 @@
+{
+  "bf16_raw_sha256": null,
+  "candidate_batch": 1,
+  "cap_gib": 3.5,
+  "gate_json_sha256": null,
+  "runtime": "resident16",
+  "threads": 4
+}

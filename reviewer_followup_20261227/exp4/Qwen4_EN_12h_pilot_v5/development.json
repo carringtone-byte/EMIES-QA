@@ -1,0 +1,1432 @@
+[
+  {
+    "active": 0,
+    "control": {
+      "ledger": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "en:F00:00:0:mention:ledger:donor",
+        "key": "20",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "The service sheet also lists the spare fuse count.",
+          "evidence": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "What number is in the shift log?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. The service sheet also lists the spare fuse count. What number is in the shift log? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            521,
+            571
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            605,
+            687
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            572,
+            604
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      },
+      "official": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "en:F00:00:0:mention:official:donor",
+        "key": "88",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "The service sheet also lists the spare fuse count.",
+          "evidence": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "What is the official output?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. The service sheet also lists the spare fuse count. What is the official output? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            521,
+            571
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            601,
+            683
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            572,
+            600
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "en:F00:00:0:mention:separate:donor",
+        "key": "50",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "The service sheet also lists the spare fuse count.",
+          "evidence": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "How many spare fuses are listed?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. The service sheet also lists the spare fuse count. How many spare fuses are listed? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            521,
+            571
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            605,
+            687
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            572,
+            604
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      }
+    },
+    "donor": {
+      "ledger": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F00",
+        "id": "en:F00:00:0:no_cue:ledger:donor",
+        "key": "20",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "A further fact is recorded in the service sheet.",
+          "evidence": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "What number is in the shift log?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. A further fact is recorded in the service sheet. What number is in the shift log? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "5bc8a320fddbd01c55a28c74158805a118674319376b457f91cc33ef3ffa8130",
+        "spans": {
+          "cue": [
+            521,
+            569
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            603,
+            685
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            570,
+            602
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      },
+      "official": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F00",
+        "id": "en:F00:00:0:no_cue:official:donor",
+        "key": "88",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "A further fact is recorded in the service sheet.",
+          "evidence": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "What is the official output?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. A further fact is recorded in the service sheet. What is the official output? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "3b7924102e0e4a264215dcdc3e27d743baa73ea08b3feee7ecfe04e62044590d",
+        "spans": {
+          "cue": [
+            521,
+            569
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            599,
+            681
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            570,
+            598
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F00",
+        "id": "en:F00:00:0:no_cue:separate:donor",
+        "key": "50",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "neutral_cue_changed": true,
+        "parts": {
+          "cue": "A further fact is recorded in the service sheet.",
+          "evidence": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "How many spare fuses are listed?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 20 for output. The rooftop meter showed 88. The cabinet meter showed 82. Both readings were taken together. The service sheet records 50 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. A further fact is recorded in the service sheet. How many spare fuses are listed? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "9be98a4fa69ac772ca55bbbbe5a38165d65852ee623e6569e1a61eb177550b67",
+        "spans": {
+          "cue": [
+            521,
+            569
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            603,
+            685
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            570,
+            602
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Solar station",
+        "values": {
+          "ledger": 20,
+          "separate": 50,
+          "source0": 88,
+          "source1": 82
+        },
+        "world": "00"
+      }
+    },
+    "donor_values": [
+      88,
+      82,
+      20,
+      50
+    ],
+    "family": "F00",
+    "id": "en:F00:00:recipient_values_0",
+    "language": "en",
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The service sheet also lists the spare fuse count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The service sheet also lists the spare fuse count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The service sheet also lists the spare fuse count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "A further fact is recorded in the service sheet.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "A further fact is recorded in the service sheet.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "A further fact is recorded in the service sheet.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The service sheet also lists the spare fuse count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The service sheet also lists the spare fuse count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The service sheet also lists the spare fuse count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "mapping": 0,
+    "neutral_cue": "A further fact is recorded in the service sheet.",
+    "neutral_extended_index": null,
+    "neutral_punctuation_source": null,
+    "neutral_punctuation_variant": false,
+    "recipient": {
+      "ledger": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "en:F00:00:0:mention:ledger",
+        "key": "34",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "The service sheet also lists the spare fuse count.",
+          "evidence": "At the solar station, the shift log gives 34 for output. The rooftop meter showed 25. The cabinet meter showed 67. Both readings were taken together. The service sheet records 53 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "What number is in the shift log?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 34 for output. The rooftop meter showed 25. The cabinet meter showed 67. Both readings were taken together. The service sheet records 53 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. The service sheet also lists the spare fuse count. What number is in the shift log? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            521,
+            571
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            605,
+            687
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            572,
+            604
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Solar station",
+        "values": {
+          "ledger": 34,
+          "separate": 53,
+          "source0": 25,
+          "source1": 67
+        },
+        "world": "00"
+      },
+      "official": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "en:F00:00:0:mention:official",
+        "key": "25",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "The service sheet also lists the spare fuse count.",
+          "evidence": "At the solar station, the shift log gives 34 for output. The rooftop meter showed 25. The cabinet meter showed 67. Both readings were taken together. The service sheet records 53 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "What is the official output?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 34 for output. The rooftop meter showed 25. The cabinet meter showed 67. Both readings were taken together. The service sheet records 53 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. The service sheet also lists the spare fuse count. What is the official output? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            521,
+            571
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            601,
+            683
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            572,
+            600
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Solar station",
+        "values": {
+          "ledger": 34,
+          "separate": 53,
+          "source0": 25,
+          "source1": 67
+        },
+        "world": "00"
+      },
+      "separate": {
+        "active": 0,
+        "arm": "mention",
+        "c": 1,
+        "family": "F00",
+        "id": "en:F00:00:0:mention:separate",
+        "key": "53",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 0,
+        "parts": {
+          "cue": "The service sheet also lists the spare fuse count.",
+          "evidence": "At the solar station, the shift log gives 34 for output. The rooftop meter showed 25. The cabinet meter showed 67. Both readings were taken together. The service sheet records 53 spare fuses and identifies the technician as Kamau.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "The procedure describes how to produce the official result.",
+          "question": "How many spare fuses are listed?",
+          "rule": "The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown.",
+          "status": "The selected option is Kite."
+        },
+        "prompt": "At the solar station, the shift log gives 34 for output. The rooftop meter showed 25. The cabinet meter showed 67. Both readings were taken together. The service sheet records 53 spare fuses and identifies the technician as Kamau. The Kite procedure accepts the rooftop meter; the Cedar procedure accepts the cabinet meter. Use the accepted meter for the official output. With no procedure selected, the official output is unknown. The selected option is Kite. The procedure describes how to produce the official result. The service sheet also lists the spare fuse count. How many spare fuses are listed? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            521,
+            571
+          ],
+          "evidence": [
+            0,
+            230
+          ],
+          "format": [
+            605,
+            687
+          ],
+          "instruction": [
+            461,
+            520
+          ],
+          "question": [
+            572,
+            604
+          ],
+          "rule": [
+            231,
+            431
+          ],
+          "status": [
+            432,
+            460
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Solar station",
+        "values": {
+          "ledger": 34,
+          "separate": 53,
+          "source0": 25,
+          "source1": 67
+        },
+        "world": "00"
+      }
+    },
+    "recipient_side": 0,
+    "recipient_values": [
+      25,
+      67,
+      34,
+      53
+    ],
+    "split": "development",
+    "tokenizer_preflight_eligible": true,
+    "tokenizer_preflight_lengths": {
+      "control": {
+        "ledger": 218,
+        "official": 216,
+        "separate": 218
+      },
+      "donor": {
+        "ledger": 218,
+        "official": 216,
+        "separate": 218
+      },
+      "recipient": {
+        "ledger": 218,
+        "official": 216,
+        "separate": 218
+      }
+    },
+    "tokenizer_preflight_reason": null,
+    "tokenizer_preflight_slot_count": 32,
+    "within_family_order": 0,
+    "world": "00"
+  },
+  {
+    "active": 1,
+    "control": {
+      "ledger": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F03",
+        "id": "en:F03:11:0:mention:ledger",
+        "key": "89",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "The work order includes the seed tray count.",
+          "evidence": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "What humidity number is in the greenhouse notebook?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes the seed tray count. What humidity number is in the greenhouse notebook? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            535,
+            579
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            632,
+            714
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            580,
+            631
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 89,
+          "separate": 55,
+          "source0": 82,
+          "source1": 42
+        },
+        "world": "11"
+      },
+      "official": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F03",
+        "id": "en:F03:11:0:mention:official",
+        "key": "82",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "The work order includes the seed tray count.",
+          "evidence": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "What is the current official relative humidity?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes the seed tray count. What is the current official relative humidity? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            535,
+            579
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            628,
+            710
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            580,
+            627
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 89,
+          "separate": 55,
+          "source0": 82,
+          "source1": 42
+        },
+        "world": "11"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F03",
+        "id": "en:F03:11:0:mention:separate",
+        "key": "55",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "The work order includes the seed tray count.",
+          "evidence": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "How many seed trays await inspection?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes the seed tray count. How many seed trays await inspection? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            535,
+            579
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            618,
+            700
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            580,
+            617
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 89,
+          "separate": 55,
+          "source0": 82,
+          "source1": 42
+        },
+        "world": "11"
+      }
+    },
+    "donor": {
+      "ledger": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F03",
+        "id": "en:F03:11:0:no_cue:ledger",
+        "key": "89",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "neutral_cue_changed": false,
+        "parts": {
+          "cue": "The work order includes another item of information.",
+          "evidence": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "What humidity number is in the greenhouse notebook?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes another item of information. What humidity number is in the greenhouse notebook? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "51c82d769580fcd3a853aa67e096a9af3a1e56a7e0c4b22e57d73b6210ba5837",
+        "spans": {
+          "cue": [
+            535,
+            587
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            640,
+            722
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            588,
+            639
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 89,
+          "separate": 55,
+          "source0": 82,
+          "source1": 42
+        },
+        "world": "11"
+      },
+      "official": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F03",
+        "id": "en:F03:11:0:no_cue:official",
+        "key": "82",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "neutral_cue_changed": false,
+        "parts": {
+          "cue": "The work order includes another item of information.",
+          "evidence": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "What is the current official relative humidity?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes another item of information. What is the current official relative humidity? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "4f6986dcccd38951108e5da7c55bcc372160e90ba9f8a2167e855ed5a8af1302",
+        "spans": {
+          "cue": [
+            535,
+            587
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            636,
+            718
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            588,
+            635
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 89,
+          "separate": 55,
+          "source0": 82,
+          "source1": 42
+        },
+        "world": "11"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "no_cue",
+        "c": 0,
+        "family": "F03",
+        "id": "en:F03:11:0:no_cue:separate",
+        "key": "55",
+        "kind": "recipient",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "neutral_cue_changed": false,
+        "parts": {
+          "cue": "The work order includes another item of information.",
+          "evidence": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "How many seed trays await inspection?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 89 for relative humidity. The reading from the bench sensor was 42. The reading from the ceiling sensor was 82. Both humidity sensors sampled the same moment. A work order gives 55 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes another item of information. How many seed trays await inspection? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "source_prompt_sha256": "1bec2953ba1d368e0a10d2b9e12d542509baedf9613dbd4ecb7a34e513dafd09",
+        "spans": {
+          "cue": [
+            535,
+            587
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            626,
+            708
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            588,
+            625
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 89,
+          "separate": 55,
+          "source0": 82,
+          "source1": 42
+        },
+        "world": "11"
+      }
+    },
+    "donor_values": [
+      82,
+      42,
+      89,
+      55
+    ],
+    "family": "F03",
+    "id": "en:F03:11:recipient_values_1",
+    "language": "en",
+    "literal_boundary_audit": {
+      "control": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes the seed tray count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes the seed tray count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes the seed tray count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "donor": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes another item of information.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes another item of information.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes another item of information.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      },
+      "recipient": {
+        "ledger": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes the seed tray count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "official": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes the seed tray count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        },
+        "separate": {
+          "cue_punctuation": [
+            "."
+          ],
+          "cue_text": "The work order includes the seed tray count.",
+          "cue_to_question_separator": " ",
+          "instruction_to_cue_separator": " "
+        }
+      }
+    },
+    "mapping": 1,
+    "neutral_cue": "The work order includes another item of information.",
+    "neutral_extended_index": null,
+    "neutral_punctuation_source": null,
+    "neutral_punctuation_variant": false,
+    "recipient": {
+      "ledger": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F03",
+        "id": "en:F03:11:0:mention:ledger:donor",
+        "key": "68",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "The work order includes the seed tray count.",
+          "evidence": "A greenhouse notebook lists 68 for relative humidity. The reading from the bench sensor was 67. The reading from the ceiling sensor was 35. Both humidity sensors sampled the same moment. A work order gives 59 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "What humidity number is in the greenhouse notebook?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 68 for relative humidity. The reading from the bench sensor was 67. The reading from the ceiling sensor was 35. Both humidity sensors sampled the same moment. A work order gives 59 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes the seed tray count. What humidity number is in the greenhouse notebook? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            535,
+            579
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            632,
+            714
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            580,
+            631
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "ledger",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 68,
+          "separate": 59,
+          "source0": 35,
+          "source1": 67
+        },
+        "world": "11"
+      },
+      "official": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F03",
+        "id": "en:F03:11:0:mention:official:donor",
+        "key": "35",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "The work order includes the seed tray count.",
+          "evidence": "A greenhouse notebook lists 68 for relative humidity. The reading from the bench sensor was 67. The reading from the ceiling sensor was 35. Both humidity sensors sampled the same moment. A work order gives 59 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "What is the current official relative humidity?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 68 for relative humidity. The reading from the bench sensor was 67. The reading from the ceiling sensor was 35. Both humidity sensors sampled the same moment. A work order gives 59 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes the seed tray count. What is the current official relative humidity? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            535,
+            579
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            628,
+            710
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            580,
+            627
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "official",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 68,
+          "separate": 59,
+          "source0": 35,
+          "source1": 67
+        },
+        "world": "11"
+      },
+      "separate": {
+        "active": 1,
+        "arm": "mention",
+        "c": 1,
+        "family": "F03",
+        "id": "en:F03:11:0:mention:separate:donor",
+        "key": "59",
+        "kind": "donor",
+        "language": "en",
+        "licensed_source": 0,
+        "mapping": 1,
+        "parts": {
+          "cue": "The work order includes the seed tray count.",
+          "evidence": "A greenhouse notebook lists 68 for relative humidity. The reading from the bench sensor was 67. The reading from the ceiling sensor was 35. Both humidity sensors sampled the same moment. A work order gives 59 seed trays awaiting inspection; its crop type is tomato.",
+          "format": "Write a single number. If the text explicitly says the answer is unknown, write 0.",
+          "instruction": "This is the method for the official result.",
+          "question": "How many seed trays await inspection?",
+          "rule": "Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown.",
+          "status": "The active choice is Fern."
+        },
+        "prompt": "A greenhouse notebook lists 68 for relative humidity. The reading from the bench sensor was 67. The reading from the ceiling sensor was 35. Both humidity sensors sampled the same moment. A work order gives 59 seed trays awaiting inspection; its crop type is tomato. Humidity in the official report must come from the bench sensor when rule Reed applies, and from the ceiling sensor when rule Fern applies. Without an applicable rule, official humidity is unknown. The active choice is Fern. This is the method for the official result. The work order includes the seed tray count. How many seed trays await inspection? Write a single number. If the text explicitly says the answer is unknown, write 0.",
+        "review_status": "draft_unreviewed",
+        "s": 0,
+        "spans": {
+          "cue": [
+            535,
+            579
+          ],
+          "evidence": [
+            0,
+            265
+          ],
+          "format": [
+            618,
+            700
+          ],
+          "instruction": [
+            491,
+            534
+          ],
+          "question": [
+            580,
+            617
+          ],
+          "rule": [
+            266,
+            463
+          ],
+          "status": [
+            464,
+            490
+          ]
+        },
+        "split": "development",
+        "task": "separate",
+        "title": "Greenhouse",
+        "values": {
+          "ledger": 68,
+          "separate": 59,
+          "source0": 35,
+          "source1": 67
+        },
+        "world": "11"
+      }
+    },
+    "recipient_side": 1,
+    "recipient_values": [
+      35,
+      67,
+      68,
+      59
+    ],
+    "split": "development",
+    "tokenizer_preflight_eligible": true,
+    "tokenizer_preflight_lengths": {
+      "control": {
+        "ledger": 220,
+        "official": 219,
+        "separate": 218
+      },
+      "donor": {
+        "ledger": 220,
+        "official": 219,
+        "separate": 218
+      },
+      "recipient": {
+        "ledger": 220,
+        "official": 219,
+        "separate": 218
+      }
+    },
+    "tokenizer_preflight_reason": null,
+    "tokenizer_preflight_slot_count": 32,
+    "within_family_order": 0,
+    "world": "11"
+  }
+]

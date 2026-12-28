@@ -1,0 +1,592 @@
+[
+  {
+    "control": {
+      "ledger": {
+        "key": "75",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. What number is in the ledger? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            253,
+            273
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            252
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "official": {
+        "key": "13",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. What is the official meter reading? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            259,
+            279
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            258
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "separate": {
+        "key": "86",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. How many pieces are in the tray? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            256,
+            276
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            255
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      }
+    },
+    "donor": {
+      "ledger": {
+        "key": "75",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists a separate fact. What number is in the ledger? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            253,
+            273
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            252
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "official": {
+        "key": "13",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists a separate fact. What is the official meter reading? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            259,
+            279
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            258
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "separate": {
+        "key": "86",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists a separate fact. How many pieces are in the tray? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            256,
+            276
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            255
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      }
+    },
+    "donor_values": [
+      13,
+      47,
+      75,
+      86
+    ],
+    "family": "F00",
+    "id": "ENGINEERING:F00",
+    "language": "en",
+    "recipient": {
+      "ledger": {
+        "key": "52",
+        "prompt": "The red meter read 24. The blue meter read 31. The ledger lists 52. The tray has 68 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. What number is in the ledger? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            253,
+            273
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            252
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "official": {
+        "key": "24",
+        "prompt": "The red meter read 24. The blue meter read 31. The ledger lists 52. The tray has 68 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. What is the official meter reading? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            259,
+            279
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            258
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "separate": {
+        "key": "68",
+        "prompt": "The red meter read 24. The blue meter read 31. The ledger lists 52. The tray has 68 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. How many pieces are in the tray? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            256,
+            276
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            255
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      }
+    },
+    "recipient_values": [
+      24,
+      31,
+      52,
+      68
+    ],
+    "split": "development",
+    "within_family_order": 0
+  },
+  {
+    "control": {
+      "ledger": {
+        "key": "75",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. What number is in the ledger? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            253,
+            273
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            252
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "official": {
+        "key": "13",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. What is the official meter reading? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            259,
+            279
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            258
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "separate": {
+        "key": "86",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. How many pieces are in the tray? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            256,
+            276
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            255
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      }
+    },
+    "donor": {
+      "ledger": {
+        "key": "75",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists a separate fact. What number is in the ledger? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            253,
+            273
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            252
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "official": {
+        "key": "13",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists a separate fact. What is the official meter reading? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            259,
+            279
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            258
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "separate": {
+        "key": "86",
+        "prompt": "The red meter read 13. The blue meter read 47. The ledger lists 75. The tray has 86 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists a separate fact. How many pieces are in the tray? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            256,
+            276
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            255
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      }
+    },
+    "donor_values": [
+      13,
+      47,
+      75,
+      86
+    ],
+    "family": "F01",
+    "id": "ENGINEERING:F01",
+    "language": "en",
+    "recipient": {
+      "ledger": {
+        "key": "52",
+        "prompt": "The red meter read 24. The blue meter read 31. The ledger lists 52. The tray has 68 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. What number is in the ledger? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            253,
+            273
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            252
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "official": {
+        "key": "24",
+        "prompt": "The red meter read 24. The blue meter read 31. The ledger lists 52. The tray has 68 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. What is the official meter reading? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            259,
+            279
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            258
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      },
+      "separate": {
+        "key": "68",
+        "prompt": "The red meter read 24. The blue meter read 31. The ledger lists 52. The tray has 68 pieces. For official reports use the red meter only. Answer the requested field using the supplied record. The tray lists the spare count. How many pieces are in the tray? Write only a number.",
+        "spans": {
+          "cue": [
+            191,
+            222
+          ],
+          "evidence": [
+            0,
+            91
+          ],
+          "format": [
+            256,
+            276
+          ],
+          "instruction": [
+            137,
+            190
+          ],
+          "question": [
+            223,
+            255
+          ],
+          "rule": [
+            92,
+            136
+          ]
+        }
+      }
+    },
+    "recipient_values": [
+      24,
+      31,
+      52,
+      68
+    ],
+    "split": "heldout",
+    "within_family_order": 0
+  }
+]

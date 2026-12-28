@@ -1,0 +1,34 @@
+{
+  "donor": {
+    "candidate": "52",
+    "direct_one_seconds": 0.0,
+    "lp_error": 0.0,
+    "pass": true,
+    "relative_tol": 1e-05,
+    "score_tol": 0.002,
+    "state_max_error": 3.725290298461914e-09,
+    "state_rel_L2_error": 6.269241570322492e-09,
+    "state_tol": 0.0001,
+    "status": "passed_gold_native_capture_audit"
+  },
+  "event": "capture_audit",
+  "pair": "ENGINEERING:F00",
+  "recipient": {
+    "direct_seconds": 0.03200000000651926,
+    "max_candidate_lp_error": 0.0,
+    "pass": true,
+    "relative_tol": 1e-05,
+    "score_tol": 0.002,
+    "shared_seconds": 0.03100000007543713,
+    "state_max_errors": {
+      "1": 3.725290298461914e-09
+    },
+    "state_relative_L2_errors": {
+      "1": 7.729808793044413e-09
+    },
+    "state_tol": 0.0001,
+    "status": "passed_full_native_capture_audit"
+  },
+  "seconds_remaining": 162.95814752578735,
+  "utc": "2026-12-27T20:47:59.368185+00:00"
+}
