@@ -1,82 +1,76 @@
-# EMIES-QA: Evaluation and Mechanistic Interpretability of Evidence Scope in English and Kiswahili Question Answering
+# Evaluation and Mechanistic Interpretability of Evidence Scope in English and Kiswahili Question Answering
 
-**Research reproduction package | ACME Paper III | v0.1 research release**
+[![Release](results/figures/badge_release.png)](CHANGELOG.md) [![Offline verification](results/figures/badge_verification.png)](docs/REPRODUCING.md)
 
-Does naming an unrelated field change which explicitly recorded fact a model will answer? We test controlled synthetic record-question pairs across ten English/Kiswahili-capable checkpoints, and trace complete-answer score changes using reciprocal activation patching and a modified signed attention rollout. No real patient records or clinical safety claims are involved.
+This repository contains synthetic evidence-scope question-answering experiments in English and Kiswahili, covering ten model checkpoints, five decoding seeds, reciprocal activation patching and signed attribution. We study how instruction wording changes the use of explicitly recorded evidence. No patient records or clinical safety evaluations are included.
 
-[Open in Colab](https://colab.research.google.com/github/carringtone-byte/EMIES-QA/blob/main/notebooks/ACME_Paper_III_Standalone_Colab.ipynb) | [Notebook](notebooks/ACME_Paper_III_Standalone_Colab.ipynb) | [Data dictionary](data/README.md) | [All results](results/README.md) | [Reproduction guide](docs/REPRODUCING.md)
+[Results index](results/README.md) · [Reproduction guide](docs/REPRODUCING.md) · [Standalone notebook](notebooks/evidence_scope_demo.ipynb) · [Extended experiments](extended_experiments/README.md) · [Data dictionary](data/README.md)
 
-> **Language review update (27 December 2026):** Two Haki marketing staff members completed human validation of the Kiswahili prompts. This is internal human validation, not a claim of independent external bilingual adjudication. Individual review forms and agreement statistics are not included. The original frozen data/output records are unchanged; historical protocol and manuscript notes reflect their status at execution.
+## Overview
 
-## Four follow-up experiments (28 December 2026)
+The original constrained panel comprises 904 prompts per checkpoint and 54,240 generations (greedy plus five sampling seeds). Three checkpoints passed the language-specific qualification gates in both languages. All results, including failed qualification and unequal-token exclusions, are retained.
 
-The [follow-up reproducibility supplement](reviewer_followup_20261227/README.md) contains the frozen decks, raw model answers, all five decoding seed records, family-level results, native interventions and unsuccessful controls, prospective masks and held-out screening for the four new experiments. See its evidence map, limitations and offline verification commands. The original results below are historical references, not pooled with these runs.
+![Qwen3-4B original ledger accuracy in English and Kiswahili](results/figures/ledger_accuracy.png)
 
-## Main results
+*Figure 1. Original neutral-scope prompt contrast; 24 worlds per condition. The follow-up whitespace crossover below shows why this contrast cannot be attributed solely to field-name repetition.*
 
-![Paired field-name contrast for Qwen3-4B in English and Kiswahili](results/primary_effect.svg)
+| Checkpoint | English (greedy, no cue → mention) | Kiswahili (greedy, no cue → mention) | Kiswahili change, five seeds (mean ± SD) |
+|---|---:|---:|---:|
+| Qwen3-4B | 6/24 → 1/24 | 17/24 → 0/24 | −70.8 ± 2.9 pp |
+| Tiny Aya Global | See panel | See panel | −9.2 ± 3.5 pp |
+| AfriqueQwen | See panel | See panel | +7.5 ± 5.4 pp |
 
-| Checkpoint / contrast | English | Kiswahili |
-|---|---:|---:|
-| Qwen3-4B, greedy ledger accuracy, no cue → mention | 6/24 → 1/24 | 17/24 → 0/24 |
-| Qwen3-4B, five-decoding-seed mean change ± sample SD | See panel CSV | −70.8 ± 2.9 pp |
-| Tiny Aya Global, five-decoding-seed change | See panel CSV | −9.2 ± 3.5 pp |
-| AfriqueQwen, five-decoding-seed change | See panel CSV | +7.5 ± 5.4 pp |
+Sources: [full model/language panel](results/primary_panel.csv), [individual decoding seeds](results/decoding_individual_seeds.csv), [seed-by-arm counts](results/decoding_seed_arm_counts.csv).
 
-The constrained panel has 904 prompts per checkpoint (432 core and 20 controls per language), greedy plus five sampling settings: **54,240 generation rows**. Qualification is at least 18/20 controls and at least 3/4 per control category, separately by language. A failed gate is retained, not interpreted as a null effect. Repeated seeds measure decoding variation, not independently trained models.
+The signed patch-space path estimate had lower mean absolute error than local gradients or activation norms on four held-out English pairs for Qwen2.5-0.5B (0.044, 0.158 and 0.099). It ranked first in two of seven measured held-out native strata. See [native patching results](results/native_patching_rescore.json) and [other mechanistic probes](results/additional_patching_rescore.json).
 
-For Qwen2.5-0.5B, the signed patch-space path method reproduced complete-answer score changes more closely than local gradient and activation norm on four held-out English pairs (MAE 0.044, 0.158 and 0.099 respectively). It was best on only two of seven measured held-out strata in the six-checkpoint native grid. This is score fidelity, not evidence of selective answer repair or a language-general mechanism. The separate quantized first-token margin audit is not pooled with native intervention results.
+## Extended experiments
 
-[Machine-readable individual seed tables](results/README.md#individual-seeds) include every decoder seed, seed-by-arm outcome, all true-label and label-permuted external readout fits, and exact paired counts and qualification.
+| Experiment | Principal result | Evidence |
+|---|---|---|
+| Field-name interference | 34,416 generations; separator whitespace materially changes the original Qwen3-4B Kiswahili effect. Wording effects remain after selected controls. | [E1 report](extended_experiments/exp1/EXPERIMENT1_REPORT.md), [whitespace crossover](extended_experiments/exp1/WHITESPACE_FINDING.md) |
+| Independent scenario families | 106,080 generations in 20 new families; English Qwen3-4B ledger contrast −16.67 pp (family CI −25.00 to −9.17). Draft Kiswahili −1.67 pp with qualification failures. | [E2 family results](extended_experiments/exp2/english_only/reports_parent_only/) |
+| Native mechanistic diagnostics | Native/quantized agreement gate failed; 96 reciprocal patch records from separately labelled FP16 diagnostics. | [E3 gate](extended_experiments/exp3/native_direct_diagnostic/fp16_behavior_gate_diagnostic.json), [patch records](extended_experiments/exp3/native_direct_diagnostic/direct.jsonl) |
+| Prospective attribution | 56 selector/seed pilot rows; no strictly eligible pair among 60 screened pairs. Selective recovery rate is undefined. | [E4 protocol](extended_experiments/exp4/BUDGET_PILOT_PROTOCOL.md), [English screen](extended_experiments/exp4/Qwen4_EN_screened_extension/summary.json), [Kiswahili screen](extended_experiments/exp4/Qwen4_SW_screened_extension/summary.json) |
 
-## Quick start (no model, GPU or packages)
+![Qwen3-4B Kiswahili whitespace crossover](results/figures/whitespace_crossover.png)
 
-Python 3.11+:
+*Figure 2. E1 greedy ledger accuracy under single/double separator spaces. Each bar uses 24 worlds. The whitespace intervention changes tokenization as well as spacing.*
 
-```sh
+[Full extended evidence and verification](extended_experiments/README.md) · [All figures and captions](results/figures/README.md)
+
+## Reproduce
+
+Run the archived analyses with Python 3.11+; no model weights, GPU or additional dependencies are needed.
+
+~~~sh
 python reproduce.py --output runs/archived_scores.json
 python audit_native_patching.py
 python audit_additional_patching.py
 python -m unittest discover -s tests
-python run_demo.py archived
-```
+python extended_experiments/verify_release.py
+~~~
 
-The commands independently recalculate from raw generated text/termination codes and patch measurements, checking evidence hashes, exact prompt joins and saved results. They do not re-run the underlying model.
+These commands independently rescore archived outputs and validate frozen evidence. They do not perform fresh inference.
 
-## Live experiment (small informative Qwen2.5-0.5B)
+For fresh inference, use the [standalone notebook](notebooks/evidence_scope_demo.ipynb). On GitHub, use [Open in Colab](https://colab.research.google.com/github/carringtone-byte/EMIES-QA/blob/main/notebooks/evidence_scope_demo.ipynb). The notebook embeds the 904 prompts, archived completions, scoring and intervention code; no auxiliary uploads or API keys are needed. Anonymous reviewers can download only the notebook and open it in Colab, or use Jupyter locally. It automatically fetches the pinned model weights/runtime when live cells are enabled. CPU runs a reduced mechanistic demonstration; a GPU is recommended for the full eight-node scan. See the [reproduction guide](docs/REPRODUCING.md) for the CLI, hashes and model requirements.
 
-Open the [self-contained notebook](notebooks/ACME_Paper_III_Standalone_Colab.ipynb) in Google Colab and Run all. No uploads, API keys, repository clone or external data files are required: the frozen 904 prompts, archived 904 Qwen0.5B replies, ten-checkpoint results and patch code are embedded. Downloads use publisher weights and pinned runtime identifiers. The default behavioral sample is 136 prespecified rows; `FULL_PANEL=True` runs 904. Native patching automatically uses the reduced one-node check on CPU or full eight-node scan on GPU (`NATIVE_BUDGET` overrides). CPU-only full native evaluation is slow.
+## Repository structure
 
-Or run the command line on your own machine (provide pinned llama.cpp b12602/418fe97b5, exact GGUF; see [guide](docs/REPRODUCING.md)):
-
-```sh
-python run_demo.py behavior --weights models/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf --server llama-server --output runs/behavior
-python run_demo.py native --native-model models/qwen05 --output runs/native --device auto
-```
-
-The launcher does not download weights without `--download`. Native checkpoint is ~1 GB, GGUF ~491 MB; no weights are distributed. CPU and GPU/runtime variants are separate experimental conditions.
-
-## Repository layout
-
-| Directory/file | Purpose |
+| Location | Contents |
 |---|---|
-| [data/](data/) | Joined prompt/response transcripts plus schema |
-| [results/](results/) | Full rescored tables, compact panel CSV, patch and readout summaries |
-| [notebooks/](notebooks/) | Standalone Colab example |
-| `reproduce.py`, `audit_*`, `refit_heads.py`, `run_demo.py` | Portable scorer, patch auditors, optional external readouts, fresh sample launcher |
-| [archive/](archive/) | Canonical raw rows, frozen decks, protocols, scores, activation traces, features and historical implementation |
-| [validation/](validation/) | Fresh cross-backend behavioral checks, reduced native smoke check, blank bilingual review instrument |
-| [docs/](docs/) | Artifact map, provenance, model registry, scope and release status |
+| [data](data/README.md) | Joined prompt-response transcripts and schemas |
+| [results](results/README.md) | Result index, seed tables, native score audits and figures |
+| [notebooks](notebooks/README.md) | Standalone evaluation and mechanistic demonstration |
+| [extended_experiments](extended_experiments/README.md) | Four extensions, frozen decks, full answers, controls and analysis |
+| [archive](archive/) | Original raw evidence, historical protocols and implementation |
+| [validation](validation/) | Cross-backend verification and human-review instrument |
+| [docs](docs/README.md) | Reproduction, scope, provenance, checkpoint registry and licensing |
 
-The original unredacted research archive and manuscript files remain private. This public repository contains deduplicated extracted evidence and unique scientific supplemental files, with a byte manifest for distributed contents. See [provenance](docs/PUBLIC_PROVENANCE.json) and the [artifact map](docs/ARTIFACT_MAP.md).
+## Scope and citation
 
-## Verification and limits
+Two Haki marketing staff members completed internal human validation of the **original** Kiswahili prompts after the frozen experiments. No reviewer-level agreement records are supplied. The new Kiswahili cues and families in the extended experiments were authorized for draft inference but not human linguistically validated.
 
-- All ten checkpoints' archived output scores and native/quantized audit results match the original scientific results; original model weights and train/test splits are frozen.
-- Fresh Windows Vulkan sample (27 December): exact weight/build, 136/136 text-and-stop matches, 136/136 prompt hashes. Fresh Linux CPU sample: 125/136 text-and-stop matches; English ledger effect agrees, Kiswahili model fails controls in both. These are portability checks, not extra authored independent scenarios.
-- Reduced pinned native CPU smoke: identity and teacher-forced full-swap errors 0, endpoint parity with archived pair within 4.27e−6. One-node closure is deliberately coarse, and the full eight-node standalone rerun remains unverified on GPU.
-- The internal human validation does not establish semantic equivalence across arbitrary paraphrases, a population language effect, clinical competence, or generalizable internal mechanism. Unequal-token pairs are excluded rather than imputed. External readout fits are English-only.
+Five decoding seeds measure sampling sensitivity, not independent training runs. Family-level inference uses scenario families, not prompts or seeds, as independent units. Quantized behavioral and native mechanistic results are reported separately. The diagnostic controls and negative findings remain part of the release.
 
-## Citation and licensing
-
-This is a research reproduction repository. Manuscript PDFs and manuscript sources are intentionally withheld. No blanket license is granted at this stage; see [license status and upstream notices](docs/LICENSE_STATUS.md). The final paper citation and author metadata will be supplied separately. The repository includes no model weights or upstream executable code. Cite the repository URL and commit or release identifier when referring to these artifacts.
+Use the versioned [artifact citation](docs/CITATION.md) and [release history](CHANGELOG.md). See [license status](docs/LICENSE_STATUS.md) for upstream model terms and the current repository licensing status.

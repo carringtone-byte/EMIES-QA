@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Draft template; replace authors and version metadata with approved publication details before renaming to CITATION.cff."
+message: "See docs/CITATION.md for the artifact citation. Complete author metadata before publishing CITATION.cff."
 title: "Evaluation and Mechanistic Interpretability of Evidence Scope in English and Kiswahili Question Answering"
 type: software
-version: 0.1.0-rc1
+version: 0.2.0
 authors:
   - name: "Research authors (final list pending)"
-abstract: "Evaluation data, independent scoring, and mechanistic interpretation examples for evidence-scope experiments on synthetic English and Kiswahili prompts."
+abstract: "Evaluation data, independent scoring and mechanistic interpretation of evidence scope in synthetic English and Kiswahili question answering."

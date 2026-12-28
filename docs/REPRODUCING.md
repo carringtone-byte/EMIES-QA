@@ -25,7 +25,7 @@ English-only five-role targets, 360 training / 72 held-out examples in disjoint 
 
 ## 3. Fresh behavioral demonstration (136 rows)
 
-Open the [self-contained notebook](../notebooks/ACME_Paper_III_Standalone_Colab.ipynb) in Google Colab and Run all. No data uploads, API keys, repository clone, or manual model files. Set both RUN flags False for archived analysis only. The default sample uses 40 qualification and 96 neutral-scope paired ledger rows; FULL_PANEL=True runs 904.
+Open the [self-contained notebook](../notebooks/evidence_scope_demo.ipynb) in Google Colab and Run all. No data uploads, API keys, repository clone, or manual model files. Set both RUN flags False for archived analysis only. The default sample uses 40 qualification and 96 neutral-scope paired ledger rows; FULL_PANEL=True runs 904.
 
 The CLI verifies exact upstream GGUF SHA-256 and llama.cpp b12602/418fe97b5, starts a loopback-only server, uses the strict digit grammar and prompt render, shuts down the server, and emits exact raw responses, termination reasons and paired scores in a new empty directory. Obtain the [publisher GGUF](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF) and [runtime build](https://github.com/ggml-org/llama.cpp/releases/tag/b12602) separately. Set paths below, or use `--download` explicitly to fetch the 491 MB verified GGUF. Windows Vulkan can set `--backend vulkan --vulkan-device Vulkan1`; CPU is default. Use `--dry-run` to check bytes, build and subset without starting a server.
 
@@ -56,3 +56,7 @@ Runtime JSON and historical scripts preserve settings, weights, formats, seeds, 
 
 `python export_seed_results.py` regenerates three CSVs (100 individual decoding checkpoint/language/seed results, 600 individual six-arm counts, 100 readout fit outcomes). It verifies the published mean/sample SDs and qualification counts against the exact five outcomes, and independently recomputes held-out readout scores from archived prediction vectors and oracle labels.
 
+
+## Extended experiments
+
+See the [extended experiment guide](../extended_experiments/README.md) for archive verification, family-level analyses, and prospective intervention tests. Run regeneration in a disposable checkout.

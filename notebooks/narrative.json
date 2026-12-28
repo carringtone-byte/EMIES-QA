@@ -1,0 +1,62 @@
+{
+  "0": [
+    "# Evidence scope in English and Kiswahili question answering\n",
+    "## Reproducible evaluation and mechanistic interpretation — Qwen2.5-0.5B\n",
+    "\n",
+    "**Research question.** Can naming an unrelated field change which explicitly recorded fact a model reports?\n",
+    "\n",
+    "This notebook has four parts: (1) recalculate the original archived panel; (2) inspect exact prompts and answers; (3) run a fresh constrained-decoding sample; (4) inspect reciprocal activation patching and signed attribution. A final section records the four extended experiments and their limits.\n",
+    "\n",
+    "**Run modes.** In Colab, choose Runtime → Run all. No auxiliary data, API keys or manual model files are needed. Set both run flags to False for offline archived analysis. Live behavioral inference downloads the pinned approximately 491 MB GGUF and llama.cpp CPU runtime; native patching fetches approximately 1 GB of weights. A GPU is recommended for the full eight-node scan.\n",
+    "\n",
+    "**Expected outputs.** The archived panel contains 904 prompts per checkpoint; the default fresh sample has 136 rows (40 controls and 96 ledger rows). The CPU native demo uses one midpoint/one position; the GPU full scan uses eight midpoints and three positions. The demo measures candidate-completion score changes rather than establishing selective answer recovery. Native and GGUF results remain distinct.\n",
+    "\n",
+    "The original Kiswahili prompts received internal human validation from two Haki marketing staff members after freezing; the new extended prompts have not received that review. The models operate on fictional records.\n"
+  ],
+  "4": [
+    "## 1. Original archived results\n",
+    "These are the fixed-deck results. The original unconstrained Qwen3-4B run found inappropriate abstention on 74/96 separate facts and appropriate abstention on 32/32 unknown official questions. The clarification intervention recovered separate facts, not a general selective repair. The later constrained interface uses numeric zero in place of unknown. It must not be conflated with free-response results. Negative and unqualified checkpoints are retained."
+  ],
+  "6": [
+    "### Native patching coverage and held-out score fidelity\n",
+    "The paper's native grid tested 16 paired fixtures per checkpoint. Equal token length is mandatory. Exclusions are not zero effects. The printed native comparison uses complete terminated candidate log-odds and the three-position patch budget; the two 4B quantized generation probes use a different first-token margin and must not be pooled. The following table is transcribed from the paper, not recomputed from the single live demonstration."
+  ],
+  "8": [
+    "## 2. Exact question and response transcripts\n",
+    "The input contains a fictional reporting rule, ledger, two simultaneous instruments and a separate fact. Scope (neutral/explicit) and cue (none/name/directive) are crossed; the ledger question should not change when an unrelated field is mentioned. Controls ask for individually supplied readings, ledger, separate fact, and unknown. The question body and completion below are copied verbatim, with separate metadata. There is no generated patient information."
+  ],
+  "10": [
+    "## 3. Fresh behavioral inference\n",
+    "The original machine used Windows Vulkan; this demonstration uses Linux CPU on Colab with the same build number and model file digest. Therefore report numerical differences rather than assuming parity. The assistant prefix is explicit, completion grammar allows one or two ASCII digits, stop type must be eos or word, and the expected gold is not passed to the model. Every fresh response retains its raw content and stop type. Default subset measures the paper's primary paired contrast and direct gate; only FULL_PANEL runs all three queries and six arms."
+  ],
+  "11": [
+    "**Verified reference run (Linux CPU, 27 December):** the exact publisher-weight digest and llama.cpp b12602/418fe97b5 were verified. All 136 prompts ran; 125/136 raw-continuation-and-stop pairs matched Windows. English controls 20/20, neutral ledger 2/24 to mention 0/24 (two losses); draft Kiswahili controls 10/20, ledger 2/24 to 2/24 (one gain and one loss), not qualified. This is a backend reproduction on the same prompts, not independent scenario or linguistic validation. The companion repository saves all 136 new raw records in `validation/`."
+  ],
+  "15": [
+    "## 4. Reciprocal activation patching and signed attribution\n",
+    "At the middle residual cut preceding a transformer block, let h0 and h1 be recipient and donor prompt states. Each candidate answer is teacher-forced and followed by the model-declared EOS set. Define the score as log P(gold, EOS) minus logsumexp over the four rival complete-answers. Rather than treating softmax attention as a probability-flow product, integrate signed gradient × activation difference over a straight path at that cut. This is a patch-space analogue of signed rollout, not ordinary attention-matrix multiplication. Sum over hidden channels and candidates to get per-position signed credit; the **sum must approximate the full prompt-swap effect**, which is a numerical check, not a proof of unique causal localization.\n",
+    "\n",
+    "We test reciprocal swaps, full teacher-forced sequence donor controls and identity controls, exclude unmatched lengths/candidate boundaries, use eight midpoint nodes, and greedily select 3 positions from an 8-position shortlist (21 exact masks per direction). Compare endpoint gradient × delta, activation norm, and wider local (27 exact masks). Signed scores orient toward the known full effect; this is retrospective fidelity, not blind discovery and not answer repair. The native Qwen2.5-0.5B checkpoint uses its own tokenizer, unlike the GGUF; native FP32 is distinct from quantized CPU behavior.\n",
+    "\n",
+    "For speed and reliability, use a GPU Colab for this section. One held-out pair is predefined (family 2, world 01) without choosing based on output. Run may take several minutes. Stop rather than treating a failed identity/full control or excluded token alignment as a result."
+  ],
+  "18": [
+    "## 5. Interpretation and extended experiments\n",
+    "- The notebook can reproduce stored scores without inference. Live outputs and candidate score changes are separate from archive readback.\n",
+    "- The native complete-answer score compares likelihoods among a restricted candidate set. It does not automatically imply successful open-ended generation or preserved unrelated facts.\n",
+    "- Correct dual-language controls must pass before interpreting a contrast. Do not reinterpret nonqualification as no effect.\n",
+    "- Four authored bilingual families and the subsequent internal human validation are not a population sample or independent external adjudication; five decoding seeds are not five pretrained models. Models use differently quantized interfaces. The signed method wins in only two of seven measured cloud-native strata; new research must independently validate task transfer and selective recipient repair.\n",
+    "- Fresh logs are saved under the notebook's local working directory and include raw outputs and metadata. For the full archive, code, model digest records, and all seed/activation data see the companion repository.\n",
+    "\n",
+    "### Extended experiment results (archived)\n",
+    "\n",
+    "| Experiment | Scope and principal outcome |\n",
+    "|---|---|\n",
+    "| 1 | 34,416 generations; whitespace crossover reduces the original Kiswahili field-name contrast, and residual wording effects remain under selected controls. |\n",
+    "| 2 | 106,080 generations, 20 new families; Qwen3-4B English ledger change −16.67 percentage points (family CI −25.00 to −9.17); draft Kiswahili −1.67 points with failed qualification. |\n",
+    "| 3 | Cross-runtime gate failed; 96 reciprocal native FP16 patch records retained as diagnostics. |\n",
+    "| 4 | 56 selector/seed rows, 60 screened pairs, none strictly eligible; selective recovery rate undefined. |\n",
+    "\n",
+    "The notebook does not rerun these full experiments. Their frozen datasets, failed controls, code and family/seed tables are in the extended experiment artifact.\n"
+  ]
+}
