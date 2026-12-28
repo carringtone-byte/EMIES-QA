@@ -1,6 +1,6 @@
 # Experiment 4 follow-up
 
-This folder is private experimental work. No changes to EMIES-QA or the pinned anonymous reviewer snapshot.
+This folder is private experimental work. No changes to research repository or the pinned anonymous reviewer snapshot.
 
 ## Status
 The prospective analysis code is ready. New family prompts and longer neutral substitutions remain **draft until actual human Kiswahili review**. Tokenizer-only alignment is not inference and does not establish generalization or causal recovery.

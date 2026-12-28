@@ -363,8 +363,8 @@
       "source_archive": "exp1",
       "source_member": "reviewer_followup_20261227/exp1/package_exp1.py",
       "source_sha256": "8d1469ece962ac0aba4178d8a1ed49f91bd1d57fb4ccfdb3f986c92a37d1c24a",
-      "published_sha256": "8d1469ece962ac0aba4178d8a1ed49f91bd1d57fb4ccfdb3f986c92a37d1c24a",
-      "metadata_redacted": false
+      "published_sha256": "501bf917c89919bf65f01e81fc4e8c02e27282461f505fec42819cc9b6d5bb0e",
+      "metadata_redacted": true
     },
     {
       "path": "exp1/plot_exp1.py",
@@ -683,8 +683,8 @@
       "source_archive": "exp1",
       "source_member": "START_HERE.md",
       "source_sha256": "a6bd98144029c74c82b7b8f7165ce4d39ab102220238fde10e16e36fefcbe3a1",
-      "published_sha256": "a6bd98144029c74c82b7b8f7165ce4d39ab102220238fde10e16e36fefcbe3a1",
-      "metadata_redacted": false
+      "published_sha256": "6f30bd986ceabcf88a98081f544a679ad4f189519a7fe338cb89f65bc11a7eb9",
+      "metadata_redacted": true
     },
     {
       "path": "exp2/compact_neutral_review.py",
@@ -1187,8 +1187,8 @@
       "source_archive": "exp3",
       "source_member": "build_final_report.py",
       "source_sha256": "177bb7c507ea5700169876a54f291ea0fb9f321e465aa2c115c8509c0efa9563",
-      "published_sha256": "177bb7c507ea5700169876a54f291ea0fb9f321e465aa2c115c8509c0efa9563",
-      "metadata_redacted": false
+      "published_sha256": "b1d2afe961a2209ce551c082f54364a4297d70d5806570ed0ff9c9701f8bffc5",
+      "metadata_redacted": true
     },
     {
       "path": "exp3/_adapter_aya.py",
@@ -28163,8 +28163,8 @@
       "source_archive": "exp4",
       "source_member": "exp4/README.md",
       "source_sha256": "25eb1b8af09c2794bb0a9696af781027872e90bb76008ea984ee21cbec40f2c7",
-      "published_sha256": "25eb1b8af09c2794bb0a9696af781027872e90bb76008ea984ee21cbec40f2c7",
-      "metadata_redacted": false
+      "published_sha256": "a1cbd8c3b921b5ec2369815b074b1d0add8392772b7fe1d07f33913538adc611",
+      "metadata_redacted": true
     },
     {
       "path": "exp4/run_exp4.py",

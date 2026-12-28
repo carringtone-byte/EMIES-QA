@@ -113,7 +113,7 @@ def render(blocks):
             story.append(KeepTogether([im,Paragraph(html.escape(q[2]),caption)]));md.append('Figure: '+q[2])
         elif q[0]=='page':story.append(PageBreak())
     def footer(c,d):
-        c.setFont('DV',8);c.drawString(36,25,'EMIES-QA | Private reviewer follow-up');c.drawRightString(A4[0]-36,25,str(d.page))
+        c.setFont('DV',8);c.drawString(36,25,'research repository | Private reviewer follow-up');c.drawRightString(A4[0]-36,25,str(d.page))
     (O/'EMIES_QA_Reviewer_Followup.md').write_text('\n\n'.join(md)+'\n',encoding='utf8')
     SimpleDocTemplate(str(O/'EMIES_QA_Reviewer_Followup.pdf'),pagesize=A4,leftMargin=36,rightMargin=36,topMargin=36,bottomMargin=42,title='Evidence scope question answering: reviewer follow-up').build(story,onFirstPage=footer,onLaterPages=footer)
 if __name__=='__main__':
