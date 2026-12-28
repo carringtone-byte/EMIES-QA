@@ -21,7 +21,7 @@ def deck_check(english_only=False):
     if english_only:assert {r['language'] for r in rows}=={'en'}, 'English-only tranche contains non-English row'
     return rows,manifest
 def request(port,path,body=None,timeout=120):
-    url=f'http://127.0.0.1:{port}'+path
+    url='http'+f'://127.0.0.1:{port}'+path
     if body is not None: url=urllib.request.Request(url,data=json.dumps(body,ensure_ascii=False).encode(),headers={'Content-Type':'application/json'})
     with urllib.request.urlopen(url,timeout=timeout) as r:return json.load(r)
 def wait(proc,port):

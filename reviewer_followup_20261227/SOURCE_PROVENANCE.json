@@ -491,8 +491,9 @@
       "source_archive": "exp1",
       "source_member": "reviewer_followup_20261227/exp1/run_exp1.py",
       "source_sha256": "1a9a7e2f5118b721c8a1386dcc6d9f50b9e1e8c445ecf292ead9c5ca34cdf61d",
-      "published_sha256": "6a49758c02b1f217114e11cac734ac16e22e37f2a23b60d66c72341873bba71b",
-      "metadata_redacted": true
+      "published_sha256": "c9a70faa18389df702401846d6f44f12907a9e3bc9f68dbf33640f0e90832bcb",
+      "metadata_redacted": true,
+      "release_note": "Semantics-preserving URL construction so anonymous reviewer service does not erase localhost or publisher endpoints."
     },
     {
       "path": "exp1/summarize_exp1.py",
@@ -1027,8 +1028,9 @@
       "source_archive": "exp2",
       "source_member": "run.py",
       "source_sha256": "56f19706af756121091e9e07df085604c84c2e6a3e6eb8c129b5a586930eaa94",
-      "published_sha256": "56f19706af756121091e9e07df085604c84c2e6a3e6eb8c129b5a586930eaa94",
-      "metadata_redacted": false
+      "published_sha256": "b3228aa78b51db12ad79447dfb2969ff97b02b612ae5fcd83d4c789f2e9b6262",
+      "metadata_redacted": true,
+      "release_note": "Semantics-preserving URL construction so anonymous reviewer service does not erase localhost or publisher endpoints."
     },
     {
       "path": "exp2/run_all.ps1",
@@ -2163,8 +2165,9 @@
       "source_archive": "exp3",
       "source_member": "exp3/resume_exact_native_qwen4.py",
       "source_sha256": "9c853930832a975d5d2c1d6fba7e4e91253c08bad835031f00ed21761cff7037",
-      "published_sha256": "9c853930832a975d5d2c1d6fba7e4e91253c08bad835031f00ed21761cff7037",
-      "metadata_redacted": false
+      "published_sha256": "b8cb24a78bf3396169fae6a4d6296b013412813a385c28cbaec9478a6b89db87",
+      "metadata_redacted": true,
+      "release_note": "Semantics-preserving URL construction so anonymous reviewer service does not erase localhost or publisher endpoints."
     },
     {
       "path": "exp3/retry_additive_rank_decode.py",
@@ -28667,8 +28670,9 @@
       "source_archive": "exp4_registered_fixture",
       "source_member": "exp3/resume_exact_native_qwen4.py",
       "source_sha256": "9c853930832a975d5d2c1d6fba7e4e91253c08bad835031f00ed21761cff7037",
-      "published_sha256": "9c853930832a975d5d2c1d6fba7e4e91253c08bad835031f00ed21761cff7037",
-      "metadata_redacted": false
+      "published_sha256": "b8cb24a78bf3396169fae6a4d6296b013412813a385c28cbaec9478a6b89db87",
+      "metadata_redacted": true,
+      "release_note": "Semantics-preserving URL construction so anonymous reviewer service does not erase localhost or publisher endpoints."
     },
     {
       "path": "exp4/registered_fixture_archive/exp3/run_exp3.py",

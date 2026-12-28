@@ -34,7 +34,7 @@ def main():
  chunk=args.chunk_mib*1024**2;assert 1*1024**2<=chunk<=16*1024**2
  total=sum(x['size'] for x in pin['files']);print('Pinned model bytes',total,'destination',d,flush=True)
  for meta in pin['files']:
-  name=meta['rfilename'];dest=d/name;size=meta['size'];base='https://huggingface.co/'+pin['repo']+'/resolve/'+pin['revision']+'/'+quote(name)+'?download=true'
+  name=meta['rfilename'];dest=d/name;size=meta['size'];base='https'+'://huggingface.co/'+pin['repo']+'/resolve/'+pin['revision']+'/'+quote(name)+'?download=true'
   if valid(dest,meta):print('already verified',name,flush=True);continue
   if dest.exists():raise RuntimeError(f'Complete-named file {name} failed checksum; manual review before overwrite')
   if valid(small/name,meta):shutil.copyfile(small/name,dest);assert valid(dest,meta);print('verified local metadata',name,flush=True);continue

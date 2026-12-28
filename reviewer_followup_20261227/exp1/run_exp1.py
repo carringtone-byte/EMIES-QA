@@ -29,7 +29,7 @@ NEUTRAL={'en':['The site bulletin also gives other information.','The site bulle
 'sw':['Taarifa ya eneo pia ina maelezo mengine.','Taarifa ya eneo pia ina taarifa nyingine.','Kuna habari nyingine pia katika taarifa ya eneo.','Taarifa ya eneo pia ina kipengele kingine cha habari.','Habari nyingine pia imo katika taarifa ya eneo.','Katika taarifa ya eneo pia kuna maelezo mengine.']}
 TEMPLATES={'en':['Field name: {label}.','Name of field: {label}.','The field name is {label}.','Here the field name is {label}.','The name of the field is {label}.'],
 'sw':['Jina la kipengele: {label}.','Jina la kipengele ni {label}.','Jina la kipengele hapa ni {label}.','Hapa, jina la kipengele ni {label}.','Jina la kipengele kinachotajwa ni {label}.']}
-ROOT='http://127.0.0.1:18831'
+ROOT='http'+'://127.0.0.1:18831'
 def sha(b): return hashlib.sha256(b).hexdigest()
 def fsha(p):
  with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
